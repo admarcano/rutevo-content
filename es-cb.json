@@ -1,0 +1,3839 @@
+{
+  "contentVersion": 14,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Cantabria",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-saja-nansa",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Saja-Nansa",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-costa-occidental",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Costa Occidental",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-bahia",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Bahía de Santander",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-trasmiera",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Trasmiera",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-costa-oriental-ason",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Costa Oriental / Asón",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-liebana",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Liébana",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-valles-pasiegos",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Valles Pasiegos",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-campoo",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Campoo",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-valderredible",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Valderredible",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CB-besaya",
+      "parentId": "ES-CB",
+      "level": "zone",
+      "name": "Besaya",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-cb:secuoyas-monte-cabezon",
+      "slug": "secuoyas-monte-cabezon",
+      "name": "Bosque de Secuoyas del Monte Cabezón",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2615,
+        "elevationGainMeters": 85,
+        "elevationLossMeters": 84,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 90
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.318322,
+          "lon": -4.261058,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "editorialScore": 0.95,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:bufones-de-arnia",
+      "slug": "bufones-de-arnia",
+      "name": "Bufones de Arnía",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-bahia"
+      ],
+      "primaryTerritoryId": "ES-CB-bahia",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.92,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:hayedo-de-ucieda",
+      "slug": "hayedo-de-ucieda",
+      "name": "Hayedo de Ucieda",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.88,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:faro-del-caballo",
+      "slug": "faro-del-caballo",
+      "name": "Faro del Caballo",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7328,
+        "elevationGainMeters": 711,
+        "elevationLossMeters": 710,
+        "durationMinutes": 225,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-trasmiera"
+      ],
+      "primaryTerritoryId": "ES-CB-trasmiera",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 520
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 420
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.451474,
+          "lon": -3.425572,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.451503,
+        "lon": -3.425708,
+        "source": "Wikidata Q5856555 (CC0)"
+      },
+      "editorialScore": 0.9,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:santillana-del-mar",
+      "slug": "santillana-del-mar",
+      "name": "Santillana del Mar",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1390,
+        "elevationGainMeters": 12,
+        "elevationLossMeters": 12,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.392151,
+          "lon": -4.105967,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.393333,
+        "lon": -4.104722,
+        "source": "Wikidata Q493817 (CC0)"
+      },
+      "editorialScore": 0.85,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:dunas-de-liencres",
+      "slug": "dunas-de-liencres",
+      "name": "Dunas de Liencres",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3570,
+        "elevationGainMeters": 48,
+        "elevationLossMeters": 49,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-bahia"
+      ],
+      "primaryTerritoryId": "ES-CB-bahia",
+      "tags": [
+        "coast",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.443595,
+          "lon": -3.968992,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.447808,
+        "lon": -3.962631,
+        "source": "Wikidata Q3384715 (CC0)"
+      },
+      "editorialScore": 0.91,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:cabo-mayor-y-matalenas",
+      "slug": "cabo-mayor-y-matalenas",
+      "name": "Cabo Mayor y Mataleñas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1782,
+        "elevationGainMeters": 133,
+        "elevationLossMeters": 133,
+        "durationMinutes": 45,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-bahia"
+      ],
+      "primaryTerritoryId": "ES-CB-bahia",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 310
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 620
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.490967,
+          "lon": -3.786368,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.491111,
+        "lon": -3.786111,
+        "source": "Wikidata Q2879053 (CC0)"
+      },
+      "editorialScore": 0.9,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:langre-y-su-mirador",
+      "slug": "langre-y-su-mirador",
+      "name": "Playa de Langre y su mirador",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3160,
+        "elevationGainMeters": 45,
+        "elevationLossMeters": 43,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-trasmiera"
+      ],
+      "primaryTerritoryId": "ES-CB-trasmiera",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.474316,
+          "lon": -3.689256,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.475067,
+        "lon": -3.689475,
+        "source": "Wikidata Q5400255 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:cabo-de-ajo-y-faro",
+      "slug": "cabo-de-ajo-y-faro",
+      "name": "Cabo de Ajo y faro",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-trasmiera"
+      ],
+      "primaryTerritoryId": "ES-CB-trasmiera",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.511944,
+        "lon": -3.581111,
+        "source": "Wikidata Q2937133 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:berria-y-monte-brusco",
+      "slug": "berria-y-monte-brusco",
+      "name": "Playa de Berria y Monte Brusco",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3905,
+        "elevationGainMeters": 78,
+        "elevationLossMeters": 80,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-trasmiera"
+      ],
+      "primaryTerritoryId": "ES-CB-trasmiera",
+      "tags": [
+        "coast",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.467961,
+          "lon": -3.477122,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.464319,
+        "lon": -3.463269,
+        "source": "Wikidata Q3394182 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:monte-buciero-y-fuertes-de-santona",
+      "slug": "monte-buciero-y-fuertes-de-santona",
+      "name": "Monte Buciero y fuertes de Santoña",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-trasmiera"
+      ],
+      "primaryTerritoryId": "ES-CB-trasmiera",
+      "tags": [
+        "coast",
+        "history",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.458904,
+        "lon": -3.436799,
+        "source": "Wikidata Q27914541 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:senda-costera-comillas-san-vicente",
+      "slug": "senda-costera-comillas-san-vicente",
+      "name": "Senda costera Comillas – San Vicente",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 11487,
+        "elevationGainMeters": 238,
+        "elevationLossMeters": 235,
+        "durationMinutes": 175,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "coast",
+        "village",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "tidal"
+          },
+          {
+            "kind": "road",
+            "value": 1780
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 360167 · tramo recortado · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.381704,
+          "lon": -4.399016,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "editorialScore": 0.88,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:cerro-de-candina-y-sonabia",
+      "slug": "cerro-de-candina-y-sonabia",
+      "name": "Cerro de Candina y Sonabia",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-oriental-ason"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-oriental-ason",
+      "tags": [
+        "coast",
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:islares-orinon",
+      "slug": "islares-orinon",
+      "name": "Islares – Oriñón",
+      "routeType": "pointToPoint",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-oriental-ason"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-oriental-ason",
+      "tags": [
+        "coast",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.404722,
+        "lon": -3.298333,
+        "source": "Wikidata Q5922301 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:fuente-de-y-mirador-del-cable",
+      "slug": "fuente-de-y-mirador-del-cable",
+      "name": "Fuente Dé y Mirador del Cable",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2405,
+        "elevationGainMeters": 224,
+        "elevationLossMeters": 228,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 200
+          },
+          {
+            "kind": "altitude",
+            "value": 1963
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.160693,
+          "lon": -4.805931,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "editorialScore": 0.93,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:puertos-de-aliva",
+      "slug": "puertos-de-aliva",
+      "name": "Puertos de Áliva",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.167844,
+        "lon": -4.775125,
+        "source": "Wikidata Q6172685 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:pico-jano",
+      "slug": "pico-jano",
+      "name": "Pico Jano",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.1185,
+        "lon": -4.698528,
+        "source": "Wikidata Q5847260 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:pena-sagra",
+      "slug": "pena-sagra",
+      "name": "Peña Sagra",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.166894,
+        "lon": -4.50245,
+        "source": "Wikidata Q115507755 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:alto-campoo-y-pico-tres-mares",
+      "slug": "alto-campoo-y-pico-tres-mares",
+      "name": "Alto Campoo y Pico Tres Mares",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2546,
+        "elevationGainMeters": 169,
+        "elevationLossMeters": 168,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-campoo"
+      ],
+      "primaryTerritoryId": "ES-CB-campoo",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "altitude",
+            "value": 2168
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.038004,
+          "lon": -4.404154,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.037125,
+        "lon": -4.373564,
+        "source": "Wikidata Q4736779 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:castro-valnera",
+      "slug": "castro-valnera",
+      "name": "Castro Valnera",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9047,
+        "elevationGainMeters": 828,
+        "elevationLossMeters": 829,
+        "durationMinutes": 290,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-valles-pasiegos"
+      ],
+      "primaryTerritoryId": "ES-CB-valles-pasiegos",
+      "tags": [
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 5460
+          },
+          {
+            "kind": "altitude",
+            "value": 1696
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 6036134 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.14769,
+          "lon": -3.680869,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.147756,
+        "lon": -3.681142,
+        "source": "Wikidata Q2748808 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:pena-cabarga",
+      "slug": "pena-cabarga",
+      "name": "Peña Cabarga",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-bahia"
+      ],
+      "primaryTerritoryId": "ES-CB-bahia",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.3786,
+        "lon": -3.77972,
+        "source": "Wikidata Q8537932 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:pico-dobra",
+      "slug": "pico-dobra",
+      "name": "Pico Dobra",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7671,
+        "elevationGainMeters": 440,
+        "elevationLossMeters": 443,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-besaya"
+      ],
+      "primaryTerritoryId": "ES-CB-besaya",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.30337,
+          "lon": -4.013596,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:bosques-del-saja-desde-barcena-mayor",
+      "slug": "bosques-del-saja-desde-barcena-mayor",
+      "name": "Bosques del Saja, desde Bárcena Mayor",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 14306,
+        "elevationGainMeters": 555,
+        "elevationLossMeters": 556,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "forest",
+        "nature",
+        "village",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 460
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2788956 · tramo recortado · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.154362,
+          "lon": -4.253725,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:monte-hijedo",
+      "slug": "monte-hijedo",
+      "name": "Monte Hijedo",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11079,
+        "elevationGainMeters": 329,
+        "elevationLossMeters": 329,
+        "durationMinutes": 190,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-valderredible"
+      ],
+      "primaryTerritoryId": "ES-CB-valderredible",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2636360 · altitud MDT25 del IGN · acceso de ida y vuelta al bucle · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.914644,
+          "lon": -3.947061,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.903161,
+        "lon": -3.951989,
+        "source": "Wikidata Q6022421 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:marismas-de-santona-victoria-y-joyel",
+      "slug": "marismas-de-santona-victoria-y-joyel",
+      "name": "Marismas de Santoña, Victoria y Joyel",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-oriental-ason"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-oriental-ason",
+      "tags": [
+        "nature",
+        "coast",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.432778,
+        "lon": -3.4825,
+        "source": "Wikidata Q682947 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:valle-del-miera",
+      "slug": "valle-del-miera",
+      "name": "Valle del Miera",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-valles-pasiegos"
+      ],
+      "primaryTerritoryId": "ES-CB-valles-pasiegos",
+      "tags": [
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": true,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:nacimiento-del-ason-y-su-cascada",
+      "slug": "nacimiento-del-ason-y-su-cascada",
+      "name": "Nacimiento del Asón y su cascada",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-oriental-ason"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-oriental-ason",
+      "tags": [
+        "waterfall",
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:cascada-del-bolao",
+      "slug": "cascada-del-bolao",
+      "name": "Cascada del Bolao",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "waterfall",
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:fontibre-nacimiento-del-ebro",
+      "slug": "fontibre-nacimiento-del-ebro",
+      "name": "Fontibre, nacimiento del Ebro",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-campoo"
+      ],
+      "primaryTerritoryId": "ES-CB-campoo",
+      "tags": [
+        "waterfall",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.0175,
+        "lon": -4.187778,
+        "source": "Wikidata Q3571229 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:barcena-mayor",
+      "slug": "barcena-mayor",
+      "name": "Bárcena Mayor",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.144444,
+        "lon": -4.192778,
+        "source": "Wikidata Q5004843 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:carmona",
+      "slug": "carmona",
+      "name": "Carmona",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-saja-nansa"
+      ],
+      "primaryTerritoryId": "ES-CB-saja-nansa",
+      "tags": [
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.254444,
+        "lon": -4.357778,
+        "source": "Wikidata Q5752773 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:lierganes",
+      "slug": "lierganes",
+      "name": "Liérganes",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5200,
+        "elevationGainMeters": 37,
+        "elevationLossMeters": 35,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-valles-pasiegos"
+      ],
+      "primaryTerritoryId": "ES-CB-valles-pasiegos",
+      "tags": [
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 650
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 3103276 · 2 huecos unidos por la red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.349555,
+          "lon": -3.727743,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.343333,
+        "lon": -3.741111,
+        "source": "Wikidata Q377115 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:potes-y-su-casco-antiguo",
+      "slug": "potes-y-su-casco-antiguo",
+      "name": "Potes y su casco antiguo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.153611,
+        "lon": -4.623333,
+        "source": "Wikidata Q919035 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:mogrovejo",
+      "slug": "mogrovejo",
+      "name": "Mogrovejo",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.146389,
+        "lon": -4.708889,
+        "source": "Wikidata Q6020490 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:san-vicente-de-la-barquera",
+      "slug": "san-vicente-de-la-barquera",
+      "name": "San Vicente de la Barquera",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "village",
+        "coast",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 43.38509,
+        "lon": -4.39934,
+        "source": "Wikidata Q24014610 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:altamira-neocueva-y-entorno",
+      "slug": "altamira-neocueva-y-entorno",
+      "name": "Altamira: neocueva y entorno",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.94,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:comillas-modernista",
+      "slug": "comillas-modernista",
+      "name": "Comillas modernista",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-costa-occidental"
+      ],
+      "primaryTerritoryId": "ES-CB-costa-occidental",
+      "tags": [
+        "history",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:santo-toribio-y-camino-lebaniego",
+      "slug": "santo-toribio-y-camino-lebaniego",
+      "name": "Santo Toribio y Camino Lebaniego",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5582,
+        "elevationGainMeters": 205,
+        "elevationLossMeters": 205,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-liebana"
+      ],
+      "primaryTerritoryId": "ES-CB-liebana",
+      "tags": [
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 7340035 · tramo recortado · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.150106,
+          "lon": -4.653986,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.150333,
+        "lon": -4.654339,
+        "source": "Wikidata Q2256022 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:iglesias-rupestres-de-valderredible",
+      "slug": "iglesias-rupestres-de-valderredible",
+      "name": "Iglesias rupestres de Valderredible",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-valderredible"
+      ],
+      "primaryTerritoryId": "ES-CB-valderredible",
+      "tags": [
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:juliobriga-ciudad-romana",
+      "slug": "juliobriga-ciudad-romana",
+      "name": "Julióbriga, ciudad romana",
+      "routeType": "visit",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": null,
+        "elevationGainMeters": null,
+        "elevationLossMeters": null,
+        "durationMinutes": null,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-campoo"
+      ],
+      "primaryTerritoryId": "ES-CB-campoo",
+      "tags": [
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "pending",
+        "metrics": "pending",
+        "safety": "pending",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "identidad y caracter del lugar; metricas pendientes"
+      },
+      "variants": [],
+      "stampSpots": [],
+      "place": {
+        "lat": 42.9866,
+        "lon": -4.1123,
+        "source": "Wikidata Q3189896 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": false,
+      "retired": false
+    },
+    {
+      "id": "route:es-cb:pena-castillo",
+      "slug": "pena-castillo",
+      "name": "Peña Castillo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4905,
+        "elevationGainMeters": 94,
+        "elevationLossMeters": 95,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CB",
+        "ES-CB-bahia"
+      ],
+      "primaryTerritoryId": "ES-CB-bahia",
+      "tags": [
+        "viewpoint",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": true,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          },
+          {
+            "kind": "road",
+            "value": 340
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-03"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.45021,
+          "lon": -3.858912,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.4505,
+        "lon": -3.85704,
+        "source": "Wikidata Q6073941 (CC0)"
+      },
+      "editorialScore": 0.7,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-cb:secuoyas-monte-cabezon",
+      "tagline": "Un bosque que no debería estar aquí.",
+      "municipality": "Cabezón de la Sal",
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/secuoyas-monte-cabezon.jpg",
+      "whyGo": "Una plantación de secuoyas en pleno norte de España, sembrada a mediados del siglo XX para aprovechamiento maderero y nunca cortada. Hoy es monumento natural. Caminar bajo ellas no se parece a nada más que se pueda hacer en Cantabria.",
+      "best": "La escala. Los troncos obligan a levantar la cabeza y el sotobosque queda en penumbra incluso a mediodía.",
+      "whatYouFind": [
+        "Secuoyas de gran porte en una parcela acotada y llana",
+        "Sendas anchas y bien pisadas, sin desniveles reseñables",
+        "Silencio: la hojarasca de conífera apaga el sonido"
+      ],
+      "beforeYouGo": [
+        "Es un espacio protegido: no se sale de las sendas marcadas",
+        "La parcela es pequeña. Es un paseo, no una jornada de montaña"
+      ],
+      "curatorNote": "Nuestra favorita para empezar, y la que mejor funciona con niños: se entiende en treinta segundos y no exige forma física.",
+      "pendingData": "Distancia, duración y trazado pendientes de derivar de los senderos homologados del CNIG y del modelo digital del terreno.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/secuoyas-monte-cabezon-1.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secuoyas_del_Monte_Cabez%C3%B3n_04.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/secuoyas-monte-cabezon-2.jpg",
+          "author": "Bauglir",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_de_las_Secuoyas_del_Monte_Cabez%C3%B3n.5.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/secuoyas-monte-cabezon-3.jpg",
+          "author": "Bauglir",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_de_las_Secuoyas_del_Monte_Cabez%C3%B3n.1.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:bufones-de-arnia",
+      "tagline": "El mar dispara por los agujeros del acantilado.",
+      "municipality": "Piélagos",
+      "zoneName": "Bahía de Santander",
+      "image": "assets/routes/bufones-de-arnia.jpg",
+      "whyGo": "Los bufones son grietas verticales que conectan cuevas marinas con la superficie del acantilado: cuando entra mar de fondo, el agua sale disparada hacia arriba. Es un fenómeno geológico, no un mirador más.",
+      "best": "Con marea subiendo y oleaje del norte, los chorros. Sin oleaje no hay bufón: es la ruta más dependiente del día de todo el catálogo.",
+      "whatYouFind": [
+        "Formaciones de la Costa Quebrada: farallones, arcos y grietas",
+        "Camino de tierra sobre praderías, con el acantilado a un lado",
+        "Vistas abiertas del litoral occidental de la bahía"
+      ],
+      "beforeYouGo": [
+        "Acantilado sin proteger. No hay barandillas y el borde no siempre se ve",
+        "Consulta la marea y el oleaje antes de salir: sin mar de fondo no hay espectáculo",
+        "Con viento fuerte del norte, la zona del borde deja de ser recomendable"
+      ],
+      "curatorNote": "La foto de portada de Cantabria, pero sólo un puñado de días al año. Merece esperar el día bueno en lugar de ir por ir.",
+      "pendingData": "Distancia, trazado y punto de sellado pendientes. Los avisos de marea requieren comprobación en campo antes de publicar."
+    },
+    {
+      "routeId": "route:es-cb:hayedo-de-ucieda",
+      "tagline": "El hayedo que se pone de oro en octubre.",
+      "municipality": "Ruente",
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/hayedo-de-ucieda.jpg",
+      "whyGo": "Uno de los hayedos más accesibles del parque natural Saja-Besaya. Se entra caminando desde la pista, sin trepar, y el bosque empieza casi de inmediato.",
+      "best": "El color. Entre finales de octubre y principios de noviembre el hayedo cambia entero, y es el motivo por el que esta ruta está en el catálogo.",
+      "whatYouFind": [
+        "Hayedo maduro con arroyos cruzando el camino",
+        "Pista forestal amplia, cómoda de andar en grupo",
+        "Robles y acebos en las zonas bajas"
+      ],
+      "beforeYouGo": [
+        "El suelo del hayedo resbala con hoja mojada. Calzado con dibujo",
+        "En otoño, el aparcamiento de la entrada se llena temprano"
+      ],
+      "curatorNote": "La hacemos en octubre por el color. Fuera de esa ventana sigue siendo un buen bosque, pero no es la misma ruta.",
+      "pendingData": "Distancia, desnivel y duración pendientes de derivar de fuente autorizada. Fechas del cambio de color: observación propia, no dato."
+    },
+    {
+      "routeId": "route:es-cb:faro-del-caballo",
+      "tagline": "Una escalera de piedra hasta el faro, colgada del mar.",
+      "municipality": "Santoña",
+      "zoneName": "Trasmiera",
+      "image": "assets/routes/faro-del-caballo.jpg",
+      "whyGo": "El faro está al pie del acantilado del Monte Buciero y se baja hasta él por una larga escalera de piedra excavada en la ladera. La imagen es de las más reconocibles del norte, y bajar hasta abajo no es un paseo.",
+      "best": "La escalera vista desde arriba, antes de empezar a bajar. Y el silencio del faro cuando ya no hay nadie.",
+      "whatYouFind": [
+        "Escalera de piedra larga y continua, muy expuesta al mar",
+        "El faro al nivel del agua, con el acantilado encima",
+        "Encinar costero del Monte Buciero en la aproximación"
+      ],
+      "beforeYouGo": [
+        "Lo duro es la subida de vuelta, no la bajada. Hay que reservar piernas",
+        "Sin sombra y con la roca reverberando: en verano, a primera hora",
+        "No es una ruta para bajar con niños pequeños ni con prisa"
+      ],
+      "curatorNote": "La única exigente de estas cinco, y lo es por la vuelta. Si dudas de las rodillas, la vista desde arriba ya justifica el viaje.",
+      "pendingData": "Número de escalones, desnivel y duración pendientes de verificar. No publicamos la cifra que circula sin comprobarla.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/faro-del-caballo-1.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo%C3%B1a_-_trail_7.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/faro-del-caballo-2.jpg",
+          "author": "David Perez",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo%C3%B1a_06_by-dpc.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/faro-del-caballo-3.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo%C3%B1a_-_trail_6.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:santillana-del-mar",
+      "tagline": "Un pueblo entero de piedra, sin un solo tramo feo.",
+      "municipality": "Santillana del Mar",
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/santillana-del-mar.jpg",
+      "whyGo": "Conjunto histórico de primer nivel, con la colegiata románica al final de la calle principal. Se recorre a pie, del todo, y funciona como plan cuando el tiempo no acompaña para el monte.",
+      "best": "La calle empedrada a primera hora, antes de que abran las tiendas y llegue el autobús.",
+      "whatYouFind": [
+        "Colegiata de Santa Juliana y su claustro",
+        "Casonas y torres de los siglos XV a XVIII",
+        "Calles empedradas, sin coches en el casco"
+      ],
+      "beforeYouGo": [
+        "El empedrado es irregular: mal terreno para carrito de bebé y tacón",
+        "A media mañana en temporada alta se llena. Muy distinto a las nueve"
+      ],
+      "curatorNote": "La incluimos porque descubrir Cantabria no es sólo monte, y porque es la que salva un sábado de lluvia.",
+      "pendingData": "Recorrido propuesto y duración pendientes de definir. Horarios y tarifas de la colegiata, pendientes de verificar en la fuente oficial.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/santillana-del-mar-1.jpg",
+          "author": "Luis Fermín TURIEL PEREDO",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Juliana,_Santillana_del_Mar_01.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/santillana-del-mar-2.jpg",
+          "author": "Robot8A",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norte_de_Espa%C3%B1a_Agosto_2020_12_55_49_721000.jpeg"
+        },
+        {
+          "asset": "assets/routes/photos/santillana-del-mar-3.jpg",
+          "author": "José Luis Filpo Cabana",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Juliana._Claustro.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:dunas-de-liencres",
+      "tagline": "Un paseo circular por el sistema de dunas de Liencres.",
+      "municipality": "Piélagos",
+      "zoneName": "Bahía de Santander",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Las Dunas de Liencres forman parte del parque natural de las Dunas de Liencres y Costa Quebrada, declarado en 2021 (Wikipedia). El recorrido es un circuito de unos 3,6 km casi llano, con menos de 50 m de subida: se hace sin prisa.",
+      "best": "Que es corto, llano y circular, y pasa por un espacio natural protegido.",
+      "whatYouFind": [
+        "Dunas del parque natural de las Dunas de Liencres y Costa Quebrada",
+        "Caminos entre las dunas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es un espacio protegido: sigue los caminos marcados y no pises las dunas",
+        "El trazado sale de la red de caminos de OpenStreetMap"
+      ],
+      "curatorNote": "Elegida por ser una salida corta y fácil en un espacio protegido junto a Santander.",
+      "pendingData": "Aparcamiento, accesos y normas de uso del parque pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/dunas-de-liencres-1.jpg",
+          "author": "Pjcsoto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zona_dunal_y_Playa_de_Liencres_(CANTABRIA),_Espa%C3%B1a.JPG"
+        },
+        {
+          "asset": "assets/routes/photos/dunas-de-liencres-2.jpg",
+          "author": "www.webcamsantander.…",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liencres_Playa_de_Canallave_marea_baja_-_panoramio.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/dunas-de-liencres-3.jpg",
+          "author": "www.webcamsantander.…",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ria_de_Mogro_desde_Liencres_marea_baja_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:cabo-mayor-y-matalenas",
+      "tagline": "Del cabo al borde del acantilado, en Santander.",
+      "municipality": "Santander",
+      "zoneName": "Bahía de Santander",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Cabo Mayor es un saliente sobre el Cantábrico al norte de Santander, con acantilados altos, y forma parte del Geoparque de Costa Quebrada (Wikipedia). El paseo, de ida y vuelta, suma 1,8 km.",
+      "best": "Los acantilados de Cabo Mayor, muy cerca de la ciudad.",
+      "whatYouFind": [
+        "Acantilados de Cabo Mayor (Geoparque de Costa Quebrada)",
+        "Tramos de escaleras y de terreno irregular (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El camino pasa junto a cortados: vigila a los niños",
+        "Hay tramos con escalones; no es apto para carritos"
+      ],
+      "curatorNote": "Elegida por ser la costa acantilada más a mano desde Santander.",
+      "pendingData": "Aparcamiento y fuentes pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/cabo-mayor-y-matalenas-1.jpg",
+          "author": "Yago Nan Fernández-Ayala",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CaboMayor.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/cabo-mayor-y-matalenas-2.jpg",
+          "author": "Emilio Gómez Fernández",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bater%C3%ADa_costera_de_Cabo_Mayor.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/cabo-mayor-y-matalenas-3.jpg",
+          "author": "jmghera",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_de_Matale%C3%B1as._Santander._Cantabria._Spain._Europe_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:langre-y-su-mirador",
+      "tagline": "Del pueblo de Langre a su playa, en Ribamontán al Mar.",
+      "municipality": "Ribamontán al Mar",
+      "zoneName": "Trasmiera",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Un paseo corto desde Langre hasta la playa que lleva su nombre. Ida y vuelta por el mismo camino, en algo más de media hora.",
+      "best": "Que es corto: deja tiempo para la playa.",
+      "whatYouFind": [
+        "La playa de Langre",
+        "Caminos entre el pueblo y la costa"
+      ],
+      "beforeYouGo": [
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha",
+        "Consulta la marea si vas a bajar a la arena"
+      ],
+      "curatorNote": "Elegida como salida corta de costa en Trasmiera.",
+      "pendingData": "Accesos a la arena, aparcamiento y avisos de costa pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/langre-y-su-mirador-1.jpg",
+          "author": "No machine-readable author provided. Tony Rotondas assumed (based on copyright claims).",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_de_Langre.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/langre-y-su-mirador-2.jpg",
+          "author": "jmghera",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Near_Galizano._Playa_de_langre_-_panoramio.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/langre-y-su-mirador-3.jpg",
+          "author": "Emilio Gómez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pozas_de_Langre_Cantabria.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:cabo-de-ajo-y-faro",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Trasmiera",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:berria-y-monte-brusco",
+      "tagline": "La playa de Berria y la subida suave al Monte Brusco.",
+      "municipality": "Santoña",
+      "zoneName": "Trasmiera",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "La playa de Berria, en Santoña, mide unos 1.800 m entre el Monte Brusco y el macizo del Buciero, y al sur quedan las marismas de Santoña (Wikipedia). El circuito, de 3,9 km, sube menos de 80 m.",
+      "best": "Juntar playa y un pequeño monte en una salida corta.",
+      "whatYouFind": [
+        "Playa de Berria, con Bandera Azul (Wikipedia)",
+        "Monte Brusco"
+      ],
+      "beforeYouGo": [
+        "El trazado sale de la red de caminos de OpenStreetMap"
+      ],
+      "curatorNote": "Elegida por combinar playa y monte en un circuito fácil.",
+      "pendingData": "Aparcamiento y accesos en temporada de playa pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/berria-y-monte-brusco-1.jpg",
+          "author": "edu1975",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_Berria_-_Santo%C3%B1a,_Cantabria_-_panoramio.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/berria-y-monte-brusco-2.jpg",
+          "author": "Ugo Cuesta",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo%C3%B1ako_Berria_Hondartza_-_panoramio.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/berria-y-monte-brusco-3.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berria.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:monte-buciero-y-fuertes-de-santona",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Trasmiera",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:senda-costera-comillas-san-vicente",
+      "tagline": "De Comillas a San Vicente por la costa de Oyambre.",
+      "municipality": "Comillas · San Vicente de la Barquera",
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Une Comillas y San Vicente de la Barquera por el litoral del parque natural de Oyambre, el espacio protegido que reparten esos municipios (Wikipedia). Son 11,5 km de un pueblo a otro, en una dirección.",
+      "best": "Ir de un pueblo a otro por la costa, sin volver por el mismo camino.",
+      "whatYouFind": [
+        "Litoral del parque natural de Oyambre (Wikipedia)",
+        "Comillas y San Vicente de la Barquera"
+      ],
+      "beforeYouGo": [
+        "Es de ida: organiza la vuelta antes de salir",
+        "Cruza terreno que cubre la marea: consulta la tabla de mareas",
+        "Hay tramos por la calzada de carreteras con tráfico"
+      ],
+      "curatorNote": "Elegida por unir dos de los pueblos más conocidos de la costa occidental.",
+      "pendingData": "Transporte de vuelta, horarios y pasos con marea pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/senda-costera-comillas-san-vicente-1.jpg",
+          "author": "Josejaviervillalbacalles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convento_de_San_Luis,_en_San_Vicente_de_la_Barquera.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/senda-costera-comillas-san-vicente-2.jpg",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camino_Lebaniego,_San_Vicente_de_la_Barquera_06.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:cerro-de-candina-y-sonabia",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Oriental / Asón",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:islares-orinon",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Oriental / Asón",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:fuente-de-y-mirador-del-cable",
+      "tagline": "Arriba del teleférico de Fuente Dé, en los Picos de Europa.",
+      "municipality": "Camaleño",
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "El teleférico de Fuente Dé une la localidad de Fuente Dé con el mirador de El Cable, en los Picos de Europa (Wikipedia). El paseo empieza arriba, a unos 1.780 m (MDT25), y es una ida y vuelta de 2,4 km que llega a casi 1.970 m.",
+      "best": "Caminar a casi 2.000 m con un esfuerzo corto.",
+      "whatYouFind": [
+        "Mirador de El Cable (Picos de Europa)",
+        "Alta montaña a casi 1.970 m (MDT25)"
+      ],
+      "beforeYouGo": [
+        "A esa altura el tiempo cambia rápido: mira la previsión y lleva abrigo",
+        "Hay un tramo de terreno de montaña exigente"
+      ],
+      "curatorNote": "Elegida por poner la alta montaña al alcance de una salida corta.",
+      "pendingData": "Horarios, precio y esperas del teleférico pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/fuente-de-y-mirador-del-cable-1.jpg",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_trail_above_Fuente_D%C3%A9.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/fuente-de-y-mirador-del-cable-2.jpg",
+          "author": "JCNazza",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zona_superior_del_telef%C3%A9rico_de_Fuente_D%C3%A9_-_panoramio_(3).jpg"
+        },
+        {
+          "asset": "assets/routes/photos/fuente-de-y-mirador-del-cable-3.jpg",
+          "author": "JCNazza",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zona_superior_del_telef%C3%A9rico_de_Fuente_D%C3%A9_-_panoramio_(1).jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:puertos-de-aliva",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:pico-jano",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:pena-sagra",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:alto-campoo-y-pico-tres-mares",
+      "tagline": "Al Pico Tres Mares desde lo alto de Alto Campoo.",
+      "municipality": "Hermandad de Campoo de Suso",
+      "zoneName": "Campoo",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Alto Campoo es una estación de esquí y montaña en la cabecera del valle de Campoo, a 24 km de Reinosa (Wikipedia). El recorrido sale a unos 2.000 m (MDT25) y sube hasta casi 2.170 m en una ida y vuelta de 2,5 km.",
+      "best": "Llegar por encima de los 2.100 m con poco más de una hora de marcha.",
+      "whatYouFind": [
+        "Cumbre del Pico Tres Mares, a casi 2.170 m (MDT25)",
+        "Cortados cerca del camino (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "A esa altura el tiempo cambia rápido: mira la previsión y lleva abrigo",
+        "El camino pasa cerca de cortados",
+        "En invierno hay nieve: es una estación de esquí"
+      ],
+      "curatorNote": "Elegida por ser una cumbre alta con un recorrido corto.",
+      "pendingData": "Cómo se llega al inicio, si la carretera o los remontes están abiertos y época practicable pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/alto-campoo-y-pico-tres-mares-1.jpg",
+          "author": "David Casado",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tres_Mares_y_Pena_Labra.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:castro-valnera",
+      "tagline": "Hacia una cumbre de 1.718 m en la cordillera Cantábrica.",
+      "municipality": null,
+      "zoneName": "Valles Pasiegos",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Castro Valnera es una montaña de la cordillera Cantábrica, en el límite entre Burgos y Cantabria, de 1.718 m (Wikipedia). La subida, de ida y vuelta, son 9 km y más de 800 m de desnivel: una salida de día entero.",
+      "best": "Una cumbre de verdad, con más de 800 m de subida.",
+      "whatYouFind": [
+        "Subida hacia la cumbre de Castro Valnera (1.718 m, Wikipedia)",
+        "Más de 5 km de terreno de montaña exigente (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es exigente: unas 5 horas de marcha sin paradas (horario MIDE)",
+        "A esa altura el tiempo cambia rápido: mira la previsión y lleva abrigo"
+      ],
+      "curatorNote": "Elegida como la cumbre exigente del catálogo.",
+      "pendingData": "Aparcamiento en el inicio y estado del camino pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/castro-valnera-1.jpg",
+          "author": "Teofrasto820",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cara_norte_del_Castro_Valnera_desde_el_portillo_de_Ocijo.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/castro-valnera-2.jpg",
+          "author": "AnaisGoepner",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_Castro_Valnera-Montes_de_Valnera-Burgos-Spain.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/castro-valnera-3.jpg",
+          "author": "Rafa Diez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castro_Valnera_desde_el_Bernacho.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:pena-cabarga",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Bahía de Santander",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:pico-dobra",
+      "tagline": "El monte de Torrelavega, con su cruz y su vértice.",
+      "municipality": "Puente Viesgo · San Felices de Buelna · Torrelavega",
+      "zoneName": "Besaya",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "El pico Dobra, o La Capía, es el punto más alto de la sierra del Dobra, entre los ríos Besaya y Pas. En La Peña hay un vértice geodésico junto a una cruz de metal, a 605,6 m, y es un pico muy frecuentado por su cercanía a Torrelavega (Wikipedia). La subida, de ida y vuelta, son 7,7 km.",
+      "best": "La cruz y el vértice de La Peña, sobre el valle de Buelna.",
+      "whatYouFind": [
+        "Vértice geodésico y cruz de La Peña (Wikipedia)",
+        "Sierra del Dobra"
+      ],
+      "beforeYouGo": [
+        "Sube unos 440 m: cuenta con algo menos de 3 horas de marcha (horario MIDE)"
+      ],
+      "curatorNote": "Elegida por ser la subida clásica cerca de Torrelavega.",
+      "pendingData": "Aparcamiento y fuentes pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/pico-dobra-1.jpg",
+          "author": "Uhanu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_Dobra_2.JPG"
+        },
+        {
+          "asset": "assets/routes/photos/pico-dobra-2.jpg",
+          "author": "Javier Polanco",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torrelavega_y_el_Monte_Dobra.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:bosques-del-saja-desde-barcena-mayor",
+      "tagline": "Desde Bárcena Mayor hacia los bosques del Saja.",
+      "municipality": "Los Tojos",
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Bárcena Mayor es una localidad de Los Tojos, a 495 m en el valle del río Argoza (Wikipedia). Desde allí, el recorrido entra en los bosques del valle: 14,3 km de ida y vuelta con unos 550 m de subida.",
+      "best": "Salir de un pueblo de montaña y entrar en el bosque.",
+      "whatYouFind": [
+        "Bárcena Mayor (Wikipedia)",
+        "Bosques del Saja (OpenStreetMap, relación 2788956)"
+      ],
+      "beforeYouGo": [
+        "Es larga: unas 4 h y media de marcha sin paradas (horario MIDE)",
+        "Hay un tramo por la calzada de una carretera con tráfico"
+      ],
+      "curatorNote": "Elegida por unir un pueblo de montaña y el bosque.",
+      "pendingData": "Aparcamiento en Bárcena Mayor y estado del camino pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/bosques-del-saja-desde-barcena-mayor-1.jpg",
+          "author": "Hhfjbaker",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:EspanaDic2010_20101211_10.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/bosques-del-saja-desde-barcena-mayor-2.jpg",
+          "author": "Uhanu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lostojos.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/bosques-del-saja-desde-barcena-mayor-3.jpg",
+          "author": "Rafael Tello",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC01393-B%C3%A1rcena_Mayor(Cantabria).jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:monte-hijedo",
+      "tagline": "Un gran bosque entre Cantabria y Burgos.",
+      "municipality": null,
+      "zoneName": "Valderredible",
+      "image": "assets/routes/intent-nature.jpg",
+      "whyGo": "El monte Hijedo es una gran área boscosa al sur del pantano del Ebro, entre Valderredible y Alfoz de Santa Gadea, con centro de visitantes en Riopanero (Wikipedia). El circuito, de 11 km, es casi llano: sube unos 330 m repartidos.",
+      "best": "Caminar horas dentro de un bosque grande, sin grandes cuestas.",
+      "whatYouFind": [
+        "Bosque del monte Hijedo (Wikipedia)",
+        "Circuito por el bosque (OpenStreetMap, relación 2636360)"
+      ],
+      "beforeYouGo": [
+        "Cuenta con algo más de 3 horas de marcha sin paradas (horario MIDE)"
+      ],
+      "curatorNote": "Elegida como el bosque grande del sur de Cantabria.",
+      "pendingData": "Horario del centro de visitantes, aparcamiento y fuentes pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/monte-hijedo-1.jpg",
+          "author": "Tony Rotondas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Monte_Hijedo_desde_Cantabria.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/monte-hijedo-2.jpg",
+          "author": "Tony Rotondas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caba%C3%B1a_de_Hijedo_1.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/monte-hijedo-3.jpg",
+          "author": "Rowanwindwhistler",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caba%C3%B1aMonteHijedo_6263172---_6263179.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:marismas-de-santona-victoria-y-joyel",
+      "tagline": "La principal zona húmeda de la cornisa cantábrica.",
+      "municipality": null,
+      "zoneName": "Costa Oriental / Asón",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "El parque natural de las Marismas de Santoña, Victoria y Joyel reúne el estuario del Asón y las marismas de Victoria y Joyel, y es la principal zona húmeda de la cornisa cantábrica (Wikipedia).",
+      "best": "Las marismas, un paisaje distinto al resto de la costa.",
+      "whatYouFind": [
+        "Estuario del Asón y marismas de Victoria y Joyel (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Todavía no hay recorrido publicado: el trazado está pendiente"
+      ],
+      "curatorNote": "Elegida por ser el gran espacio de marisma de Cantabria.",
+      "pendingData": "Recorrido, distancia, tiempo y punto de sellado pendientes de grabar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/marismas-de-santona-victoria-y-joyel-1.jpg",
+          "author": "Lourdes Cardenal",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantabria_Santo%C3%B1a_marismas_02_lou.JPG"
+        },
+        {
+          "asset": "assets/routes/photos/marismas-de-santona-victoria-y-joyel-2.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_de_las_Marismas_de_Santo%C3%B1a_5.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/marismas-de-santona-victoria-y-joyel-3.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_de_las_Marismas_de_Santo%C3%B1a_2.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:valle-del-miera",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Valles Pasiegos",
+      "image": "assets/routes/intent-nature.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:nacimiento-del-ason-y-su-cascada",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Oriental / Asón",
+      "image": "assets/routes/intent-water.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:cascada-del-bolao",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/intent-water.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:fontibre-nacimiento-del-ebro",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Campoo",
+      "image": "assets/routes/intent-water.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:barcena-mayor",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:carmona",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Saja-Nansa",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:lierganes",
+      "tagline": "Los barrios de Liérganes por el sendero PR-S 29.",
+      "municipality": "Liérganes",
+      "zoneName": "Valles Pasiegos",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "El sendero señalizado PR-S 29, \"Barrios de Liérganes\", da la vuelta al pueblo uniendo sus barrios. Es un circuito llano de unos 5 km: se pasea más que se camina.",
+      "best": "Que es llano y circular: se empieza y se acaba en el pueblo.",
+      "whatYouFind": [
+        "Sendero señalizado PR-S 29 (OpenStreetMap)",
+        "Los barrios de Liérganes"
+      ],
+      "beforeYouGo": [
+        "El trazado sale de OpenStreetMap; dos tramos sin mapear se han unido por caminos cercanos",
+        "Sigue las marcas del PR si no coinciden con el mapa"
+      ],
+      "curatorNote": "Elegida por ser corta, llana y circular.",
+      "pendingData": "Aparcamiento, fuentes y estado del firme pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/lierganes-1.jpg",
+          "author": "Dutch Uncle",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_de_Li%C3%A9rganes.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/lierganes-2.jpg",
+          "author": "Pacodonderis",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LI%C3%89RGANES_5.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/lierganes-3.jpg",
+          "author": "Jl FilpoC",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_de_los_Ca%C3%B1ones,_Li%C3%A9rganes.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:potes-y-su-casco-antiguo",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:mogrovejo",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:san-vicente-de-la-barquera",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/intent-coast.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:altamira-neocueva-y-entorno",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:comillas-modernista",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Costa Occidental",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:santo-toribio-y-camino-lebaniego",
+      "tagline": "Al monasterio de Santo Toribio por el Camino Lebaniego.",
+      "municipality": "Camaleño",
+      "zoneName": "Liébana",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "El monasterio de Santo Toribio de Liébana, cerca de Potes, guarda el mayor trozo conocido del lignum crucis y su Puerta del Perdón se abre en cada año jubilar lebaniego. Es monumento nacional desde 1953 (Wikipedia). Se llega caminando: 5,6 km de ida y vuelta con unos 200 m de subida.",
+      "best": "Llegar a pie al monasterio, como los peregrinos.",
+      "whatYouFind": [
+        "Monasterio de Santo Toribio de Liébana (Wikipedia)",
+        "Tramo del Camino Lebaniego (OpenStreetMap, relación 7340035)"
+      ],
+      "beforeYouGo": [
+        "Cuenta con algo menos de 2 horas de marcha sin paradas (horario MIDE)"
+      ],
+      "curatorNote": "Elegida por unir un camino de peregrinación y un lugar con historia.",
+      "pendingData": "Horarios de visita del monasterio y aparcamiento pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/santo-toribio-y-camino-lebaniego-1.jpg",
+          "author": "Cruccone",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_SToribio_Liebana_01.JPG"
+        },
+        {
+          "asset": "assets/routes/photos/santo-toribio-y-camino-lebaniego-2.jpg",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santo_Toribio_de_Li%C3%A9bana_18.jpg"
+        }
+      ]
+    },
+    {
+      "routeId": "route:es-cb:iglesias-rupestres-de-valderredible",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Valderredible",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:juliobriga-ciudad-romana",
+      "tagline": "Una selección editorial de Cantabria, en curación.",
+      "municipality": null,
+      "zoneName": "Campoo",
+      "image": "assets/routes/intent-village.jpg",
+      "whyGo": "Esta experiencia forma parte de la selección editorial inicial de Cantabria. Su ficha se completará con una revisión de campo y fuentes primarias antes de tratarla como información operativa.",
+      "best": "El carácter propio del lugar, que motivó su incorporación al catálogo.",
+      "whatYouFind": [
+        "Ficha editorial en preparación",
+        "Métricas, trazado y punto de sellado aún no verificados"
+      ],
+      "beforeYouGo": [
+        "Consulta fuentes oficiales y condiciones locales antes de desplazarte",
+        "No uses esta ficha como información de seguridad o navegación"
+      ],
+      "curatorNote": "La selección está hecha; falta convertirla en una ficha de campo a la altura del catálogo.",
+      "pendingData": "Municipio de referencia, métricas, trazado, punto de sellado y avisos específicos pendientes de verificación en campo."
+    },
+    {
+      "routeId": "route:es-cb:pena-castillo",
+      "tagline": "La cima de Peñacastillo, a 140 m, sin salir de Santander.",
+      "municipality": "Santander",
+      "zoneName": "Bahía de Santander",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "Una subida corta desde el barrio de Peñacastillo hasta la cima de Peña Castillo (140 m según OpenStreetMap). Se hace en una hora sin coger el coche para ir lejos: buena para estrenar el pasaporte.",
+      "best": "Que es corta y está en la ciudad: cabe en una tarde.",
+      "whatYouFind": [
+        "La cima de Peña Castillo, 140 m (OpenStreetMap)",
+        "Caminos del monte sobre el barrio de Peñacastillo"
+      ],
+      "beforeYouGo": [
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha",
+        "Calzado cerrado: parte del camino es de tierra"
+      ],
+      "curatorNote": "Primera ficha que se recorre en campo para la prueba de la app.",
+      "pendingData": "Vistas, estado del camino, accesos y aparcamiento pendientes de comprobar en campo.",
+      "photos": [
+        {
+          "asset": "assets/routes/photos/pena-castillo-1.jpg",
+          "author": "Ninopiña",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1acastillo_vertice.jpg"
+        },
+        {
+          "asset": "assets/routes/photos/pena-castillo-2.jpg",
+          "author": "Luis Fermín TURIEL PEREDO",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1acastillo_norte.jpg"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-cb:descubre",
+      "name": "Descubre Cantabria",
+      "tagline": "Quince lugares para empezar a conocerla",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-CB"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 18,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-cb:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-cb:primera"
+        },
+        {
+          "id": "ms:es-cb:veinte",
+          "threshold": 18,
+          "title": "Cantabria, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-cb:todas",
+          "rewardPayload": {
+            "emblem": "cb-oro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "col:es-cb:bosques",
+      "name": "Bosques de Cantabria",
+      "tagline": "Hayedos, robledales y una rareza",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": []
+    },
+    {
+      "id": "col:es-cb:costa",
+      "name": "La costa quebrada",
+      "tagline": "Acantilados, dunas y faros",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": []
+    },
+    {
+      "id": "col:es-cb:zonas",
+      "name": "Las zonas de Cantabria",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-CB"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 10,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": []
+    },
+    {
+      "id": "col:es-cb:miradores",
+      "name": "Miradores de Cantabria",
+      "tagline": "Asomarse a Cantabria desde arriba",
+      "icon": "🏞",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": []
+    },
+    {
+      "id": "col:es-cb:pueblos",
+      "name": "Pueblos de Cantabria",
+      "tagline": "Calles para recorrer sin prisa",
+      "icon": "🏘",
+      "scope": {
+        "territoryId": "ES-CB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "village"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": []
+    }
+  ]
+}

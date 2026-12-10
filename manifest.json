@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "packs": {
+    "es-cb": {
+      "name": "Cantabria",
+      "contentVersion": 14,
+      "file": "es-cb.json",
+      "sha256": "7d27c39d1d84f888dfc1f3739912bf9bf4b30bff68931dcc0fd8182e6791d913",
+      "bytes": 137216,
+      "map": {
+        "path": "es-cb/map.pmtiles",
+        "sha256": "36a23a1ba631e1fd27229e9d358a91741202d465c63a481bb072f2f915d6b395",
+        "bytes": 20557820
+      }
+    }
+  }
+}
