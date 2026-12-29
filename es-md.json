@@ -1,0 +1,3911 @@
+{
+  "contentVersion": 22,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MD",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Comunidad de Madrid",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MD-guadarrama",
+      "parentId": "ES-MD",
+      "level": "zone",
+      "name": "Sierra de Guadarrama",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MD-sierra-norte",
+      "parentId": "ES-MD",
+      "level": "zone",
+      "name": "Sierra Norte",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-MD-sur-este-ciudad",
+      "parentId": "ES-MD",
+      "level": "zone",
+      "name": "Sur, este y ciudad",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-md:laguna-grande-de-penalara",
+      "slug": "laguna-grande-de-penalara",
+      "name": "Laguna Grande de Peñalara",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6064,
+        "elevationGainMeters": 204,
+        "elevationLossMeters": 202,
+        "durationMinutes": 115,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 60
+          },
+          {
+            "kind": "altitude",
+            "value": 2040
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 9090732 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.840834,
+          "lon": -3.957088,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.83987,
+        "lon": -3.95744,
+        "source": "OpenStreetMap w65237086 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:cumbre-de-penalara",
+      "slug": "cumbre-de-penalara",
+      "name": "Cumbre de Peñalara",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9933,
+        "elevationGainMeters": 583,
+        "elevationLossMeters": 582,
+        "durationMinutes": 230,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 2424
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 9090850 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.85002,
+          "lon": -3.956053,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.85004,
+        "lon": -3.95607,
+        "source": "OpenStreetMap n840703994 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:siete-picos",
+      "slug": "siete-picos",
+      "name": "Siete Picos",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6695,
+        "elevationGainMeters": 414,
+        "elevationLossMeters": 411,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 600
+          },
+          {
+            "kind": "altitude",
+            "value": 2122
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.781096,
+          "lon": -4.035549,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.78166,
+        "lon": -4.0376,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:camino-schmidt",
+      "slug": "camino-schmidt",
+      "name": "Camino Schmidt",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6178,
+        "elevationGainMeters": 482,
+        "elevationLossMeters": 122,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 50
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1897
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8657823 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.790974,
+          "lon": -4.009108,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.78866,
+        "lon": -4.04533,
+        "source": "OpenStreetMap n283436443 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:calzada-romana-de-la-fuenfria",
+      "slug": "calzada-romana-de-la-fuenfria",
+      "name": "Calzada romana de la Fuenfría",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9312,
+        "elevationGainMeters": 505,
+        "elevationLossMeters": 503,
+        "durationMinutes": 200,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "history",
+        "forest",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1792
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.79222,
+          "lon": -4.059846,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.79222,
+        "lon": -4.05985,
+        "source": "OpenStreetMap n283435746 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:valle-de-la-barranca",
+      "slug": "valle-de-la-barranca",
+      "name": "Valle de La Barranca",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3398,
+        "elevationGainMeters": 167,
+        "elevationLossMeters": 164,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 1557
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.766865,
+          "lon": -3.994697,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.76687,
+        "lon": -3.9947,
+        "source": "OpenStreetMap n2990958902 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:bola-del-mundo",
+      "slug": "bola-del-mundo",
+      "name": "Bola del Mundo",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6543,
+        "elevationGainMeters": 406,
+        "elevationLossMeters": 407,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 90
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 2259
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.785557,
+          "lon": -3.9786,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.78469,
+        "lon": -3.97975,
+        "source": "OpenStreetMap n1260549885 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:cuerda-larga",
+      "slug": "cuerda-larga",
+      "name": "Cuerda Larga",
+      "routeType": "pointToPoint",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 18741,
+        "elevationGainMeters": 928,
+        "elevationLossMeters": 1018,
+        "durationMinutes": 395,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 2375
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8727512 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.827906,
+          "lon": -3.830296,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.79948,
+        "lon": -3.93288,
+        "source": "OpenStreetMap n26863148 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:el-yelmo",
+      "slug": "el-yelmo",
+      "name": "El Yelmo, en La Pedriza",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 3636,
+        "elevationGainMeters": 428,
+        "elevationLossMeters": 424,
+        "durationMinutes": 140,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 1740
+          },
+          {
+            "kind": "altitude",
+            "value": 1709
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.758726,
+          "lon": -3.870576,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.75873,
+        "lon": -3.87061,
+        "source": "OpenStreetMap n364099232 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:charca-verde",
+      "slug": "charca-verde",
+      "name": "Charca Verde",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4483,
+        "elevationGainMeters": 164,
+        "elevationLossMeters": 160,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.764175,
+          "lon": -3.905116,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.76415,
+        "lon": -3.90527,
+        "source": "OpenStreetMap w74321983 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:cascadas-del-purgatorio",
+      "slug": "cascadas-del-purgatorio",
+      "name": "Cascadas del Purgatorio",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 12581,
+        "elevationGainMeters": 249,
+        "elevationLossMeters": 253,
+        "durationMinutes": 195,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "waterfall",
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 9091141 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.84957,
+          "lon": -3.860491,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.84934,
+        "lon": -3.86028,
+        "source": "OpenStreetMap n345781424 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:el-paular-y-bosque-finlandes",
+      "slug": "el-paular-y-bosque-finlandes",
+      "name": "El Paular y el Bosque Finlandés",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2872,
+        "elevationGainMeters": 11,
+        "elevationLossMeters": 10,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "forest",
+        "nature",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 21436620 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.890379,
+          "lon": -3.884829,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.88991,
+        "lon": -3.88343,
+        "source": "OpenStreetMap n8830597417 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:monte-abantos",
+      "slug": "monte-abantos",
+      "name": "Monte Abantos",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8411,
+        "elevationGainMeters": 696,
+        "elevationLossMeters": 696,
+        "durationMinutes": 235,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1749
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.616188,
+          "lon": -4.150886,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.61609,
+        "lon": -4.15084,
+        "source": "OpenStreetMap n285908320 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:silla-de-felipe-ii",
+      "slug": "silla-de-felipe-ii",
+      "name": "Silla de Felipe II",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4950,
+        "elevationGainMeters": 186,
+        "elevationLossMeters": 186,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-guadarrama"
+      ],
+      "primaryTerritoryId": "ES-MD-guadarrama",
+      "tags": [
+        "history",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 220
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.568337,
+          "lon": -4.152349,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.56854,
+        "lon": -4.15254,
+        "source": "OpenStreetMap n285895835 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:hayedo-de-montejo",
+      "slug": "hayedo-de-montejo",
+      "name": "Dehesa de Montejo, junto al hayedo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5566,
+        "elevationGainMeters": 137,
+        "elevationLossMeters": 133,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 710
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 21437907 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.078609,
+          "lon": -3.515391,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.05935,
+        "lon": -3.5303,
+        "source": "OpenStreetMap n260224101 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:abedular-de-canencia",
+      "slug": "abedular-de-canencia",
+      "name": "Abedular de Canencia",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1891,
+        "elevationGainMeters": 49,
+        "elevationLossMeters": 51,
+        "durationMinutes": 35,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1506
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.874525,
+          "lon": -3.769155,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.8745,
+        "lon": -3.76926,
+        "source": "OpenStreetMap n10706971215 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:chorrera-de-los-litueros",
+      "slug": "chorrera-de-los-litueros",
+      "name": "Chorrera de los Litueros",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4098,
+        "elevationGainMeters": 132,
+        "elevationLossMeters": 133,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "waterfall",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 210
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.146499,
+          "lon": -3.572752,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.14656,
+        "lon": -3.57271,
+        "source": "OpenStreetMap n3710388797 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:puebla-de-la-sierra",
+      "slug": "puebla-de-la-sierra",
+      "name": "Puebla de la Sierra",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8537,
+        "elevationGainMeters": 344,
+        "elevationLossMeters": 344,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "village",
+        "nature",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 1560
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.983325,
+          "lon": -3.445721,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.98344,
+        "lon": -3.4433,
+        "source": "OpenStreetMap n11252530453 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:patones-de-arriba",
+      "slug": "patones-de-arriba",
+      "name": "Patones de Arriba",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 10218,
+        "elevationGainMeters": 463,
+        "elevationLossMeters": 463,
+        "durationMinutes": 205,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "village",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 10740908 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.896555,
+          "lon": -3.479417,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.866,
+        "lon": -3.49276,
+        "source": "OpenStreetMap n718656934 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:ponton-de-la-oliva",
+      "slug": "ponton-de-la-oliva",
+      "name": "Pontón de la Oliva",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 15402,
+        "elevationGainMeters": 168,
+        "elevationLossMeters": 163,
+        "durationMinutes": 220,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "history",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 10160344 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.882503,
+          "lon": -3.442284,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.88339,
+        "lon": -3.4419,
+        "source": "OpenStreetMap w312065377 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:buitrago-del-lozoya",
+      "slug": "buitrago-del-lozoya",
+      "name": "Buitrago y la presa de Puentes Viejas",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 18323,
+        "elevationGainMeters": 303,
+        "elevationLossMeters": 303,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "history",
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "road",
+            "value": 1970
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 21432241 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.989884,
+          "lon": -3.636599,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.99457,
+        "lon": -3.63427,
+        "source": "OpenStreetMap n9643903133 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:cascada-del-hervidero",
+      "slug": "cascada-del-hervidero",
+      "name": "Cascada del Hervidero",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8636,
+        "elevationGainMeters": 139,
+        "elevationLossMeters": 143,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sierra-norte"
+      ],
+      "primaryTerritoryId": "ES-MD-sierra-norte",
+      "tags": [
+        "waterfall",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.707459,
+          "lon": -3.619892,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.70734,
+        "lon": -3.61951,
+        "source": "OpenStreetMap n5403988296 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:laguna-del-campillo",
+      "slug": "laguna-del-campillo",
+      "name": "Laguna del Campillo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5453,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.319175,
+          "lon": -3.501474,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.31914,
+        "lon": -3.51091,
+        "source": "OpenStreetMap w572512024 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:chinchon",
+      "slug": "chinchon",
+      "name": "Chinchón y su castillo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3022,
+        "elevationGainMeters": 29,
+        "elevationLossMeters": 26,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "village",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.136296,
+          "lon": -3.422425,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.13037,
+        "lon": -3.42564,
+        "source": "OpenStreetMap n10652748403 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:castanar-de-rozas",
+      "slug": "castanar-de-rozas",
+      "name": "Castañar de Rozas de Puerto Real",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6047,
+        "elevationGainMeters": 187,
+        "elevationLossMeters": 187,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.313025,
+          "lon": -4.520727,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.31467,
+        "lon": -4.51997,
+        "source": "OpenStreetMap w179272449 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:pantano-de-san-juan",
+      "slug": "pantano-de-san-juan",
+      "name": "Pantano de San Juan",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3697,
+        "elevationGainMeters": 85,
+        "elevationLossMeters": 82,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.378845,
+          "lon": -4.328383,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.37898,
+        "lon": -4.32795,
+        "source": "OpenStreetMap n12120451044 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:casa-de-campo",
+      "slug": "casa-de-campo",
+      "name": "Casa de Campo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3243,
+        "elevationGainMeters": 61,
+        "elevationLossMeters": 57,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "forest",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.419823,
+          "lon": -3.743755,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.42257,
+        "lon": -3.73527,
+        "source": "OpenStreetMap n1052390712 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-md:manzanares-en-el-pardo",
+      "slug": "manzanares-en-el-pardo",
+      "name": "El Manzanares en El Pardo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2765,
+        "elevationGainMeters": 38,
+        "elevationLossMeters": 37,
+        "durationMinutes": 45,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MD",
+        "ES-MD-sur-este-ciudad"
+      ],
+      "primaryTerritoryId": "ES-MD-sur-este-ciudad",
+      "tags": [
+        "nature",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-13"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.530268,
+          "lon": -3.785274,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.53025,
+        "lon": -3.78534,
+        "source": "OpenStreetMap n13059588443 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-md:laguna-grande-de-penalara",
+      "tagline": "Agua de hielo a la sombra de la cumbre.",
+      "municipality": "Rascafría",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/laguna-grande-de-penalara-1.jpg",
+      "whyGo": "La Laguna Grande está al pie de Peñalara, dentro del parque nacional (Wikipedia). El sendero RV 7 sale del puerto de Cotos y llega a su orilla (OpenStreetMap).",
+      "best": "Llegar al borde y tener la pared del circo enfrente.",
+      "whatYouFind": [
+        "La Laguna Grande de Peñalara (OpenStreetMap)",
+        "El mirador de Javier, de camino (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay un cupo diario de visitantes y de coches en Cotos: ve temprano",
+        "En invierno hay nieve y hielo",
+        "No te bañes ni salgas del camino señalizado",
+        "Unas 1 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el paisaje glaciar más accesible de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/laguna-grande-de-penalara-1.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_Grande_de_Pe%C3%B1alara_01.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/laguna-grande-de-penalara-2.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_grande_de_Pe%C3%B1alara.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Icy water in the shadow of the summit.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Laguna Grande lies at the foot of Peñalara, inside the national park (Wikipedia). The RV 7 trail leaves the Cotos pass and reaches its shore (OpenStreetMap).",
+          "best": "Reaching the edge with the cirque wall in front of you.",
+          "whatYouFind": [
+            "The Laguna Grande de Peñalara (OpenStreetMap)",
+            "The Mirador de Javier, on the way (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is a daily limit on visitors and on cars at Cotos: go early",
+            "In winter there is snow and ice",
+            "Do not swim or leave the marked path",
+            "About 1 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most accessible glacial landscape in Madrid.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:cumbre-de-penalara",
+      "tagline": "El techo de Madrid.",
+      "municipality": "Rascafría",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/cumbre-de-penalara-1.jpg",
+      "whyGo": "Con 2.428 metros es la montaña más alta de la sierra de Guadarrama y de las provincias de Madrid y Segovia (Wikipedia). El sendero RV 2 sube desde Cotos (OpenStreetMap).",
+      "best": "Pisar la cima y ver las dos provincias.",
+      "whatYouFind": [
+        "La cumbre de Peñalara (OpenStreetMap)",
+        "La Hermana Mayor, en la cuerda (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay un cupo diario de visitantes y de coches en Cotos: ve temprano",
+        "Es alta montaña: en invierno exige material y experiencia",
+        "Mira la previsión de viento antes de salir",
+        "Unas 3 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cima de la comunidad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/cumbre-de-penalara-1.jpg",
+          "author": "Roman Santos from Madrid, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_de_Pe%C3%B1alara_(2671533685).jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/cumbre-de-penalara-2.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cara_norte_del_pico_de_Pe%C3%B1alara.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of Madrid.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "At 2,428 metres it is the highest mountain in the Sierra de Guadarrama and in the provinces of Madrid and Segovia (Wikipedia). The RV 2 trail climbs from Cotos (OpenStreetMap).",
+          "best": "Standing on the summit and seeing both provinces.",
+          "whatYouFind": [
+            "The summit of Peñalara (OpenStreetMap)",
+            "The Hermana Mayor, on the ridge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is a daily limit on visitors and on cars at Cotos: go early",
+            "It is high mountain terrain: in winter it takes gear and experience",
+            "Check the wind forecast before setting off",
+            "About 3 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the region's summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:siete-picos",
+      "tagline": "Un dragón de piedra sobre los pinares.",
+      "municipality": "Cercedilla",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/siete-picos-1.jpg",
+      "whyGo": "Siete Picos es la cresta de roca que se levanta al oeste del puerto de Navacerrada. El camino sigue la cuerda desde el puerto (OpenStreetMap).",
+      "best": "Ir contando los picos según se pasan.",
+      "whatYouFind": [
+        "Las rocas de Siete Picos (OpenStreetMap)",
+        "La pradera de Siete Picos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La zona final es de roca: hay que mirar dónde se pisa",
+        "En invierno suele haber nieve",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una de las siluetas más reconocibles de Guadarrama.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/siete-picos-1.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siete_picos_y_guarramillas.JPG"
+        },
+        {
+          "asset": "pack:es-md/photos/siete-picos-2.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siete_Picos_Sexto_Pico.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A stone dragon above the pine woods.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "Siete Picos is the rocky ridge rising west of the Navacerrada pass. The path follows the ridge from the pass (OpenStreetMap).",
+          "best": "Counting the peaks as you pass them.",
+          "whatYouFind": [
+            "The Siete Picos rocks (OpenStreetMap)",
+            "The Siete Picos meadow (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The final section is rock: watch where you step",
+            "In winter there is usually snow",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one of the most recognisable silhouettes of Guadarrama.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:camino-schmidt",
+      "tagline": "La travesía clásica entre dos puertos.",
+      "municipality": "Cercedilla",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/camino-schmidt-1.jpg",
+      "whyGo": "El camino Schmidt, señalizado como PR-M 6 y SG 5, cruza el pinar por la ladera norte de Siete Picos y pasa por el collado Ventoso (OpenStreetMap).",
+      "best": "Caminar a la sombra casi todo el tiempo.",
+      "whatYouFind": [
+        "El collado Ventoso (OpenStreetMap)",
+        "La fuente Ventoso, junto al collado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Empieza y acaba en sitios distintos: organiza la vuelta",
+        "Con nieve o hielo cambia por completo",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el sendero histórico del pinar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/camino-schmidt-1.jpg",
+          "author": "Arturo Francisco Barbero",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinar_de_la_Acebeda.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/camino-schmidt-2.jpg",
+          "author": "Manuel Velazquez",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CARRETERA_DE_LA_REPUBLICA_MUY_NEVADA_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The classic crossing between two passes.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Camino Schmidt, waymarked as PR-M 6 and SG 5, crosses the pine wood along the north side of Siete Picos and passes the Ventoso pass (OpenStreetMap).",
+          "best": "Walking in the shade almost the whole time.",
+          "whatYouFind": [
+            "The Ventoso pass (OpenStreetMap)",
+            "The Ventoso spring, next to the pass (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It starts and ends in different places: plan your return",
+            "With snow or ice it changes completely",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the historic trail of the pine wood.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:calzada-romana-de-la-fuenfria",
+      "tagline": "Subir un puerto por la vía de los romanos.",
+      "municipality": "Cercedilla",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/calzada-romana-de-la-fuenfria-1.jpg",
+      "whyGo": "La calzada unía Segovia con Miaccum y Toledo por el puerto de la Fuenfría, y su obra fue muy transformada por reformas posteriores (Wikipedia). Se sube desde Las Dehesas, en Cercedilla (OpenStreetMap).",
+      "best": "Alcanzar el puerto por donde se ha cruzado la sierra durante siglos.",
+      "whatYouFind": [
+        "Los restos de la calzada (Wikipedia)",
+        "El puerto de la Fuenfría (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El empedrado resbala con agua o hielo",
+        "Unas 3 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir historia y pinar en la misma subida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/calzada-romana-de-la-fuenfria-1.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calzada_romana_y_valle_de_la_Fuenfr%C3%ADa.JPG"
+        },
+        {
+          "asset": "pack:es-md/photos/calzada-romana-de-la-fuenfria-2.jpg",
+          "author": "Arturo Francisco Barbero",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordel_de_Santillana_y_Calzada_Romana_de_la_Fuenfr%C3%ADa.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Climbing a pass along the Romans' road.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The road linked Segovia with Miaccum and Toledo over the Fuenfría pass, and it was heavily altered by later works (Wikipedia). The climb starts at Las Dehesas, in Cercedilla (OpenStreetMap).",
+          "best": "Reaching the pass where people have crossed the mountains for centuries.",
+          "whatYouFind": [
+            "The remains of the road (Wikipedia)",
+            "The Fuenfría pass (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The paving is slippery when wet or icy",
+            "About 3 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining history and pine wood in the same climb.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:valle-de-la-barranca",
+      "tagline": "Pinar, fuentes y la Maliciosa enfrente.",
+      "municipality": "Navacerrada",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/valle-de-la-barranca-1.jpg",
+      "whyGo": "La Barranca es el valle que sube desde Navacerrada hacia la sierra. El camino remonta el pinar hasta la fuente del Mingo (OpenStreetMap).",
+      "best": "Parar en la fuente y escuchar el arroyo.",
+      "whatYouFind": [
+        "La fuente del Mingo (OpenStreetMap)",
+        "La zona recreativa de Las Vueltas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En fin de semana el aparcamiento se llena pronto",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una entrada corta y amable a la sierra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/valle-de-la-barranca-1.jpg",
+          "author": "Deensel",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanatorio_de_la_Barranca,_Navacerrada,_Spain.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pine wood, springs and La Maliciosa opposite.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "La Barranca is the valley that climbs from Navacerrada towards the mountains. The path goes up through the pine wood to the Mingo spring (OpenStreetMap).",
+          "best": "Stopping at the spring and listening to the stream.",
+          "whatYouFind": [
+            "The Mingo spring (OpenStreetMap)",
+            "The Las Vueltas picnic area (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At weekends the car park fills up early",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a short, friendly way into the mountains.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:bola-del-mundo",
+      "tagline": "La cima de las antenas.",
+      "municipality": "Cercedilla",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/bola-del-mundo-1.jpg",
+      "whyGo": "El alto de las Guarramillas, conocido como Bola del Mundo, se alza sobre el puerto de Navacerrada (OpenStreetMap). El track llega a 2.259 metros según el modelo del terreno del IGN.",
+      "best": "Mirar la Maliciosa y la Cuerda Larga desde arriba.",
+      "whatYouFind": [
+        "La cumbre de las Guarramillas (OpenStreetMap)",
+        "El puerto de Navacerrada, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El viento pega fuerte arriba",
+        "En invierno hay nieve y hielo",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar vistas de alta montaña con una subida corta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/bola-del-mundo-1.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bola_del_Mundo_desde_La_Maliciosa.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/bola-del-mundo-2.jpg",
+          "author": "DrTW at Dutch Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bola-del-Mundo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The summit with the antennas.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Alto de las Guarramillas, known as Bola del Mundo, rises above the Navacerrada pass (OpenStreetMap). The track reaches 2,259 metres according to the IGN terrain model.",
+          "best": "Looking at La Maliciosa and the Cuerda Larga from above.",
+          "whatYouFind": [
+            "The summit of Las Guarramillas (OpenStreetMap)",
+            "The Navacerrada pass, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The wind is strong at the top",
+            "In winter there is snow and ice",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for giving high-mountain views with a short climb.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:cuerda-larga",
+      "tagline": "La sierra entera de una tirada.",
+      "municipality": "Manzanares el Real",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/cuerda-larga-1.jpg",
+      "whyGo": "La Cuerda Larga es uno de los principales ramales de Guadarrama, con 16 kilómetros en línea recta (Wikipedia). El PR-M 11 la recorre de Navacerrada a la Morcuera (OpenStreetMap).",
+      "best": "Caminar horas sin bajar de la cresta.",
+      "whatYouFind": [
+        "La Cabeza de Hierro Mayor (OpenStreetMap)",
+        "El puerto de la Morcuera, al final (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Son casi 19 kilómetros sin sombra ni agua segura",
+        "Empieza y acaba en puertos distintos",
+        "Unas 6 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran travesía de altura de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/cuerda-larga-1.jpg",
+          "author": "CARLOS TEIXIDOR CADENAS",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_Guadarrama._Al_fondo_la_%22Cuerda_Larga%22._Comunidad_de_Madrid._Espa%C3%B1a,_Spain.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/cuerda-larga-2.jpg",
+          "author": "Ignacio Pérez Anguio",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Cuerda_Larga_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The whole range in one go.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Cuerda Larga is one of the main branches of Guadarrama, 16 kilometres long in a straight line (Wikipedia). The PR-M 11 follows it from Navacerrada to La Morcuera (OpenStreetMap).",
+          "best": "Walking for hours without leaving the ridge.",
+          "whatYouFind": [
+            "Cabeza de Hierro Mayor (OpenStreetMap)",
+            "The Morcuera pass, at the end (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Almost 19 kilometres with no shade or reliable water",
+            "It starts and ends at different passes",
+            "About 6 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Madrid's great high-level crossing.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:el-yelmo",
+      "tagline": "La gran roca de La Pedriza.",
+      "municipality": "Manzanares el Real",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/el-yelmo-1.jpg",
+      "whyGo": "El Yelmo, también llamado Peña del Diezmo, es un risco de 1.717 metros en La Pedriza (Wikipedia). El camino sube entre bloques de granito hasta su base (OpenStreetMap).",
+      "best": "Sentarse en el prado con la pared encima.",
+      "whatYouFind": [
+        "El risco de El Yelmo (Wikipedia)",
+        "El mirador del Tranco, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La ruta acaba al pie: subir a la cima es trepar",
+        "El laberinto de rocas despista con niebla",
+        "Unas 2 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la imagen de La Pedriza.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/el-yelmo-1.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_El_Yelmo.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/el-yelmo-2.jpg",
+          "author": "Miguel303xm",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Yelmo_summit.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The great rock of La Pedriza.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "El Yelmo, also called Peña del Diezmo, is a 1,717-metre crag in La Pedriza (Wikipedia). The path climbs among granite boulders to its base (OpenStreetMap).",
+          "best": "Sitting in the meadow with the rock face above.",
+          "whatYouFind": [
+            "The El Yelmo crag (Wikipedia)",
+            "The Tranco viewpoint, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The route ends at the foot: reaching the top means climbing",
+            "The maze of rocks is confusing in fog",
+            "About 2 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the image of La Pedriza.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:charca-verde",
+      "tagline": "El Manzanares recién nacido, entre granito.",
+      "municipality": "Manzanares el Real",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/charca-verde-1.jpg",
+      "whyGo": "El camino remonta el Manzanares desde Canto Cochino hasta la Charca Verde, una poza en el corazón de La Pedriza (OpenStreetMap).",
+      "best": "El color del agua contra la roca clara.",
+      "whatYouFind": [
+        "La Charca Verde (OpenStreetMap)",
+        "El río Manzanares entre bloques de granito"
+      ],
+      "beforeYouGo": [
+        "El aparcamiento de Canto Cochino tiene cupo de coches y barrera: ve temprano",
+        "Respeta la señalización sobre el baño",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por enseñar La Pedriza sin subir a los riscos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/charca-verde-1.jpg",
+          "author": "SGGREDIAGA",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curso_alto_del_Manzanares_Charca_Verde_en_la_Pedriza.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/charca-verde-2.jpg",
+          "author": "Carlos Delgado",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedriza-Manzanares-3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The newborn Manzanares, among granite.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The path follows the Manzanares up from Canto Cochino to the Charca Verde, a pool in the heart of La Pedriza (OpenStreetMap).",
+          "best": "The colour of the water against the pale rock.",
+          "whatYouFind": [
+            "The Charca Verde (OpenStreetMap)",
+            "The Manzanares river among granite boulders"
+          ],
+          "beforeYouGo": [
+            "The Canto Cochino car park has a car quota and a barrier: go early",
+            "Respect the signs about swimming",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for showing La Pedriza without climbing the crags.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:cascadas-del-purgatorio",
+      "tagline": "Senda cerrada por el parque desde octubre de 2026.",
+      "municipality": "Rascafría",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/cascadas-del-purgatorio-1.jpg",
+      "whyGo": "Las cascadas del Purgatorio están en la cabecera del valle del Lozoya, en la vertiente norte de la Cuerda Larga (Wikipedia). El RV 6.2 sale del puente del Perdón (OpenStreetMap).",
+      "best": "Oír el agua antes de verla.",
+      "whatYouFind": [
+        "La cascada del Purgatorio (OpenStreetMap)",
+        "El puente del Perdón, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No vayas ahora: el parque nacional cerró la senda el 10 de octubre de 2026 por daños de las lluvias. Mira en su web si ya ha reabierto",
+        "La pasarela y la roca resbalan con agua o hielo",
+        "En verano el caudal baja",
+        "Unas 3 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cascada más querida del Lozoya.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/cascadas-del-purgatorio-1.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascadas_del_Purgatorio_01.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/cascadas-del-purgatorio-2.jpg",
+          "author": "Maroto el bellaco",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascada_del_Purgatorio-Rascafr%C3%ADa.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Path closed by the park since October 2026.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Purgatorio waterfalls lie at the head of the Lozoya valley, on the north side of the Cuerda Larga (Wikipedia). The RV 6.2 starts at the Perdón bridge (OpenStreetMap).",
+          "best": "Hearing the water before you see it.",
+          "whatYouFind": [
+            "The Purgatorio waterfall (OpenStreetMap)",
+            "The Perdón bridge, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not go now: the national park closed the path on 10 October 2026 because of rain damage. Check its website to see if it has reopened",
+            "The walkway and the rock are slippery when wet or icy",
+            "In summer the flow drops",
+            "About 3 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best-loved waterfall of the Lozoya.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:el-paular-y-bosque-finlandes",
+      "tagline": "Un monasterio y un lago del norte.",
+      "municipality": "Rascafría",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/el-paular-y-bosque-finlandes-1.jpg",
+      "whyGo": "Santa María de El Paular es una abadía benedictina de Rascafría (Wikipedia). El paseo une el pueblo con el monasterio y pasa junto al Bosque Finlandés, con su embarcadero (OpenStreetMap).",
+      "best": "El reflejo de los árboles en el estanque.",
+      "whatYouFind": [
+        "El Bosque Finlandés y su embarcadero (OpenStreetMap)",
+        "El monasterio de El Paular (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Es un paseo llano, bueno para empezar",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por caber en una tarde con niños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/el-paular-y-bosque-finlandes-1.jpg",
+          "author": "Carlos Delgado",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Mar%C3%ADa_de_El_Paular_-_01.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/el-paular-y-bosque-finlandes-2.jpg",
+          "author": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbol_curvado_*_Crooked_tree_(15227606482).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A monastery and a northern lake.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "Santa María de El Paular is a Benedictine abbey in Rascafría (Wikipedia). The walk links the village with the monastery and passes the Bosque Finlandés, with its jetty (OpenStreetMap).",
+          "best": "The reflection of the trees in the pond.",
+          "whatYouFind": [
+            "The Bosque Finlandés and its jetty (OpenStreetMap)",
+            "The El Paular monastery (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is a flat walk, good for starting out",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for fitting into an afternoon with children.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:monte-abantos",
+      "tagline": "El balcón sobre El Escorial.",
+      "municipality": "San Lorenzo de El Escorial",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/monte-abantos-1.jpg",
+      "whyGo": "Abantos es el monte que guarda San Lorenzo de El Escorial. El camino sube por el pinar desde el pueblo hasta la cruz de la cumbre (OpenStreetMap).",
+      "best": "Ver el monasterio desde arriba.",
+      "whatYouFind": [
+        "La cumbre y la cruz de Abantos (OpenStreetMap)",
+        "Los miradores de la subida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es seguida: lleva agua",
+        "Unas 3 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por mirar el monasterio desde donde mejor se entiende.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/monte-abantos-1.jpg",
+          "author": "David Mapletoft",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freedom!_-_Alpedrete,_Spain.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/monte-abantos-2.jpg",
+          "author": "Benjamín Núñez González",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Abantos_desde_el_Escorial,_Madrid,_2018_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The balcony above El Escorial.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "Abantos is the mountain that watches over San Lorenzo de El Escorial. The path climbs through the pine wood from the town to the summit cross (OpenStreetMap).",
+          "best": "Seeing the monastery from above.",
+          "whatYouFind": [
+            "The summit and cross of Abantos (OpenStreetMap)",
+            "The viewpoints on the way up (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is steady: bring water",
+            "About 3 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for looking at the monastery from where it makes most sense.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:silla-de-felipe-ii",
+      "tagline": "Donde dicen que el rey miraba su obra.",
+      "municipality": "San Lorenzo de El Escorial",
+      "zoneName": "Sierra de Guadarrama",
+      "image": "pack:es-md/photos/silla-de-felipe-ii-1.jpg",
+      "whyGo": "La Silla de Felipe II son unas plataformas labradas en un canchal de granito. Según la tradición, desde allí el rey observaba la construcción del monasterio (Wikipedia).",
+      "best": "Sentarse en la piedra con el monasterio al fondo.",
+      "whatYouFind": [
+        "Los escalones tallados en la roca (Wikipedia)",
+        "El bosque de La Herrería (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El último tramo tiene escalones",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su historia y porque la vista está a un paseo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/silla-de-felipe-ii-1.jpg",
+          "author": "Esetena",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silla_de_Felipe_II.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/silla-de-felipe-ii-2.jpg",
+          "author": "Francesco Bini",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_lorenzo_del_escorial,_Silla_de_Felipe_II,_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where they say the king watched his work.",
+          "zoneName": "Sierra de Guadarrama",
+          "whyGo": "The Silla de Felipe II is a set of platforms carved into a granite outcrop. According to tradition, the king watched the building of the monastery from there (Wikipedia).",
+          "best": "Sitting on the stone with the monastery in the background.",
+          "whatYouFind": [
+            "The steps carved into the rock (Wikipedia)",
+            "The La Herrería forest (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The last stretch has steps",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its history and because the view is a stroll away.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:hayedo-de-montejo",
+      "tagline": "El robledal vecino del hayedo más famoso de Madrid.",
+      "municipality": "Montejo de la Sierra",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/hayedo-de-montejo-1.jpg",
+      "whyGo": "Montejo de la Sierra guarda un hayedo de 250 hectáreas, uno de los más meridionales (Wikipedia). Esta ruta recorre la dehesa boyal del pueblo en circuito y no entra en el hayedo (OpenStreetMap).",
+      "best": "Volver al pueblo por otro camino.",
+      "whatYouFind": [
+        "La dehesa boyal de Montejo (OpenStreetMap)",
+        "El casco de Montejo de la Sierra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Al hayedo solo se entra con visita guiada y reserva previa: es gratis",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque la dehesa se puede andar cualquier día.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/hayedo-de-montejo-1.jpg",
+          "author": "Jarmad78",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hayedo_Montejo.JPG"
+        },
+        {
+          "asset": "pack:es-md/photos/hayedo-de-montejo-2.jpg",
+          "author": "Dapatxi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hayedo_de_Montejo_comienzos_de_oto%C3%B1o.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The oak wood next to Madrid's most famous beech wood.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "Montejo de la Sierra has a 250-hectare beech wood, one of the southernmost (Wikipedia). This route makes a loop through the village's common pasture and does not enter the beech wood (OpenStreetMap).",
+          "best": "Returning to the village by another path.",
+          "whatYouFind": [
+            "The Montejo common pasture (OpenStreetMap)",
+            "The old town of Montejo de la Sierra (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You can only enter the beech wood on a guided visit booked ahead: it is free",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because the pasture can be walked any day.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:abedular-de-canencia",
+      "tagline": "Corteza blanca en un puerto de Madrid.",
+      "municipality": "Canencia",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/abedular-de-canencia-1.jpg",
+      "whyGo": "El puerto de Canencia está en la vertiente sur de la sierra (Wikipedia). Desde él se baja en un paseo corto hasta el abedular (OpenStreetMap).",
+      "best": "Los troncos blancos entre el verde del pinar.",
+      "whatYouFind": [
+        "El abedular de Canencia (OpenStreetMap)",
+        "El puerto de Canencia, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En invierno la carretera puede tener nieve",
+        "Unos 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un bosque raro en Madrid y fácil de alcanzar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/abedular-de-canencia-1.jpg",
+          "author": "Fernando Lisón Martín",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chorrera_de_Mojonavalle_(Abedular_de_Canencia).jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/abedular-de-canencia-2.jpg",
+          "author": "Aparicio Victor",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arroyo_del_Sestil_del_Ma%C3%ADllo,_Canencia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "White bark on a Madrid mountain pass.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "The Canencia pass lies on the south side of the range (Wikipedia). From it a short walk takes you down to the birch wood (OpenStreetMap).",
+          "best": "The white trunks among the green of the pines.",
+          "whatYouFind": [
+            "The Canencia birch wood (OpenStreetMap)",
+            "The Canencia pass, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In winter the road may have snow",
+            "About 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a rare forest in Madrid and easy to reach.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:chorrera-de-los-litueros",
+      "tagline": "La cascada del nacimiento del Duratón.",
+      "municipality": "Somosierra",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/chorrera-de-los-litueros-1.jpg",
+      "whyGo": "Desde Somosierra el camino baja hasta la chorrera de los Litueros, un salto del Duratón que también llaman cascada del Duratón (OpenStreetMap).",
+      "best": "Verla en primavera, con el agua del deshielo.",
+      "whatYouFind": [
+        "La chorrera de los Litueros (OpenStreetMap)",
+        "La ermita de la Soledad, en Somosierra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La roca junto al agua resbala",
+        "En verano lleva poca agua",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran cascada del extremo norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/chorrera-de-los-litueros-1.jpg",
+          "author": "Pilar S.A.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_del_Chorro,_Somosierra.JPG"
+        },
+        {
+          "asset": "pack:es-md/photos/chorrera-de-los-litueros-2.jpg",
+          "author": "U-95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_chorrera_de_los_Litueros.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The waterfall at the source of the Duratón.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "From Somosierra the path goes down to the Chorrera de los Litueros, a fall on the Duratón also called the Duratón waterfall (OpenStreetMap).",
+          "best": "Seeing it in spring, with the meltwater.",
+          "whatYouFind": [
+            "The Chorrera de los Litueros (OpenStreetMap)",
+            "The Soledad hermitage, in Somosierra (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The rock by the water is slippery",
+            "In summer it carries little water",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great waterfall of the far north.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:puebla-de-la-sierra",
+      "tagline": "Al final de la carretera.",
+      "municipality": "Puebla de la Sierra",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/puebla-de-la-sierra-1.jpg",
+      "whyGo": "Puebla de la Sierra tiene 98 habitantes y está en la sierra del Rincón, a unos 110 kilómetros de Madrid (Wikipedia). El camino sale del pueblo y llega al mirador de los Buitres (OpenStreetMap).",
+      "best": "El silencio del valle desde el mirador.",
+      "whatYouFind": [
+        "El pueblo de Puebla de la Sierra (Wikipedia)",
+        "El mirador de los Buitres (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La carretera de acceso es larga y con curvas",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser uno de los pueblos más apartados de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/puebla-de-la-sierra-1.jpg",
+          "author": "Rowanwindwhistler",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PueblaDeLaSierra2_5062062_-_5062066-1.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/puebla-de-la-sierra-2.jpg",
+          "author": "Dirección General de Turismo. Consejería de Economía e Innovación Tecnológica. Comunidad de Madrid.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Puebla_de_la_Sierra_edited.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "At the end of the road.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "Puebla de la Sierra has 98 inhabitants and lies in the Sierra del Rincón, about 110 kilometres from Madrid (Wikipedia). The path leaves the village and reaches the Buitres viewpoint (OpenStreetMap).",
+          "best": "The silence of the valley from the viewpoint.",
+          "whatYouFind": [
+            "The village of Puebla de la Sierra (Wikipedia)",
+            "The Buitres viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The access road is long and winding",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one of the most remote villages in Madrid.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:patones-de-arriba",
+      "tagline": "Un pueblo entero de pizarra.",
+      "municipality": "Patones",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/patones-de-arriba-1.jpg",
+      "whyGo": "Patones de Arriba es ejemplo de arquitectura negra y está declarado bien de interés cultural (Wikipedia). El PR-M 14 rodea su sierra en circuito (OpenStreetMap).",
+      "best": "Volver al pueblo y perderse por sus calles.",
+      "whatYouFind": [
+        "Las casas de pizarra (Wikipedia)",
+        "Los antiguos hornos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En fin de semana no siempre se puede subir en coche",
+        "Hay poca sombra en la sierra",
+        "Unas 3 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el pueblo con más carácter de la Sierra Norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/patones-de-arriba-1.jpg",
+          "author": "Balles2601",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patones_de_Arriba_2601.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/patones-de-arriba-2.jpg",
+          "author": "Vilanchelo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavadero-Patones-@vilanchelo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A whole village of slate.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "Patones de Arriba is an example of black architecture and is listed as a Site of Cultural Interest (Wikipedia). The PR-M 14 makes a loop around its hills (OpenStreetMap).",
+          "best": "Coming back to the village and getting lost in its streets.",
+          "whatYouFind": [
+            "The slate houses (Wikipedia)",
+            "The old ovens (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At weekends you cannot always drive up",
+            "There is little shade in the hills",
+            "About 3 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the village with the most character in the Sierra Norte.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:ponton-de-la-oliva",
+      "tagline": "La presa más vieja del Lozoya.",
+      "municipality": "Patones",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/ponton-de-la-oliva-1.jpg",
+      "whyGo": "El Pontón de la Oliva se construyó en 1857 y es la presa más antigua del sistema del Canal de Isabel II (Wikipedia). La senda 2 remonta el Lozoya hasta la presa de la Parra (OpenStreetMap).",
+      "best": "Entrar en el cañón con el río al lado.",
+      "whatYouFind": [
+        "La presa del Pontón de la Oliva (Wikipedia)",
+        "El cañón del Lozoya"
+      ],
+      "beforeYouGo": [
+        "Puede haber caída de piedras junto a las paredes",
+        "En el cortado no te salgas del camino",
+        "Unas 3 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la historia del agua de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/ponton-de-la-oliva-1.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont%C3%B3n_de_la_Oliva_08.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/ponton-de-la-oliva-2.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont%C3%B3n_de_la_Oliva_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The oldest dam on the Lozoya.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "The Pontón de la Oliva was built in 1857 and is the oldest dam in the Canal de Isabel II system (Wikipedia). Path 2 follows the Lozoya up to the La Parra dam (OpenStreetMap).",
+          "best": "Entering the canyon with the river beside you.",
+          "whatYouFind": [
+            "The Pontón de la Oliva dam (Wikipedia)",
+            "The Lozoya canyon"
+          ],
+          "beforeYouGo": [
+            "Rocks may fall next to the cliffs",
+            "Along the drop, stay on the path",
+            "About 3 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the story of Madrid's water.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:buitrago-del-lozoya",
+      "tagline": "Una villa amurallada rodeada por el río.",
+      "municipality": "Buitrago del Lozoya",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/buitrago-del-lozoya-1.jpg",
+      "whyGo": "Buitrago conserva su recinto amurallado y el Lozoya lo rodea (Wikipedia). El camino sale de la villa y sigue el embalse hasta la presa de Puentes Viejas (OpenStreetMap).",
+      "best": "Mirar la muralla desde la orilla.",
+      "whatYouFind": [
+        "La alcazaba y la coracha de Buitrago (OpenStreetMap)",
+        "La presa de Puentes Viejas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va por carretera",
+        "Unas 4 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener la muralla y el agua en la misma ruta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/buitrago-del-lozoya-1.jpg",
+          "author": "José Ligero Loarte",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflejo_del_Casco_Antiguo_--_2021_--_Buitrago_del_Lozoya,_Madrid,_Espa%C3%B1a_01.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/buitrago-del-lozoya-2.jpg",
+          "author": "Carlos Delgado",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muralla_de_Buitrago_del_Lozoya_-_30.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A walled town encircled by the river.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "Buitrago keeps its walled enclosure and the Lozoya flows around it (Wikipedia). The path leaves the town and follows the reservoir to the Puentes Viejas dam (OpenStreetMap).",
+          "best": "Looking at the walls from the shore.",
+          "whatYouFind": [
+            "The alcazaba and coracha of Buitrago (OpenStreetMap)",
+            "The Puentes Viejas dam (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs on the road",
+            "About 4 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having walls and water on the same route.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:cascada-del-hervidero",
+      "tagline": "Un salto de agua cerca de Madrid.",
+      "municipality": "San Agustín del Guadalix",
+      "zoneName": "Sierra Norte",
+      "image": "pack:es-md/photos/cascada-del-hervidero-1.jpg",
+      "whyGo": "Desde San Agustín del Guadalix el camino remonta el valle del Guadalix hasta la cascada del Hervidero (OpenStreetMap).",
+      "best": "Encontrar una cascada donde no la esperas.",
+      "whatYouFind": [
+        "La cascada del Hervidero (OpenStreetMap)",
+        "El valle del río Guadalix"
+      ],
+      "beforeYouGo": [
+        "Consulta si el baño está permitido",
+        "En verano el caudal baja",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por quedar cerca de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/cascada-del-hervidero-1.jpg",
+          "author": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesto_Cascada_del_Hervidero_-_Madrid.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/cascada-del-hervidero-2.jpg",
+          "author": "Riozujar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascada_del_Hervidero._R%C3%ADo_Guadalix.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A waterfall near Madrid.",
+          "zoneName": "Sierra Norte",
+          "whyGo": "From San Agustín del Guadalix the path goes up the Guadalix valley to the Hervidero waterfall (OpenStreetMap).",
+          "best": "Finding a waterfall where you do not expect one.",
+          "whatYouFind": [
+            "The Hervidero waterfall (OpenStreetMap)",
+            "The Guadalix river valley"
+          ],
+          "beforeYouGo": [
+            "Check whether swimming is allowed",
+            "In summer the flow drops",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being close to Madrid.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:laguna-del-campillo",
+      "tagline": "Garzas a un paso del metro.",
+      "municipality": "Rivas-Vaciamadrid",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/laguna-del-campillo-1.jpg",
+      "whyGo": "La laguna del Campillo está en Rivas-Vaciamadrid, junto al Jarama (OpenStreetMap). El camino la bordea hasta el antiguo puente de Arganda (OpenStreetMap).",
+      "best": "Llegar temprano y quedarse quieto.",
+      "whatYouFind": [
+        "La laguna del Campillo (OpenStreetMap)",
+        "El antiguo puente de la N-III (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Lleva prismáticos",
+        "No hay casi sombra",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por acercar la naturaleza del sureste.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/laguna-del-campillo-1.jpg",
+          "author": "Francisco Gonzalez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Train_(73601215).jpeg"
+        },
+        {
+          "asset": "pack:es-md/photos/laguna-del-campillo-2.jpg",
+          "author": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LA_LAGUNA_EL_CAMPILLO_-_Rivas_(Madrid)_%E3%83%83_(8508792348).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Herons a step from the metro.",
+          "zoneName": "South, east and city",
+          "whyGo": "The Campillo lagoon is in Rivas-Vaciamadrid, next to the Jarama (OpenStreetMap). The path skirts it to the old Arganda bridge (OpenStreetMap).",
+          "best": "Arriving early and keeping still.",
+          "whatYouFind": [
+            "The Campillo lagoon (OpenStreetMap)",
+            "The old N-III bridge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bring binoculars",
+            "There is hardly any shade",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for bringing the nature of the south-east closer.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:chinchon",
+      "tagline": "Del soportal al castillo.",
+      "municipality": "Chinchón",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/chinchon-1.jpg",
+      "whyGo": "El paseo sale de la plaza Mayor de Chinchón, pasa por el castillo y termina en las afueras, con vista del pueblo (OpenStreetMap).",
+      "best": "La plaza redonda, con sus balcones de madera.",
+      "whatYouFind": [
+        "La plaza Mayor (OpenStreetMap)",
+        "El castillo de Chinchón (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte del recorrido va por calles con coches",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paseo corto con mucho que mirar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/chinchon-1.jpg",
+          "author": "M.Peinado from Alcalá de Henares, España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:007198_-_Chinch%C3%B3n_(8643880670).jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/chinchon-2.jpg",
+          "author": "Antonio Tajuelo from España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Chinch%C3%B3n_22.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the arcades to the castle.",
+          "zoneName": "South, east and city",
+          "whyGo": "The walk leaves the Plaza Mayor of Chinchón, passes the castle and ends on the outskirts, with a view of the town (OpenStreetMap).",
+          "best": "The round square, with its wooden balconies.",
+          "whatYouFind": [
+            "The Plaza Mayor (OpenStreetMap)",
+            "Chinchón castle (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the route runs along streets with cars",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a short walk with a lot to see.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:castanar-de-rozas",
+      "tagline": "Castaños en la punta oeste de Madrid.",
+      "municipality": "Rozas de Puerto Real",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/castanar-de-rozas-1.jpg",
+      "whyGo": "Rozas de Puerto Real tiene su propia ruta de los castaños (OpenStreetMap). El camino sale del pueblo y acaba junto a la presa de los Morales (OpenStreetMap).",
+      "best": "Ir en otoño, con el suelo lleno de hojas.",
+      "whatYouFind": [
+        "El pueblo de Rozas de Puerto Real (OpenStreetMap)",
+        "La presa de los Morales (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Las castañas suelen tener dueño: pregunta antes de coger",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el otoño menos conocido de Madrid.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/castanar-de-rozas-1.jpg",
+          "author": "Jdelahid",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1ar_en_Rozas.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Chestnut trees at the western tip of Madrid.",
+          "zoneName": "South, east and city",
+          "whyGo": "Rozas de Puerto Real has its own chestnut route (OpenStreetMap). The path leaves the village and ends next to the Los Morales dam (OpenStreetMap).",
+          "best": "Going in autumn, with the ground covered in leaves.",
+          "whatYouFind": [
+            "The village of Rozas de Puerto Real (OpenStreetMap)",
+            "The Los Morales dam (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The chestnuts usually belong to someone: ask before picking",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Madrid's least-known autumn.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:pantano-de-san-juan",
+      "tagline": "Pinar y playa sin mar.",
+      "municipality": "San Martín de Valdeiglesias",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/pantano-de-san-juan-1.jpg",
+      "whyGo": "El embalse de San Juan está entre San Martín de Valdeiglesias y Pelayos de la Presa. El camino cruza el pinar hasta la cala Tiburón (OpenStreetMap).",
+      "best": "Bajar del pinar directamente al agua.",
+      "whatYouFind": [
+        "La cala Tiburón (OpenStreetMap)",
+        "La ermita de San Antonio, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano hay mucha gente",
+        "Consulta dónde está permitido el baño",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la orilla de agua más grande del suroeste.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/pantano-de-san-juan-1.jpg",
+          "author": "Nicolas Vigier",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantano_de_San_Juan_(Madrid)_-_51539203039.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/pantano-de-san-juan-2.jpg",
+          "author": "Nicolas Vigier from Madrid, Spain",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_pantano_de_San_Juan,_la_playa_de_Madrid_(28193507406).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pine wood and a beach without the sea.",
+          "zoneName": "South, east and city",
+          "whyGo": "The San Juan reservoir lies between San Martín de Valdeiglesias and Pelayos de la Presa. The path crosses the pine wood to Cala Tiburón (OpenStreetMap).",
+          "best": "Going straight down from the pine wood to the water.",
+          "whatYouFind": [
+            "Cala Tiburón (OpenStreetMap)",
+            "The San Antonio hermitage, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It gets crowded in summer",
+            "Check where swimming is allowed",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the largest waterside in the south-west.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:casa-de-campo",
+      "tagline": "El bosque que Madrid tiene dentro.",
+      "municipality": "Madrid",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/casa-de-campo-1.jpg",
+      "whyGo": "La Casa de Campo es el mayor parque público de Madrid y está declarada sitio histórico (Wikipedia). El circuito sale del lago y sube a dos miradores (OpenStreetMap).",
+      "best": "Ver la ciudad entre encinas.",
+      "whatYouFind": [
+        "El mirador de la Sartén (OpenStreetMap)",
+        "Las ruinas de la fuente del Príncipe (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay muchos cruces: sigue el trazado",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque el primer sello puede estar a un viaje de metro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/casa-de-campo-1.jpg",
+          "author": "No machine-readable author provided. Pavlemadrid commons assumed (based on copyright claims).",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_de_la_Casa_de_Campo.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/casa-de-campo-2.jpg",
+          "author": "siestecita",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_parcial_del_Lago_de_la_Casa_de_Campo,_Madrid,_Espa%C3%B1a.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The forest Madrid has inside it.",
+          "zoneName": "South, east and city",
+          "whyGo": "The Casa de Campo is Madrid's largest public park and is listed as a historic site (Wikipedia). The loop leaves the lake and climbs to two viewpoints (OpenStreetMap).",
+          "best": "Seeing the city between holm oaks.",
+          "whatYouFind": [
+            "The Sartén viewpoint (OpenStreetMap)",
+            "The ruins of the Príncipe fountain (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There are many junctions: follow the route",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because the first stamp can be a metro ride away.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-md:manzanares-en-el-pardo",
+      "tagline": "Un río limpio a las puertas de la ciudad.",
+      "municipality": "Madrid",
+      "zoneName": "Sur, este y ciudad",
+      "image": "pack:es-md/photos/manzanares-en-el-pardo-1.jpg",
+      "whyGo": "El monte de El Pardo está considerado el bosque mediterráneo más importante de la Comunidad (Wikipedia). El camino sigue el Manzanares hasta el mirador del Meandro (OpenStreetMap).",
+      "best": "Asomarse a la curva del río.",
+      "whatYouFind": [
+        "El mirador del Meandro de Mingorrubio (OpenStreetMap)",
+        "El puente de los Capuchinos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La parte vallada del monte no se puede visitar",
+        "Unos 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por enseñar el Manzanares antes de ser ciudad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-md/photos/manzanares-en-el-pardo-1.jpg",
+          "author": "Javier Perez Montes",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rio_Manzanares_-_Embalse_de_El_Pardo_-_Madrid_01.jpg"
+        },
+        {
+          "asset": "pack:es-md/photos/manzanares-en-el-pardo-2.jpg",
+          "author": "Riozujar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Manzanares_en_El_Pardo_13.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A clean river on the city's doorstep.",
+          "zoneName": "South, east and city",
+          "whyGo": "Monte de El Pardo is considered the most important Mediterranean forest in the region (Wikipedia). The path follows the Manzanares to the Meandro viewpoint (OpenStreetMap).",
+          "best": "Looking out over the bend in the river.",
+          "whatYouFind": [
+            "The Meandro de Mingorrubio viewpoint (OpenStreetMap)",
+            "The Capuchinos bridge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The fenced part of the forest cannot be visited",
+            "About 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for showing the Manzanares before it becomes city.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-md:descubre",
+      "name": "Descubre Comunidad de Madrid",
+      "tagline": "De Peñalara a la vega del Jarama",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-MD"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-md:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-md:primera"
+        },
+        {
+          "id": "ms:es-md:todas",
+          "threshold": 25,
+          "title": "Comunidad de Madrid, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-md:todas",
+          "rewardPayload": {
+            "emblem": "md-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Community of Madrid",
+          "tagline": "From Peñalara to the Jarama plain",
+          "milestones": {
+            "ms:es-md:primera": "First stamp",
+            "ms:es-md:todas": "The Community of Madrid, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-md:zonas",
+      "name": "Las zonas de Comunidad de Madrid",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-MD"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 3,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Community of Madrid",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-md:cumbres",
+      "name": "Cumbres de Guadarrama",
+      "tagline": "Donde empieza la sierra de verdad",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Summits of Guadarrama",
+          "tagline": "Where the real mountains begin",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-md:bosques",
+      "name": "Bosques de Madrid",
+      "tagline": "Pinos, abedules y hayas",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Forests of Madrid",
+          "tagline": "Pines, birches and beeches",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-md:aguas",
+      "name": "Agua de Madrid",
+      "tagline": "Cascadas, lagunas y embalses",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "nature"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Water of Madrid",
+          "tagline": "Waterfalls, lagoons and reservoirs",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-md:historia",
+      "name": "Piedra y memoria",
+      "tagline": "Calzadas, murallas y palacios",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Stone and memory",
+          "tagline": "Roads, walls and palaces",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-md:pueblos",
+      "name": "Pueblos con camino",
+      "tagline": "Pizarra, soportales y murallas",
+      "icon": "🏘",
+      "scope": {
+        "territoryId": "ES-MD",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "village"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Villages with a path",
+          "tagline": "Slate, arcades and walls",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

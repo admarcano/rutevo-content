@@ -1,0 +1,3358 @@
+{
+  "contentVersion": 11,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MC",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Región de Murcia",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MC-costa",
+      "parentId": "ES-MC",
+      "level": "zone",
+      "name": "Costa",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-MC-centro",
+      "parentId": "ES-MC",
+      "level": "zone",
+      "name": "Centro y Altiplano",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-MC-noroeste",
+      "parentId": "ES-MC",
+      "level": "zone",
+      "name": "Noroeste",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-mc:calblanque",
+      "slug": "calblanque",
+      "name": "Calblanque",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7330,
+        "elevationGainMeters": 74,
+        "elevationLossMeters": 75,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.605648,
+          "lon": -0.724615,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.60547,
+        "lon": -0.7245,
+        "source": "OpenStreetMap w130546899 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:monte-de-las-cenizas",
+      "slug": "monte-de-las-cenizas",
+      "name": "Monte de las Cenizas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5433,
+        "elevationGainMeters": 172,
+        "elevationLossMeters": 169,
+        "durationMinutes": 85,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "viewpoint",
+        "history",
+        "hiking",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2637218 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.57886,
+          "lon": -0.822441,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.57931,
+        "lon": -0.82261,
+        "source": "OpenStreetMap n3065063120 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:cabo-tinoso",
+      "slug": "cabo-tinoso",
+      "name": "Cabo Tiñoso: Castillitos y Jorel",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1515,
+        "elevationGainMeters": 72,
+        "elevationLossMeters": 68,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.537045,
+          "lon": -1.114906,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.53716,
+        "lon": -1.11501,
+        "source": "OpenStreetMap w1561273147 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:monte-roldan",
+      "slug": "monte-roldan",
+      "name": "Monte Roldán",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5909,
+        "elevationGainMeters": 385,
+        "elevationLossMeters": 386,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "coast",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.587637,
+          "lon": -1.039807,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.58924,
+        "lon": -1.04031,
+        "source": "OpenStreetMap n11627381483 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:cabo-de-palos",
+      "slug": "cabo-de-palos",
+      "name": "Cabo de Palos",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3433,
+        "elevationGainMeters": 40,
+        "elevationLossMeters": 38,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 170
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.634444,
+          "lon": -0.690302,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.63469,
+        "lon": -0.69027,
+        "source": "OpenStreetMap n307806837 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:salinas-de-san-pedro-del-pinatar",
+      "slug": "salinas-de-san-pedro-del-pinatar",
+      "name": "Salinas de San Pedro del Pinatar",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 11785,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "nature",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 1240176 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.792395,
+          "lon": -0.750664,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.82041,
+        "lon": -0.776,
+        "source": "OpenStreetMap n1397518740 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:cabo-cope",
+      "slug": "cabo-cope",
+      "name": "Cabo Cope",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3827,
+        "elevationGainMeters": 240,
+        "elevationLossMeters": 240,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.427872,
+          "lon": -1.492873,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.428,
+        "lon": -1.49299,
+        "source": "OpenStreetMap n12290665645 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:puntas-de-calnegre",
+      "slug": "puntas-de-calnegre",
+      "name": "Puntas de Calnegre",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3877,
+        "elevationGainMeters": 174,
+        "elevationLossMeters": 173,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.507111,
+          "lon": -1.416311,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.50683,
+        "lon": -1.41594,
+        "source": "OpenStreetMap w231616955 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:erosiones-de-bolnuevo",
+      "slug": "erosiones-de-bolnuevo",
+      "name": "Erosiones de Bolnuevo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2379,
+        "elevationGainMeters": 19,
+        "elevationLossMeters": 19,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "nature",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.565186,
+          "lon": -1.313193,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.5648,
+        "lon": -1.31338,
+        "source": "OpenStreetMap w1309834135 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:cala-cortina",
+      "slug": "cala-cortina",
+      "name": "Cala Cortina",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2994,
+        "elevationGainMeters": 60,
+        "elevationLossMeters": 56,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-costa"
+      ],
+      "primaryTerritoryId": "ES-MC-costa",
+      "tags": [
+        "coast",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.581234,
+          "lon": -0.974649,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.58115,
+        "lon": -0.97521,
+        "source": "OpenStreetMap w36894302 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:sierra-espuna",
+      "slug": "sierra-espuna",
+      "name": "Sierra Espuña: el valle de Leiva",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 15687,
+        "elevationGainMeters": 686,
+        "elevationLossMeters": 683,
+        "durationMinutes": 295,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "mountain",
+        "forest",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2693240 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.869729,
+          "lon": -1.568046,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.86973,
+        "lon": -1.56805,
+        "source": "OpenStreetMap r2693240 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:barrancos-de-gebas",
+      "slug": "barrancos-de-gebas",
+      "name": "Barrancos de Gebas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5665,
+        "elevationGainMeters": 126,
+        "elevationLossMeters": 126,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.89698,
+          "lon": -1.428172,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.89679,
+        "lon": -1.42811,
+        "source": "OpenStreetMap n9156604473 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:estrecho-de-la-arboleja",
+      "slug": "estrecho-de-la-arboleja",
+      "name": "Estrecho de la Arboleja",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8474,
+        "elevationGainMeters": 216,
+        "elevationLossMeters": 216,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 100
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.777667,
+          "lon": -1.594503,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.78302,
+        "lon": -1.59649,
+        "source": "OpenStreetMap n4569044407 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:el-valle-y-carrascoy",
+      "slug": "el-valle-y-carrascoy",
+      "name": "Cresta del Gallo, en El Valle y Carrascoy",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6636,
+        "elevationGainMeters": 324,
+        "elevationLossMeters": 320,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "viewpoint",
+        "forest",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2691437 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.942819,
+          "lon": -1.090886,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.94384,
+        "lon": -1.09082,
+        "source": "OpenStreetMap n747347873 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:valle-de-ricote",
+      "slug": "valle-de-ricote",
+      "name": "Valle de Ricote: senda de los Moriscos",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7912,
+        "elevationGainMeters": 194,
+        "elevationLossMeters": 195,
+        "durationMinutes": 125,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "nature",
+        "hiking",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2639154 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.161129,
+          "lon": -1.35788,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.14796,
+        "lon": -1.3775,
+        "source": "OpenStreetMap r2639154 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:canon-de-almadenes",
+      "slug": "canon-de-almadenes",
+      "name": "Cañón de Almadenes",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5192,
+        "elevationGainMeters": 150,
+        "elevationLossMeters": 153,
+        "durationMinutes": 85,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 200
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.240408,
+          "lon": -1.571125,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.23971,
+        "lon": -1.57136,
+        "source": "OpenStreetMap n6281466760 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:atalaya-de-cieza",
+      "slug": "atalaya-de-cieza",
+      "name": "Medina Siyasa y la Atalaya de Cieza",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8115,
+        "elevationGainMeters": 243,
+        "elevationLossMeters": 243,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "history",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2643625 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.223462,
+          "lon": -1.436225,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.23057,
+        "lon": -1.42412,
+        "source": "OpenStreetMap r2643625 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:sierra-de-la-pila",
+      "slug": "sierra-de-la-pila",
+      "name": "Sierra de la Pila",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 5380,
+        "elevationGainMeters": 658,
+        "elevationLossMeters": 655,
+        "durationMinutes": 205,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.264337,
+          "lon": -1.189807,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.26438,
+        "lon": -1.18965,
+        "source": "OpenStreetMap n26864615 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:sierra-del-carche",
+      "slug": "sierra-del-carche",
+      "name": "Sierra del Carche",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 6643,
+        "elevationGainMeters": 737,
+        "elevationLossMeters": 736,
+        "durationMinutes": 235,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.427632,
+          "lon": -1.164011,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.4277,
+        "lon": -1.16402,
+        "source": "OpenStreetMap n3860985324 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:cabezo-gordo",
+      "slug": "cabezo-gordo",
+      "name": "Cabezo Gordo",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6144,
+        "elevationGainMeters": 361,
+        "elevationLossMeters": 358,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-centro"
+      ],
+      "primaryTerritoryId": "ES-MC-centro",
+      "tags": [
+        "viewpoint",
+        "nature",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 37.8016,
+          "lon": -0.908073,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 37.8016,
+        "lon": -0.90807,
+        "source": "OpenStreetMap n3982456195 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:los-obispos",
+      "slug": "los-obispos",
+      "name": "Revolcadores y los Obispos",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 10702,
+        "elevationGainMeters": 769,
+        "elevationLossMeters": 769,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-noroeste"
+      ],
+      "primaryTerritoryId": "ES-MC-noroeste",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 2011
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.068077,
+          "lon": -2.262564,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.06808,
+        "lon": -2.26256,
+        "source": "OpenStreetMap n4606017199 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:fuentes-del-marques",
+      "slug": "fuentes-del-marques",
+      "name": "Fuentes del Marqués",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4177,
+        "elevationGainMeters": 40,
+        "elevationLossMeters": 39,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-noroeste"
+      ],
+      "primaryTerritoryId": "ES-MC-noroeste",
+      "tags": [
+        "nature",
+        "forest",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.102433,
+          "lon": -1.879385,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.1023,
+        "lon": -1.87895,
+        "source": "OpenStreetMap w551717068 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:salto-del-usero",
+      "slug": "salto-del-usero",
+      "name": "Salto del Usero",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4616,
+        "elevationGainMeters": 48,
+        "elevationLossMeters": 48,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-noroeste"
+      ],
+      "primaryTerritoryId": "ES-MC-noroeste",
+      "tags": [
+        "waterfall",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.025368,
+          "lon": -1.675039,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.02618,
+        "lon": -1.67433,
+        "source": "OpenStreetMap n6836085485 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:santuario-de-la-esperanza",
+      "slug": "santuario-de-la-esperanza",
+      "name": "Santuario de la Esperanza",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9147,
+        "elevationGainMeters": 135,
+        "elevationLossMeters": 139,
+        "durationMinutes": 150,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-noroeste"
+      ],
+      "primaryTerritoryId": "ES-MC-noroeste",
+      "tags": [
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.26023,
+          "lon": -1.70943,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.26036,
+        "lon": -1.70943,
+        "source": "OpenStreetMap n1682134193 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-mc:moratalla-y-el-benamor",
+      "slug": "moratalla-y-el-benamor",
+      "name": "Moratalla y el río Benamor",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 18939,
+        "elevationGainMeters": 910,
+        "elevationLossMeters": 908,
+        "durationMinutes": 390,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-MC",
+        "ES-MC-noroeste"
+      ],
+      "primaryTerritoryId": "ES-MC-noroeste",
+      "tags": [
+        "nature",
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 330
+          },
+          {
+            "kind": "road",
+            "value": 300
+          },
+          {
+            "kind": "rough",
+            "value": 1830
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.16317,
+          "lon": -1.949219,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.16311,
+        "lon": -1.94915,
+        "source": "OpenStreetMap n1613749126 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-mc:calblanque",
+      "tagline": "Playas sin nada detrás.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/calblanque-1.jpg",
+      "whyGo": "Calblanque forma un parque regional junto al Monte de las Cenizas y la Peña del Águila (Wikipedia). Se camina desde el centro de visitantes hasta cala Magre (OpenStreetMap).",
+      "best": "La arena dorada sin un solo edificio.",
+      "whatYouFind": [
+        "La playa de Calblanque (OpenStreetMap)",
+        "Cala Magre (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano el acceso en coche se corta: hay autobús",
+        "No hay agua ni sombra",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la costa que quedó salvaje.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/calblanque-1.jpg",
+          "author": "I HQ",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_en_Calblanque.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/calblanque-2.jpg",
+          "author": "Ryan Hodnett",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calblanque_Regional_Park_(Parque_Regional_Calblanque)_-_Cartagena,_Spain_2024-02-05_(27).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Beaches with nothing behind them.",
+          "zoneName": "Coast",
+          "whyGo": "Calblanque forms a regional park next to Monte de las Cenizas and Peña del Águila (Wikipedia). You walk from the visitor centre to Cala Magre (OpenStreetMap).",
+          "best": "The golden sand without a single building.",
+          "whatYouFind": [
+            "Calblanque beach (OpenStreetMap)",
+            "Cala Magre (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer car access is closed: there is a bus",
+            "There is no water or shade",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the coast that stayed wild.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:monte-de-las-cenizas",
+      "tagline": "Cañones sobre el mar.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/monte-de-las-cenizas-1.jpg",
+      "whyGo": "En lo alto del monte está la Batería de las Cenizas, una fortificación de artillería costera (Wikipedia). Se sube por un camino señalizado (OpenStreetMap).",
+      "best": "La puerta de la batería con el mar detrás.",
+      "whatYouFind": [
+        "La Batería de las Cenizas (Wikipedia)",
+        "El mirador (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "No te subas a los muros",
+        "Unas 1 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su final sorprendente.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/monte-de-las-cenizas-1.jpg",
+          "author": "Raul",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calblanque,_Monte_de_las_Cenizas_y_Pe%C3%B1a_del_Aguila_-_WLE_Spain_2015.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Cannons above the sea.",
+          "zoneName": "Coast",
+          "whyGo": "At the top of the hill stands the Batería de las Cenizas, a coastal artillery fortification (Wikipedia). You climb by a waymarked path (OpenStreetMap).",
+          "best": "The gate of the battery with the sea behind.",
+          "whatYouFind": [
+            "The Batería de las Cenizas (Wikipedia)",
+            "The viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Do not climb on the walls",
+            "About 1 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its surprising ending.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:cabo-tinoso",
+      "tagline": "Un castillo de mentira.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/cabo-tinoso-1.jpg",
+      "whyGo": "La Batería de Castillitos, en cabo Tiñoso, es una fortificación de artillería costera protegida como bien de interés cultural (Wikipedia). La ruta sigue hasta la batería del Jorel (OpenStreetMap).",
+      "best": "Los cañones apuntando al mar.",
+      "whatYouFind": [
+        "La Batería de Castillitos (Wikipedia)",
+        "La Batería del Jorel (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La carretera de acceso es estrecha",
+        "Mucho viento",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por parecer un decorado.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/cabo-tinoso-1.jpg",
+          "author": "Werner Wilmes",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehemalige_Festung_am_Cabo_Ti%C3%B1oso.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/cabo-tinoso-2.jpg",
+          "author": "Werner Wilmes",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Ti%C3%B1oso_-_52477225060.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A make-believe castle.",
+          "zoneName": "Coast",
+          "whyGo": "The Batería de Castillitos, on Cabo Tiñoso, is a coastal artillery fortification protected as a Site of Cultural Interest (Wikipedia). The route continues to the Jorel battery (OpenStreetMap).",
+          "best": "The cannons pointing at the sea.",
+          "whatYouFind": [
+            "The Batería de Castillitos (Wikipedia)",
+            "The Batería del Jorel (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The access road is narrow",
+            "Very windy",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it looks like a film set.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:monte-roldan",
+      "tagline": "El balcón de Cartagena.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/monte-roldan-1.jpg",
+      "whyGo": "Una montaña junto a Cartagena con una batería militar cerca de la cima (OpenStreetMap).",
+      "best": "El puerto y la costa desde arriba.",
+      "whatYouFind": [
+        "El cerro Roldán (OpenStreetMap)",
+        "La Batería de Roldán (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida con poca sombra en verano",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la subida de los cartageneros.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/monte-roldan-1.jpg",
+          "author": "Anpecer93",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isla_de_las_Palomas_desde_mirador_Rold%C3%A1n.JPG"
+        },
+        {
+          "asset": "pack:es-mc/photos/monte-roldan-2.jpg",
+          "author": "Sopasconhonda",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Monte_Rold%C3%A1n_bajo_tormenta.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Cartagena's balcony.",
+          "zoneName": "Coast",
+          "whyGo": "A mountain next to Cartagena with a military battery near the summit (OpenStreetMap).",
+          "best": "The port and the coast from above.",
+          "whatYouFind": [
+            "Cerro Roldán (OpenStreetMap)",
+            "The Roldán battery (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A climb with little shade in summer",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the climb Cartagena locals do.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:cabo-de-palos",
+      "tagline": "El faro de los buceadores.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/cabo-de-palos-1.jpg",
+      "whyGo": "El cabo de Palos es una de las últimas estribaciones de las cordilleras Béticas (Wikipedia). El paseo va del puerto al faro, junto a las calas (OpenStreetMap).",
+      "best": "El faro al anochecer.",
+      "whatYouFind": [
+        "El faro de Cabo de Palos (OpenStreetMap)",
+        "Las calas del cabo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Con temporal, aléjate de las rocas",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paseo con premio.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/cabo-de-palos-1.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro,_Cabo_de_Palos,_Murcia,_Espa%C3%B1a,_2022-07-16,_DD_01.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/cabo-de-palos-2.jpg",
+          "author": "Werner Wilmes",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_Cabo_de_Palos_-_52471922167.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The divers' lighthouse.",
+          "zoneName": "Coast",
+          "whyGo": "Cabo de Palos is one of the last spurs of the Baetic mountains (Wikipedia). The walk goes from the harbour to the lighthouse, past the coves (OpenStreetMap).",
+          "best": "The lighthouse at nightfall.",
+          "whatYouFind": [
+            "The Cabo de Palos lighthouse (OpenStreetMap)",
+            "The coves of the cape (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In a storm, keep away from the rocks",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a walk with a reward.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:salinas-de-san-pedro-del-pinatar",
+      "tagline": "Dunas, sal y flamencos.",
+      "municipality": "San Pedro del Pinatar",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/salinas-de-san-pedro-del-pinatar-1.jpg",
+      "whyGo": "Un humedal con arenales al norte del Mar Menor, con salinas en explotación (Wikipedia). El sendero da la vuelta entera (OpenStreetMap).",
+      "best": "Los flamencos en los estanques.",
+      "whatYouFind": [
+        "Las salinas (Wikipedia)",
+        "El molino de Quintín (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es llana pero larga",
+        "Sin sombra",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sus aves.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/salinas-de-san-pedro-del-pinatar-1.jpg",
+          "author": "Susana Romero",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_de_San_Pedro_del_Pinatar_(3).jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/salinas-de-san-pedro-del-pinatar-2.jpg",
+          "author": "Anidae",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasarela_a_los_ba%C3%B1os_de_lodo_en_San_Pedro_del_Pinatar,_vista_cercana.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Dunes, salt and flamingos.",
+          "zoneName": "Coast",
+          "whyGo": "A wetland with sandbanks north of the Mar Menor, with working salt pans (Wikipedia). The trail goes all the way around (OpenStreetMap).",
+          "best": "The flamingos in the pools.",
+          "whatYouFind": [
+            "The salt pans (Wikipedia)",
+            "The Quintín windmill (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is flat but long",
+            "No shade",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its birds.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:cabo-cope",
+      "tagline": "Una montaña dentro del mar.",
+      "municipality": "Águilas",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/cabo-cope-1.jpg",
+      "whyGo": "Desde la Torre de Cope se sube al cabo del mismo nombre, en Águilas (OpenStreetMap).",
+      "best": "La costa a los dos lados.",
+      "whatYouFind": [
+        "La Torre de Cope (OpenStreetMap)",
+        "La cima de cabo Cope (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No hay camino cómodo al final: terreno de piedra",
+        "Sin sombra",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su forma.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/cabo-cope-1.jpg",
+          "author": "J.Alberto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Cope_visto_desde_la_Playa_de_Cope_(%C3%81guilas).jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/cabo-cope-2.jpg",
+          "author": "HunTeR",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_de_Cabo_Cope_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A mountain in the sea.",
+          "zoneName": "Coast",
+          "whyGo": "From the Torre de Cope you climb the cape of the same name, in Águilas (OpenStreetMap).",
+          "best": "The coast on both sides.",
+          "whatYouFind": [
+            "The Torre de Cope (OpenStreetMap)",
+            "The top of Cabo Cope (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is no comfortable path at the end: rocky ground",
+            "No shade",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its shape.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:puntas-de-calnegre",
+      "tagline": "Calas de piedra oscura.",
+      "municipality": "Lorca",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/puntas-de-calnegre-1.jpg",
+      "whyGo": "Un sendero por la costa de Lorca, entre el pueblo y la cala de Calnegre (OpenStreetMap).",
+      "best": "Las calas vacías.",
+      "whatYouFind": [
+        "La cala de Calnegre (OpenStreetMap)",
+        "El pueblo de Puntas de Calnegre (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No hay agua ni sombra",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser costa sin gente.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/puntas-de-calnegre-1.jpg",
+          "author": "Pau lopezca",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puntas_de_Calnegre_09.JPG"
+        },
+        {
+          "asset": "pack:es-mc/photos/puntas-de-calnegre-2.jpg",
+          "author": "Pau lopezca",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puntas_de_Calnegre_07.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Dark stone coves.",
+          "zoneName": "Coast",
+          "whyGo": "A trail along the Lorca coast, between the village and the Calnegre cove (OpenStreetMap).",
+          "best": "The empty coves.",
+          "whatYouFind": [
+            "The Calnegre cove (OpenStreetMap)",
+            "The village of Puntas de Calnegre (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "There is no water or shade",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being coast without crowds.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:erosiones-de-bolnuevo",
+      "tagline": "La ciudad encantada.",
+      "municipality": "Mazarrón",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/erosiones-de-bolnuevo-1.jpg",
+      "whyGo": "Las Gredas de Bolnuevo son formaciones de arenisca esculpidas durante miles de años por el agua y el viento (Wikipedia).",
+      "best": "La luz de la tarde en la piedra.",
+      "whatYouFind": [
+        "Las Gredas de Bolnuevo (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No te subas a las formaciones: se deshacen",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y extraña.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/erosiones-de-bolnuevo-1.jpg",
+          "author": "Gabriel Conde Arias-Camison",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gredas_de_Bolnuevo_20220717_114548.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/erosiones-de-bolnuevo-2.jpg",
+          "author": "Gabriel Conde Arias-Camison",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gredas_de_Bolnuevo_20220717_114958.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The enchanted city.",
+          "zoneName": "Coast",
+          "whyGo": "The Gredas de Bolnuevo are sandstone formations sculpted over thousands of years by water and wind (Wikipedia).",
+          "best": "The afternoon light on the stone.",
+          "whatYouFind": [
+            "The Gredas de Bolnuevo (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Do not climb on the formations: they crumble",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and strange.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:cala-cortina",
+      "tagline": "La playa de la ciudad.",
+      "municipality": "Cartagena",
+      "zoneName": "Costa",
+      "image": "pack:es-mc/photos/cala-cortina-1.jpg",
+      "whyGo": "Un paseo junto al puerto de Cartagena hasta cala Cortina (OpenStreetMap).",
+      "best": "Ver entrar los barcos.",
+      "whatYouFind": [
+        "La cala Cortina (OpenStreetMap)",
+        "Las baterías de la costa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte del trayecto va junto a la carretera",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener playa e historia al lado de la ciudad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/cala-cortina-1.jpg",
+          "author": "Wallace CT",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Cortina,_Cartagena.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/cala-cortina-2.jpg",
+          "author": "Beatriz90",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Cortina.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The city's beach.",
+          "zoneName": "Coast",
+          "whyGo": "A walk along the port of Cartagena to Cala Cortina (OpenStreetMap).",
+          "best": "Watching the ships come in.",
+          "whatYouFind": [
+            "Cala Cortina (OpenStreetMap)",
+            "The coastal batteries (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the way runs next to the road",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having beach and history next to the city.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:sierra-espuna",
+      "tagline": "La pared de Espuña.",
+      "municipality": "Alhama de Murcia",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/sierra-espuna-1.jpg",
+      "whyGo": "El parque regional de Sierra Espuña protege 17.804 hectáreas (Wikipedia). El sendero recorre el valle de Leiva al pie de sus paredes (OpenStreetMap).",
+      "best": "Los escaladores en la pared.",
+      "whatYouFind": [
+        "El valle de Leiva (OpenStreetMap)",
+        "El collado Mangueta (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida larga",
+        "Puede haber nieve algún día de invierno",
+        "Unas 4 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran montaña verde de Murcia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/sierra-espuna-1.jpg",
+          "author": "Werner Wilmes",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_Espuna_-_52309636526.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/sierra-espuna-2.jpg",
+          "author": "Lorenzo Soriano",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuerda_de_los_Carrascales._Sierra_Espu%C3%B1a.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Espuña wall.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The Sierra Espuña regional park protects 17,804 hectares (Wikipedia). The trail runs through the Leiva valley at the foot of its rock faces (OpenStreetMap).",
+          "best": "The climbers on the rock face.",
+          "whatYouFind": [
+            "The Leiva valley (OpenStreetMap)",
+            "The Mangueta pass (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A long climb",
+            "There may be snow on some winter days",
+            "About 4 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Murcia's great green mountain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:barrancos-de-gebas",
+      "tagline": "La luna en Murcia.",
+      "municipality": "Alhama de Murcia",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/barrancos-de-gebas-1.jpg",
+      "whyGo": "Desde Gebas se llega al mirador de los barrancos, un paisaje protegido de tierra sin árboles (OpenStreetMap).",
+      "best": "El color del agua del embalse abajo.",
+      "whatYouFind": [
+        "El mirador de los Barrancos de Gebas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No bajes a los barrancos: el suelo se deshace",
+        "Sin sombra",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su paisaje de otro planeta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/barrancos-de-gebas-1.jpg",
+          "author": "Gregorico",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VistadelosBarrancosdeGebas.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/barrancos-de-gebas-2.jpg",
+          "author": "Aleuze",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barrancos_de_Gebas.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The moon in Murcia.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "From Gebas you reach the viewpoint over the badlands, a protected landscape of treeless earth (OpenStreetMap).",
+          "best": "The colour of the reservoir water below.",
+          "whatYouFind": [
+            "The Barrancos de Gebas viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not go down into the gullies: the ground crumbles",
+            "No shade",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its landscape from another planet.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:estrecho-de-la-arboleja",
+      "tagline": "Un pasillo de roca.",
+      "municipality": "Aledo",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/estrecho-de-la-arboleja-1.jpg",
+      "whyGo": "Desde Aledo se baja hasta un cañón muy estrecho que se puede recorrer a pie (OpenStreetMap).",
+      "best": "Tocar las dos paredes a la vez.",
+      "whatYouFind": [
+        "El estrecho de la Arboleja (OpenStreetMap)",
+        "El pueblo de Aledo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No entres si hay riesgo de lluvia",
+        "Puede haber barro",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la sorpresa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/estrecho-de-la-arboleja-1.jpg",
+          "author": "Antoniograjal",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Aledo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A corridor of rock.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "From Aledo you go down to a very narrow canyon that can be walked through (OpenStreetMap).",
+          "best": "Touching both walls at once.",
+          "whatYouFind": [
+            "The Arboleja narrows (OpenStreetMap)",
+            "The village of Aledo (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not go in if there is a risk of rain",
+            "There may be mud",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the surprise.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:el-valle-y-carrascoy",
+      "tagline": "La cresta de la ciudad.",
+      "municipality": "Murcia",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/el-valle-y-carrascoy-1.jpg",
+      "whyGo": "El Valle y Carrascoy es un parque regional a las puertas de Murcia (Wikipedia). El sendero sube a la Cresta del Gallo (OpenStreetMap).",
+      "best": "La huerta y la ciudad desde arriba.",
+      "whatYouFind": [
+        "El mirador de la Cresta del Gallo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida con sol",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la escapada de Murcia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/el-valle-y-carrascoy-1.jpg",
+          "author": "Juan Antonio Pellicer Alcaraz",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_Pico_Relojero.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/el-valle-y-carrascoy-2.jpg",
+          "author": "Juan Antonio Pellicer Alcaraz",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_de_Murcia_desde_la_Cresta_del_Gallo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The city's crest.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "El Valle y Carrascoy is a regional park on the doorstep of Murcia (Wikipedia). The trail climbs to the Cresta del Gallo (OpenStreetMap).",
+          "best": "The market gardens and the city from above.",
+          "whatYouFind": [
+            "The Cresta del Gallo viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A climb in the sun",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Murcia's escape.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:valle-de-ricote",
+      "tagline": "La senda de los moriscos.",
+      "municipality": "Ricote",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/valle-de-ricote-1.jpg",
+      "whyGo": "El valle de Ricote se conoce también como el Valle Morisco (Wikipedia). La senda recorre en círculo las huertas (OpenStreetMap).",
+      "best": "Los huertos entre las montañas secas.",
+      "whatYouFind": [
+        "La huerta de Ricote (OpenStreetMap)",
+        "El pueblo de Ricote (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano, solo a primera hora",
+        "Unas 2 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/valle-de-ricote-1.jpg",
+          "author": "MiraAlCel",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ValleDeRicote_2.JPG"
+        },
+        {
+          "asset": "pack:es-mc/photos/valle-de-ricote-2.jpg",
+          "author": "MiraAlCel",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ValleDeRicote_6.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The path of the Moriscos.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The Ricote valley is also known as the Morisco Valley (Wikipedia). The path makes a loop through the orchards (OpenStreetMap).",
+          "best": "The orchards between the dry mountains.",
+          "whatYouFind": [
+            "The Ricote orchards (OpenStreetMap)",
+            "The village of Ricote (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer, only first thing in the morning",
+            "About 2 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:canon-de-almadenes",
+      "tagline": "El Segura encajonado.",
+      "municipality": "Cieza",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/canon-de-almadenes-1.jpg",
+      "whyGo": "El cañón de los Almadenes tiene nueve kilómetros en el Segura y es espacio protegido (Wikipedia). La ruta va del pueblo de Almadenes a la cueva de la Serreta (OpenStreetMap).",
+      "best": "El río muy abajo.",
+      "whatYouFind": [
+        "El mirador del cañón (OpenStreetMap)",
+        "La cueva de la Serreta (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La cueva se visita solo con guía",
+        "Cuidado en los bordes",
+        "Unas 1 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el cañón menos conocido del Segura.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/canon-de-almadenes-1.jpg",
+          "author": "Pssia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3nDeAlmadenes.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Segura boxed in.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The Almadenes canyon runs for nine kilometres along the Segura and is a protected area (Wikipedia). The route goes from the village of Almadenes to the Serreta cave (OpenStreetMap).",
+          "best": "The river far below.",
+          "whatYouFind": [
+            "The canyon viewpoint (OpenStreetMap)",
+            "The Serreta cave (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The cave can only be visited with a guide",
+            "Take care at the edges",
+            "About 1 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the least-known canyon of the Segura.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:atalaya-de-cieza",
+      "tagline": "Una ciudad andalusí en ruinas.",
+      "municipality": "Cieza",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/atalaya-de-cieza-1.jpg",
+      "whyGo": "El sendero sube en círculo hasta Medina Siyasa, frente a Cieza (OpenStreetMap).",
+      "best": "Las casas antiguas sobre el río.",
+      "whatYouFind": [
+        "Medina Siyasa (OpenStreetMap)",
+        "La vista de Cieza (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El yacimiento tiene horario de visita",
+        "Sin sombra",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por andar hasta una ciudad perdida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/atalaya-de-cieza-1.jpg",
+          "author": "Ramón Cutanda López from España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atalaya_de_Cieza,_desde_la_N-301_(4866819872).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A ruined Andalusi city.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The trail climbs in a loop to Medina Siyasa, opposite Cieza (OpenStreetMap).",
+          "best": "The ancient houses above the river.",
+          "whatYouFind": [
+            "Medina Siyasa (OpenStreetMap)",
+            "The view of Cieza (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The site has visiting hours",
+            "No shade",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for walking to a lost city.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:sierra-de-la-pila",
+      "tagline": "La torre de piedra.",
+      "municipality": "Fortuna",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/sierra-de-la-pila-1.jpg",
+      "whyGo": "La sierra de la Pila es un parque regional del norte de la Región (Wikipedia). Se sube desde la Garapacha (OpenStreetMap).",
+      "best": "La vista de media Región.",
+      "whatYouFind": [
+        "La cima de la sierra (OpenStreetMap)",
+        "La Garapacha (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida fuerte y continua",
+        "Unas 3 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una cumbre seria y cercana.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/sierra-de-la-pila-1.jpg",
+          "author": "Jgomez53",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_la_Pila_desde_carretera_RM-A10.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/sierra-de-la-pila-2.jpg",
+          "author": "Werner Wilmes",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Regional_Sierra_de_la_Pila_-_52476626831.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The stone tower.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The Sierra de la Pila is a regional park in the north of the Region (Wikipedia). The climb starts at La Garapacha (OpenStreetMap).",
+          "best": "The view over half the Region.",
+          "whatYouFind": [
+            "The top of the range (OpenStreetMap)",
+            "La Garapacha (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A hard, steady climb",
+            "About 3 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a serious summit close at hand.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:sierra-del-carche",
+      "tagline": "El techo del Altiplano.",
+      "municipality": "Jumilla",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/sierra-del-carche-1.jpg",
+      "whyGo": "La sierra del Carche es parque regional, en Jumilla (Wikipedia). La ruta sube a la Madama (OpenStreetMap).",
+      "best": "Los viñedos de Jumilla desde arriba.",
+      "whatYouFind": [
+        "La cima de la Madama (OpenStreetMap)",
+        "El pozo de la nieve, cerca (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra en buena parte",
+        "En invierno hace mucho frío",
+        "Unas 3 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña del Altiplano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/sierra-del-carche-1.jpg",
+          "author": "Justo7070",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_del_Carche_Jumilla.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of the Altiplano.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "The Sierra del Carche is a regional park, in Jumilla (Wikipedia). The route climbs to La Madama (OpenStreetMap).",
+          "best": "The vineyards of Jumilla from above.",
+          "whatYouFind": [
+            "The summit of La Madama (OpenStreetMap)",
+            "The snow well, nearby (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade for much of the way",
+            "It is very cold in winter",
+            "About 3 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the mountain of the Altiplano.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:cabezo-gordo",
+      "tagline": "La montaña de los neandertales.",
+      "municipality": "Torre Pacheco",
+      "zoneName": "Centro y Altiplano",
+      "image": "pack:es-mc/photos/cabezo-gordo-1.jpg",
+      "whyGo": "El Cabezo Gordo mide 312 metros y es casi la única altura del Campo de Cartagena (Wikipedia). Cerca está la Sima de las Palomas (OpenStreetMap).",
+      "best": "El Mar Menor al fondo.",
+      "whatYouFind": [
+        "La cima del Cabezo Gordo (Wikipedia)",
+        "La Sima de las Palomas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La sima se visita solo con guía",
+        "Sin sombra",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por mirar desde una isla de tierra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/cabezo-gordo-1.jpg",
+          "author": "Anidae",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabezo_Gordo_desde_la_RM-1.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/cabezo-gordo-2.jpg",
+          "author": "Anidae",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alrededores_de_Balsicas,_Torre-Pacheco_05.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Neanderthals' mountain.",
+          "zoneName": "Centre and Altiplano",
+          "whyGo": "Cabezo Gordo is 312 metres high and almost the only high ground in the Campo de Cartagena (Wikipedia). The Sima de las Palomas is nearby (OpenStreetMap).",
+          "best": "The Mar Menor in the background.",
+          "whatYouFind": [
+            "The summit of Cabezo Gordo (Wikipedia)",
+            "The Sima de las Palomas (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The cave can only be visited with a guide",
+            "No shade",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for looking out from an island of land.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:los-obispos",
+      "tagline": "El punto más alto de Murcia.",
+      "municipality": "Moratalla",
+      "zoneName": "Noroeste",
+      "image": "pack:es-mc/photos/los-obispos-1.jpg",
+      "whyGo": "La ruta sube desde Cañada de la Cruz y recorre la sierra por Revolcadores hasta los Obispos (OpenStreetMap), el techo de la Región.",
+      "best": "La cresta entre las dos cimas.",
+      "whatYouFind": [
+        "Revolcadores (OpenStreetMap)",
+        "Los Obispos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Puede haber nieve en invierno",
+        "No hay agua en el camino",
+        "Unas 4 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el techo de Murcia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/los-obispos-1.jpg",
+          "author": "No machine-readable author provided. Lionni assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macizo_de_Revolcadores,_Moratalla,_Murcia,_Espa%C3%B1a,_cara_sur,_desde_poco_antes_de_Ca%C3%B1ada_de_la_Cruz.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/los-obispos-2.jpg",
+          "author": "Paconi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_del_Obispo._Murcia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The highest point in Murcia.",
+          "zoneName": "North-west",
+          "whyGo": "The route climbs from Cañada de la Cruz and follows the range by Revolcadores to Los Obispos (OpenStreetMap), the roof of the Region.",
+          "best": "The ridge between the two summits.",
+          "whatYouFind": [
+            "Revolcadores (OpenStreetMap)",
+            "Los Obispos (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There may be snow in winter",
+            "There is no water on the way",
+            "About 4 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the roof of Murcia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:fuentes-del-marques",
+      "tagline": "Agua clara junto a Caravaca.",
+      "municipality": "Caravaca de la Cruz",
+      "zoneName": "Noroeste",
+      "image": "pack:es-mc/photos/fuentes-del-marques-1.jpg",
+      "whyGo": "Las Fuentes del Marqués están a 2 kilómetros del casco de Caravaca (Wikipedia). Se llega dando un paseo (OpenStreetMap).",
+      "best": "El agua brotando entre los árboles.",
+      "whatYouFind": [
+        "La Torre de los Templarios (Wikipedia)",
+        "Las fuentes (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El baño no está permitido en todo el paraje",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su sombra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/fuentes-del-marques-1.jpg",
+          "author": "Juanjocehegin1998",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuentes_del_Marqu%C3%A9s_(Caravaca_de_la_Cruz).jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/fuentes-del-marques-2.jpg",
+          "author": "Bertobarc90",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuentes_del_Marqu%C3%A9s.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Clear water next to Caravaca.",
+          "zoneName": "North-west",
+          "whyGo": "The Fuentes del Marqués are 2 kilometres from the old town of Caravaca (Wikipedia). You get there on a stroll (OpenStreetMap).",
+          "best": "The water welling up among the trees.",
+          "whatYouFind": [
+            "The Templars' Tower (Wikipedia)",
+            "The springs (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Swimming is not allowed everywhere in the area",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its shade.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:salto-del-usero",
+      "tagline": "La poza de Bullas.",
+      "municipality": "Bullas",
+      "zoneName": "Noroeste",
+      "image": "pack:es-mc/photos/salto-del-usero-1.jpg",
+      "whyGo": "El Salto del Usero es una cascada del río Mula, en el paraje de El Molinar (Wikipedia). Se llega andando desde Bullas (OpenStreetMap).",
+      "best": "El baño bajo la cascada.",
+      "whatYouFind": [
+        "El Salto del Usero (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En verano se entra por turnos y con aforo: reserva en la web del Ayuntamiento de Bullas",
+        "La roca resbala",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el baño más querido del Noroeste.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/salto-del-usero-1.jpg",
+          "author": "Pedro J Pacheco",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salto_del_Usero._Rio_Mula.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/salto-del-usero-2.jpg",
+          "author": "Santiago Foulquié Romero",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Salto_de_Usero_02_(cropped).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Bullas pool.",
+          "zoneName": "North-west",
+          "whyGo": "The Salto del Usero is a waterfall on the Mula river, at El Molinar (Wikipedia). You walk there from Bullas (OpenStreetMap).",
+          "best": "A swim under the waterfall.",
+          "whatYouFind": [
+            "The Salto del Usero (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In summer entry is in time slots with a visitor limit: book on the Bullas town council website",
+            "The rock is slippery",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best-loved swim in the North-west.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:santuario-de-la-esperanza",
+      "tagline": "Una iglesia dentro de una cueva.",
+      "municipality": "Calasparra",
+      "zoneName": "Noroeste",
+      "image": "pack:es-mc/photos/santuario-de-la-esperanza-1.jpg",
+      "whyGo": "El santuario está en una gruta excavada en la roca, a 6 kilómetros de Calasparra (Wikipedia). Se va andando desde el pueblo (OpenStreetMap).",
+      "best": "Entrar en la gruta desde el sol.",
+      "whatYouFind": [
+        "El santuario de la Esperanza (Wikipedia)",
+        "El río Segura, al lado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Camino con poca sombra",
+        "Unas 2 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por lo especial del lugar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/santuario-de-la-esperanza-1.jpg",
+          "author": "Anidae",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santuario_de_la_Virgen_de_la_Esperanza_en_Calasparra_10.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A church inside a cave.",
+          "zoneName": "North-west",
+          "whyGo": "The sanctuary is in a grotto carved into the rock, 6 kilometres from Calasparra (Wikipedia). You walk there from the town (OpenStreetMap).",
+          "best": "Entering the grotto out of the sun.",
+          "whatYouFind": [
+            "The Esperanza sanctuary (Wikipedia)",
+            "The Segura river, alongside (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A path with little shade",
+            "About 2 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for how special the place is.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-mc:moratalla-y-el-benamor",
+      "tagline": "Del castillo al río.",
+      "municipality": "Moratalla",
+      "zoneName": "Noroeste",
+      "image": "pack:es-mc/photos/moratalla-y-el-benamor-1.jpg",
+      "whyGo": "Desde Moratalla, con su castillo (OpenStreetMap), la ruta sigue hasta la aldea de Benamor (OpenStreetMap).",
+      "best": "Mirar atrás y ver el castillo.",
+      "whatYouFind": [
+        "El castillo de Moratalla (OpenStreetMap)",
+        "La aldea de Benamor (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es larga y con mucha subida",
+        "Lleva agua",
+        "Unas 6 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la montaña del Noroeste.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-mc/photos/moratalla-y-el-benamor-1.jpg",
+          "author": "Bertobarc90",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_e_Iglesia_de_Moratalla.jpg"
+        },
+        {
+          "asset": "pack:es-mc/photos/moratalla-y-el-benamor-2.jpg",
+          "author": "No machine-readable author provided. Lionni assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moratalla-Murcia-Spain-castle-castillo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the castle to the river.",
+          "zoneName": "North-west",
+          "whyGo": "From Moratalla, with its castle (OpenStreetMap), the route continues to the hamlet of Benamor (OpenStreetMap).",
+          "best": "Looking back and seeing the castle.",
+          "whatYouFind": [
+            "Moratalla castle (OpenStreetMap)",
+            "The hamlet of Benamor (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is long, with a lot of climbing",
+            "Bring water",
+            "About 6 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the mountains of the North-west.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-mc:descubre",
+      "name": "Descubre Región de Murcia",
+      "tagline": "De Calblanque a Revolcadores",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-MC"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-mc:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-mc:primera"
+        },
+        {
+          "id": "ms:es-mc:todas",
+          "threshold": 25,
+          "title": "Región de Murcia, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-mc:todas",
+          "rewardPayload": {
+            "emblem": "mc-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Region of Murcia",
+          "tagline": "From Calblanque to Revolcadores",
+          "milestones": {
+            "ms:es-mc:primera": "First stamp",
+            "ms:es-mc:todas": "The Region of Murcia, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-mc:zonas",
+      "name": "Las zonas de Región de Murcia",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-MC"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 3,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Region of Murcia",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-mc:costa-murciana",
+      "name": "Costa de Murcia",
+      "tagline": "Calas, baterías y cabos",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The Murcia coast",
+          "tagline": "Coves, batteries and capes",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-mc:cimas",
+      "name": "Cimas de Murcia",
+      "tagline": "De la Pila a Revolcadores",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Summits of Murcia",
+          "tagline": "From La Pila to Revolcadores",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-mc:agua",
+      "name": "Agua en tierra seca",
+      "tagline": "Saltos, salinas y cañones",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "nature"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Water in dry land",
+          "tagline": "Waterfalls, salt pans and canyons",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-mc:historia",
+      "name": "Huellas de Murcia",
+      "tagline": "Baterías, castillos y santuarios",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-MC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Traces of Murcia",
+          "tagline": "Batteries, castles and sanctuaries",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

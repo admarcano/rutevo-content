@@ -1,0 +1,799 @@
+{
+  "contentVersion": 10,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-ML",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Melilla",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-ML-melilla",
+      "parentId": "ES-ML",
+      "level": "zone",
+      "name": "Melilla",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ml:melilla-la-vieja",
+      "slug": "melilla-la-vieja",
+      "name": "Melilla la Vieja",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1791,
+        "elevationGainMeters": 24,
+        "elevationLossMeters": 24,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-ML",
+        "ES-ML-melilla"
+      ],
+      "primaryTerritoryId": "ES-ML-melilla",
+      "tags": [
+        "history",
+        "viewpoint",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 50
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.294221,
+          "lon": -2.932397,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.2943,
+        "lon": -2.9323,
+        "source": "OpenStreetMap n1581729093 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ml:pinares-de-rostrogordo",
+      "slug": "pinares-de-rostrogordo",
+      "name": "Pinares de Rostrogordo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2648,
+        "elevationGainMeters": 47,
+        "elevationLossMeters": 45,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-ML",
+        "ES-ML-melilla"
+      ],
+      "primaryTerritoryId": "ES-ML-melilla",
+      "tags": [
+        "forest",
+        "nature",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 380
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.313394,
+          "lon": -2.96024,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.31247,
+        "lon": -2.95716,
+        "source": "OpenStreetMap n6002565756 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ml:acantilados-de-aguadu",
+      "slug": "acantilados-de-aguadu",
+      "name": "Acantilados de Aguadú",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4685,
+        "elevationGainMeters": 131,
+        "elevationLossMeters": 129,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-ML",
+        "ES-ML-melilla"
+      ],
+      "primaryTerritoryId": "ES-ML-melilla",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.319364,
+          "lon": -2.953464,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.31936,
+        "lon": -2.95346,
+        "source": "OpenStreetMap w304645378 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ml:ruta-modernista",
+      "slug": "ruta-modernista",
+      "name": "Melilla modernista",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1212,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-ML",
+        "ES-ML-melilla"
+      ],
+      "primaryTerritoryId": "ES-ML-melilla",
+      "tags": [
+        "history",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.294512,
+          "lon": -2.942513,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.29467,
+        "lon": -2.94237,
+        "source": "OpenStreetMap w564660580 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ml:paseo-maritimo",
+      "slug": "paseo-maritimo",
+      "name": "Paseo marítimo de Melilla",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3785,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-ML",
+        "ES-ML-melilla"
+      ],
+      "primaryTerritoryId": "ES-ML-melilla",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.274942,
+          "lon": -2.933084,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.27519,
+        "lon": -2.93078,
+        "source": "OpenStreetMap w304550991 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ml:melilla-la-vieja",
+      "tagline": "Una ciudad dentro de la muralla.",
+      "municipality": "Melilla",
+      "zoneName": "Melilla",
+      "image": "pack:es-ml/photos/melilla-la-vieja-1.jpg",
+      "whyGo": "Melilla la Vieja es una ciudadela amurallada de unos 2000 metros de longitud, una de las mayores fortificaciones de su tipo en España (Wikipedia).",
+      "best": "El mar desde la muralla.",
+      "whatYouFind": [
+        "La ciudadela (Wikipedia)",
+        "El faro (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Hay rampas y escalones",
+        "Las cuevas y museos tienen horario",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el origen de la ciudad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ml/photos/melilla-la-vieja-1.jpg",
+          "author": "JJ Merelo",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melilla_La_Vieja_21.jpg"
+        },
+        {
+          "asset": "pack:es-ml/photos/melilla-la-vieja-2.jpg",
+          "author": "Lord_SKY from Melilla, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melilla_La_Vieja_y_Puerto_de_Melilla.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A city inside the walls.",
+          "zoneName": "Melilla",
+          "whyGo": "Melilla la Vieja is a walled citadel about 2,000 metres long, one of the largest fortifications of its kind in Spain (Wikipedia).",
+          "best": "The sea from the walls.",
+          "whatYouFind": [
+            "The citadel (Wikipedia)",
+            "The lighthouse (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "There are ramps and steps",
+            "The caves and museums have opening hours",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being where the city began.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ml:pinares-de-rostrogordo",
+      "tagline": "El bosque de Melilla.",
+      "municipality": "Melilla",
+      "zoneName": "Melilla",
+      "image": "pack:es-ml/photos/pinares-de-rostrogordo-1.jpg",
+      "whyGo": "En los pinares del norte de la ciudad está el fuerte de Rostrogordo, bien de interés cultural (Wikipedia).",
+      "best": "El fuerte entre los pinos.",
+      "whatYouFind": [
+        "El fuerte de Rostrogordo (Wikipedia)",
+        "El pinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No hagas fuego",
+        "No te acerques a la valla fronteriza",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la sombra de Melilla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ml/photos/pinares-de-rostrogordo-1.jpg",
+          "author": "MONUMENTA",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuerte_de_Rostrogordo.jpg"
+        },
+        {
+          "asset": "pack:es-ml/photos/pinares-de-rostrogordo-2.jpg",
+          "author": "MONUMENTA",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerta_del_Fuerte_de_Rostrogordo_21.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Melilla's forest.",
+          "zoneName": "Melilla",
+          "whyGo": "In the pine woods north of the city stands the Rostrogordo fort, a Site of Cultural Interest (Wikipedia).",
+          "best": "The fort among the pines.",
+          "whatYouFind": [
+            "The Rostrogordo fort (Wikipedia)",
+            "The pine wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not light fires",
+            "Keep away from the border fence",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Melilla's shade.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ml:acantilados-de-aguadu",
+      "tagline": "El borde del mapa.",
+      "municipality": "Melilla",
+      "zoneName": "Melilla",
+      "image": "pack:es-ml/photos/acantilados-de-aguadu-1.jpg",
+      "whyGo": "El paseo recorre los acantilados del norte de Melilla, por encima del Mediterráneo (OpenStreetMap).",
+      "best": "La pared cayendo al mar.",
+      "whatYouFind": [
+        "Los acantilados (OpenStreetMap)",
+        "El mar de Alborán (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te acerques al borde",
+        "Suele hacer viento",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cara salvaje de Melilla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ml/photos/acantilados-de-aguadu-1.jpg",
+          "author": "Ismael Olea",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cortados_de_Aguad%C3%BA_20231227_04.jpg"
+        },
+        {
+          "asset": "pack:es-ml/photos/acantilados-de-aguadu-2.jpg",
+          "author": "Lord_SKY",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costa_de_Melilla_junto_a_la_frontera_con_Marruecos.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The edge of the map.",
+          "zoneName": "Melilla",
+          "whyGo": "The walk follows the cliffs of northern Melilla, above the Mediterranean (OpenStreetMap).",
+          "best": "The rock face dropping into the sea.",
+          "whatYouFind": [
+            "The cliffs (OpenStreetMap)",
+            "The Alboran Sea (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Keep away from the edge",
+            "It is often windy",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Melilla's wild side.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ml:ruta-modernista",
+      "tagline": "Fachadas para mirar arriba.",
+      "municipality": "Melilla",
+      "zoneName": "Melilla",
+      "image": "pack:es-ml/photos/ruta-modernista-1.jpg",
+      "whyGo": "El paseo va de la plaza de España a la casa de Enrique Nieto, el arquitecto, pasando por la casa Melul (OpenStreetMap).",
+      "best": "Descubrir caras en las fachadas.",
+      "whatYouFind": [
+        "La casa Melul (OpenStreetMap)",
+        "La casa de Enrique Nieto (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se camina por ciudad: atención al cruzar",
+        "Mejor por la mañana, con luz",
+        "Unos 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un museo en la calle.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ml/photos/ruta-modernista-1.jpg",
+          "author": "Fernando",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_de_la_viuda_de_Antonio_Ibancos,_Melilla.jpg"
+        },
+        {
+          "asset": "pack:es-ml/photos/ruta-modernista-2.jpg",
+          "author": "Erisgp",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ANTIGUO_ECONOMATO_MILITAR_(MELILLA).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Façades to look up at.",
+          "zoneName": "Melilla",
+          "whyGo": "The walk goes from Plaza de España to the house of Enrique Nieto, the architect, passing the Casa Melul (OpenStreetMap).",
+          "best": "Spotting faces on the façades.",
+          "whatYouFind": [
+            "The Casa Melul (OpenStreetMap)",
+            "The house of Enrique Nieto (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You walk through the city: take care when crossing",
+            "Best in the morning, in good light",
+            "About 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a museum in the street.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ml:paseo-maritimo",
+      "tagline": "Andar junto al mar.",
+      "municipality": "Melilla",
+      "zoneName": "Melilla",
+      "image": "pack:es-ml/photos/paseo-maritimo-1.jpg",
+      "whyGo": "El paseo marítimo sigue las playas de la ciudad hasta la playa de la Hípica, de unos 580 metros de longitud (Wikipedia).",
+      "best": "La ciudadela al volver.",
+      "whatYouFind": [
+        "Las playas (OpenStreetMap)",
+        "La playa de la Hípica (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Comparte el paseo con bicicletas",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser llana y apta para carritos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ml/photos/paseo-maritimo-1.jpg",
+          "author": "Miguel from Melilla, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_de_Los_C%C3%A1rabos,_San_Lorenzo_(9436869369).jpg"
+        },
+        {
+          "asset": "pack:es-ml/photos/paseo-maritimo-2.jpg",
+          "author": "Miguel from Melilla, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_de_San_Lorenzo_(Melilla),_marinero_(15)_(9487218741).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Walking by the sea.",
+          "zoneName": "Melilla",
+          "whyGo": "The seafront promenade follows the city's beaches to La Hípica beach, about 580 metres long (Wikipedia).",
+          "best": "The citadel on the way back.",
+          "whatYouFind": [
+            "The beaches (OpenStreetMap)",
+            "La Hípica beach (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "You share the promenade with bicycles",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being flat and suitable for pushchairs.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ml:descubre",
+      "name": "Descubre Melilla",
+      "tagline": "Una ciudad entre murallas y acantilados",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-ML",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-ML"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ml:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ml:primera"
+        },
+        {
+          "id": "ms:es-ml:todas",
+          "threshold": 5,
+          "title": "Melilla, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ml:todas",
+          "rewardPayload": {
+            "emblem": "ml-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover Melilla",
+          "tagline": "A city between walls and cliffs",
+          "milestones": {
+            "ms:es-ml:primera": "First stamp",
+            "ms:es-ml:todas": "Melilla, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ml:melilla-completa",
+      "name": "Melilla completa",
+      "tagline": "La fortaleza, el modernismo y el mar",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-ML",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Melilla complete",
+          "tagline": "The fortress, modernism and the sea",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

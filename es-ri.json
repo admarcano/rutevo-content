@@ -1,0 +1,3655 @@
+{
+  "contentVersion": 20,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-RI",
+      "parentId": "ES",
+      "level": "region",
+      "name": "La Rioja",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-RI-rioja-alta",
+      "parentId": "ES-RI",
+      "level": "zone",
+      "name": "Rioja Alta",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-RI-cameros-y-logrono",
+      "parentId": "ES-RI",
+      "level": "zone",
+      "name": "Cameros y Logroño",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-RI-rioja-baja",
+      "parentId": "ES-RI",
+      "level": "zone",
+      "name": "Rioja Baja",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ri:riscos-de-bilibio",
+      "slug": "riscos-de-bilibio",
+      "name": "Riscos de Bilibio",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 14245,
+        "elevationGainMeters": 260,
+        "elevationLossMeters": 261,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "viewpoint",
+        "hiking",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 460
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.615353,
+          "lon": -2.856744,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.61563,
+        "lon": -2.85366,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:briones-y-el-ebro",
+      "slug": "briones-y-el-ebro",
+      "name": "Briones y el Ebro",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3594,
+        "elevationGainMeters": 57,
+        "elevationLossMeters": 55,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "village",
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.556189,
+          "lon": -2.787427,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.55595,
+        "lon": -2.78714,
+        "source": "OpenStreetMap w1575596316 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:san-vicente-de-la-sonsierra",
+      "slug": "san-vicente-de-la-sonsierra",
+      "name": "San Vicente de la Sonsierra",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 17684,
+        "elevationGainMeters": 362,
+        "elevationLossMeters": 361,
+        "durationMinutes": 260,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "village",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 2060
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 15599089 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.588828,
+          "lon": -2.728109,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.55977,
+        "lon": -2.75749,
+        "source": "OpenStreetMap r15466979 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:san-millan-de-suso-a-yuso",
+      "slug": "san-millan-de-suso-a-yuso",
+      "name": "San Millán: de Yuso a Suso",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2677,
+        "elevationGainMeters": 118,
+        "elevationLossMeters": 113,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "history",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.330117,
+          "lon": -2.872219,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.32951,
+        "lon": -2.87273,
+        "source": "OpenStreetMap n2314336893 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:pico-san-lorenzo",
+      "slug": "pico-san-lorenzo",
+      "name": "Pico San Lorenzo",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9029,
+        "elevationGainMeters": 799,
+        "elevationLossMeters": 800,
+        "durationMinutes": 260,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 2268
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.242564,
+          "lon": -2.972638,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.24258,
+        "lon": -2.97261,
+        "source": "OpenStreetMap n948486220 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:via-verde-del-rio-oja",
+      "slug": "via-verde-del-rio-oja",
+      "name": "Vía verde del río Oja",
+      "routeType": "pointToPoint",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3306,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 29,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (antiguo ferrocarril) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.346706,
+          "lon": -3.004884,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.34673,
+        "lon": -3.00494,
+        "source": "OpenStreetMap n576108176 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:hayedos-de-tobia",
+      "slug": "hayedos-de-tobia",
+      "name": "Hayedos de Tobía",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13487,
+        "elevationGainMeters": 343,
+        "elevationLossMeters": 345,
+        "durationMinutes": 205,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 480
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.268805,
+          "lon": -2.867637,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.27045,
+        "lon": -2.86502,
+        "source": "OpenStreetMap n13310805844 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:monasterio-de-valvanera",
+      "slug": "monasterio-de-valvanera",
+      "name": "Monasterio de Valvanera",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4486,
+        "elevationGainMeters": 149,
+        "elevationLossMeters": 146,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "history",
+        "forest",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18132245 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.223834,
+          "lon": -2.893841,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.2309,
+        "lon": -2.87012,
+        "source": "OpenStreetMap n1882390701 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:anguiano-y-sus-hayedos",
+      "slug": "anguiano-y-sus-hayedos",
+      "name": "Anguiano y sus hayedos",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 10350,
+        "elevationGainMeters": 635,
+        "elevationLossMeters": 639,
+        "durationMinutes": 235,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "village",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.267025,
+          "lon": -2.809645,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.26695,
+        "lon": -2.80952,
+        "source": "OpenStreetMap n3886696009 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:laguna-de-urbion",
+      "slug": "laguna-de-urbion",
+      "name": "Laguna de Urbión",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 26835,
+        "elevationGainMeters": 1071,
+        "elevationLossMeters": 1073,
+        "durationMinutes": 535,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1996
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.013527,
+          "lon": -2.885665,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.01293,
+        "lon": -2.88619,
+        "source": "OpenStreetMap w139934929 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:najera-y-sus-cuevas",
+      "slug": "najera-y-sus-cuevas",
+      "name": "Nájera y sus cuevas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2134,
+        "elevationGainMeters": 141,
+        "elevationLossMeters": 140,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-alta"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-alta",
+      "tags": [
+        "history",
+        "viewpoint",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.418624,
+          "lon": -2.738727,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.41862,
+        "lon": -2.73873,
+        "source": "OpenStreetMap n2964259877 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:cascadas-de-puente-ra",
+      "slug": "cascadas-de-puente-ra",
+      "name": "Cascadas de Puente Ra",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9064,
+        "elevationGainMeters": 245,
+        "elevationLossMeters": 242,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.03052,
+          "lon": -2.683807,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.03057,
+        "lon": -2.68401,
+        "source": "OpenStreetMap n4360419249 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:laguna-de-cebollera",
+      "slug": "laguna-de-cebollera",
+      "name": "Laguna de Cebollera",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 18762,
+        "elevationGainMeters": 1152,
+        "elevationLossMeters": 1153,
+        "durationMinutes": 425,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 2164
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.996046,
+          "lon": -2.650926,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.99627,
+        "lon": -2.65197,
+        "source": "OpenStreetMap w327234699 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:ermita-de-lomos-de-orios",
+      "slug": "ermita-de-lomos-de-orios",
+      "name": "Ermita de Lomos de Orios",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8119,
+        "elevationGainMeters": 271,
+        "elevationLossMeters": 269,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "history",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.043486,
+          "lon": -2.685324,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.04763,
+        "lon": -2.67702,
+        "source": "OpenStreetMap w152038474 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:ortigosa-de-cameros",
+      "slug": "ortigosa-de-cameros",
+      "name": "Ortigosa de Cameros",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5815,
+        "elevationGainMeters": 177,
+        "elevationLossMeters": 177,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "village",
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "road",
+            "value": 320
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.179252,
+          "lon": -2.700815,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.17389,
+        "lon": -2.72629,
+        "source": "OpenStreetMap n11083320270 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:el-rasillo-y-su-embalse",
+      "slug": "el-rasillo-y-su-embalse",
+      "name": "El Rasillo y su embalse",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4758,
+        "elevationGainMeters": 106,
+        "elevationLossMeters": 104,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "village",
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 1250
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.194958,
+          "lon": -2.697569,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.18279,
+        "lon": -2.6867,
+        "source": "OpenStreetMap, red de caminos (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:penas-de-viguera",
+      "slug": "penas-de-viguera",
+      "name": "Peñas de Viguera y San Esteban",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3885,
+        "elevationGainMeters": 242,
+        "elevationLossMeters": 240,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "viewpoint",
+        "history",
+        "village",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.317455,
+          "lon": -2.547608,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.31479,
+        "lon": -2.54886,
+        "source": "OpenStreetMap n5793597699 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:clavijo-y-monte-laturce",
+      "slug": "clavijo-y-monte-laturce",
+      "name": "Castillo de Clavijo y Monte Laturce",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5279,
+        "elevationGainMeters": 411,
+        "elevationLossMeters": 407,
+        "durationMinutes": 140,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "history",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 350
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.345638,
+          "lon": -2.412119,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.35304,
+        "lon": -2.41681,
+        "source": "OpenStreetMap n1243152310 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:parque-de-la-grajera",
+      "slug": "parque-de-la-grajera",
+      "name": "Parque de La Grajera",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4459,
+        "elevationGainMeters": 22,
+        "elevationLossMeters": 24,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.441523,
+          "lon": -2.513389,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.44458,
+        "lon": -2.50453,
+        "source": "OpenStreetMap w46522772 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:puente-mantible",
+      "slug": "puente-mantible",
+      "name": "Puente Mantible",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 7097,
+        "elevationGainMeters": 53,
+        "elevationLossMeters": 55,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-cameros-y-logrono"
+      ],
+      "primaryTerritoryId": "ES-RI-cameros-y-logrono",
+      "tags": [
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.508707,
+          "lon": -2.509013,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.50989,
+        "lon": -2.50765,
+        "source": "OpenStreetMap r15898624 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:huellas-de-enciso",
+      "slug": "huellas-de-enciso",
+      "name": "Huellas de dinosaurio de Enciso",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1619,
+        "elevationGainMeters": 54,
+        "elevationLossMeters": 55,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "history",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 290
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.14541,
+          "lon": -2.271878,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.14503,
+        "lon": -2.26888,
+        "source": "OpenStreetMap n3890101877 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:via-verde-del-cidacos",
+      "slug": "via-verde-del-cidacos",
+      "name": "Vía verde del Cidacos",
+      "routeType": "pointToPoint",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 33314,
+        "elevationGainMeters": 349,
+        "elevationLossMeters": 5,
+        "durationMinutes": 430,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "village",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 12672525 · altitud MDT05 del IGN con mediana de 100 m (antiguo ferrocarril) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.210877,
+          "lon": -2.239013,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.21199,
+        "lon": -2.23512,
+        "source": "OpenStreetMap n251075114 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:arnedillo-y-sus-penas",
+      "slug": "arnedillo-y-sus-penas",
+      "name": "Arnedillo y sus peñas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2123,
+        "elevationGainMeters": 31,
+        "elevationLossMeters": 33,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "viewpoint",
+        "village",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.217274,
+          "lon": -2.227289,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.21676,
+        "lon": -2.22821,
+        "source": "OpenStreetMap n10302514312 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:pena-isasa",
+      "slug": "pena-isasa",
+      "name": "Peña Isasa",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11339,
+        "elevationGainMeters": 806,
+        "elevationLossMeters": 809,
+        "durationMinutes": 280,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.162295,
+          "lon": -2.146573,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.16285,
+        "lon": -2.14665,
+        "source": "OpenStreetMap n948485801 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:contrebia-leucade",
+      "slug": "contrebia-leucade",
+      "name": "Contrebia Leucade",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4147,
+        "elevationGainMeters": 75,
+        "elevationLossMeters": 76,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "history",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.975326,
+          "lon": -1.970267,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.97561,
+        "lon": -1.97096,
+        "source": "OpenStreetMap w1328516885 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:sotos-de-alfaro",
+      "slug": "sotos-de-alfaro",
+      "name": "Sotos de Alfaro",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7425,
+        "elevationGainMeters": 33,
+        "elevationLossMeters": 34,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 590
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.178471,
+          "lon": -1.749353,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.19724,
+        "lon": -1.72408,
+        "source": "OpenStreetMap, red de caminos (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ri:monte-yerga",
+      "slug": "monte-yerga",
+      "name": "Monte Yerga",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 21755,
+        "elevationGainMeters": 1191,
+        "elevationLossMeters": 1191,
+        "durationMinutes": 435,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-RI",
+        "ES-RI-rioja-baja"
+      ],
+      "primaryTerritoryId": "ES-RI-rioja-baja",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.143486,
+          "lon": -1.971899,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.14355,
+        "lon": -1.97224,
+        "source": "OpenStreetMap n948486367 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ri:riscos-de-bilibio",
+      "tagline": "Por donde el Ebro entra en La Rioja.",
+      "municipality": "Haro",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/riscos-de-bilibio-1.jpg",
+      "whyGo": "Los riscos de Bilibio abren los montes Obarenes junto a las Conchas de Haro, con peñas de hasta 642 metros (Wikipedia). El camino sale de Haro y llega a la ermita de San Felices (OpenStreetMap).",
+      "best": "Ver el Ebro colarse entre las dos peñas.",
+      "whatYouFind": [
+        "La ermita de San Felices (OpenStreetMap)",
+        "Las ruinas del castillo de Bilibio (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va por carretera",
+        "Cuidado cerca de los cortados",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la puerta de piedra de La Rioja.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/riscos-de-bilibio-1.jpg",
+          "author": "Daniel563",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conchas_de_Haro_y_Sierra_de_Tolo%C3%B1o.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/riscos-de-bilibio-2.jpg",
+          "author": "Bigsus",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entorno_de_Bilibio_-_La_Rioja_-_Espa%C3%B1a.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where the Ebro enters La Rioja.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "The Bilibio crags split the Obarenes mountains next to the Conchas de Haro, with rocks up to 642 metres (Wikipedia). The path leaves Haro and reaches the San Felices hermitage (OpenStreetMap).",
+          "best": "Watching the Ebro squeeze between the two crags.",
+          "whatYouFind": [
+            "The San Felices hermitage (OpenStreetMap)",
+            "The ruins of Bilibio castle (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs on the road",
+            "Take care near the drops",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being La Rioja's stone gateway.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:briones-y-el-ebro",
+      "tagline": "Un pueblo en lo alto y el río a sus pies.",
+      "municipality": "Briones",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/briones-y-el-ebro-1.jpg",
+      "whyGo": "Briones se levanta sobre un cerro de 80 metros, con la ladera norte cortada sobre el Ebro (Wikipedia). El paseo baja hacia el río hasta la ermita de Santa Lucía (OpenStreetMap).",
+      "best": "Mirar atrás y ver el pueblo colgado.",
+      "whatYouFind": [
+        "El casco de Briones (Wikipedia)",
+        "La ermita de Santa Lucía (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La vuelta es cuesta arriba",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener viña, pueblo y Ebro en un paseo corto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/briones-y-el-ebro-1.jpg",
+          "author": "Juanje 2712",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Briones.JPG"
+        },
+        {
+          "asset": "pack:es-ri/photos/briones-y-el-ebro-2.jpg",
+          "author": "juantiagues",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Rioja-Briones-Mirador.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A village on high and the river at its feet.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "Briones stands on an 80-metre hill, with its northern slope dropping sheer to the Ebro (Wikipedia). The walk goes down towards the river to the Santa Lucía hermitage (OpenStreetMap).",
+          "best": "Looking back and seeing the village perched above.",
+          "whatYouFind": [
+            "The old town of Briones (Wikipedia)",
+            "The Santa Lucía hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The way back is uphill",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having vineyard, village and Ebro in a short walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:san-vicente-de-la-sonsierra",
+      "tagline": "Dólmenes, ermitas y viñas.",
+      "municipality": "San Vicente de la Sonsierra",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/san-vicente-de-la-sonsierra-1.jpg",
+      "whyGo": "San Vicente está a los pies de la sierra de Cantabria (Wikipedia). El PR-LR 50 enlaza sus dólmenes y ermitas en un circuito largo (OpenStreetMap).",
+      "best": "Encontrar un dolmen entre los viñedos.",
+      "whatYouFind": [
+        "La torre del homenaje (OpenStreetMap)",
+        "El dolmen de la Cascaja (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Son casi 18 kilómetros con poca sombra",
+        "Hay tramos por carretera",
+        "Unas 4 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por recorrer miles de años de historia entre viñas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/san-vicente-de-la-sonsierra-1.jpg",
+          "author": "BigSus",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_San_Vicente_de_la_Sonsierra.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/san-vicente-de-la-sonsierra-2.jpg",
+          "author": "Artistosteles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Vicente_de_la_Sonsierra_(2020)_11.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Dolmens, hermitages and vineyards.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "San Vicente lies at the foot of the Sierra de Cantabria (Wikipedia). The PR-LR 50 links its dolmens and hermitages in a long loop (OpenStreetMap).",
+          "best": "Finding a dolmen among the vineyards.",
+          "whatYouFind": [
+            "The keep (OpenStreetMap)",
+            "The La Cascaja dolmen (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Almost 18 kilometres with little shade",
+            "There are stretches on the road",
+            "About 4 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for walking through thousands of years of history among vineyards.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:san-millan-de-suso-a-yuso",
+      "tagline": "Donde se escribieron las primeras palabras.",
+      "municipality": "San Millán de la Cogolla",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/san-millan-de-suso-a-yuso-1.jpg",
+      "whyGo": "San Millán de la Cogolla tiene dos monasterios: Yuso, abajo, y Suso, arriba en el bosque (OpenStreetMap). El paseo sube andando del uno al otro.",
+      "best": "Llegar a Suso por el camino del bosque.",
+      "whatYouFind": [
+        "El monasterio de Yuso (OpenStreetMap)",
+        "El monasterio de Suso (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Suso se visita con entrada y horario: consúltalo antes",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cuna del castellano escrito.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/san-millan-de-suso-a-yuso-1.jpg",
+          "author": "aherrero",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Suso_(2).jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/san-millan-de-suso-a-yuso-2.jpg",
+          "author": "Jose Luis Filpo Cabana",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Mill%C3%A1n_de_Suso._Interior_de_la_iglesia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where the first words were written.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "San Millán de la Cogolla has two monasteries: Yuso, below, and Suso, up in the forest (OpenStreetMap). The walk climbs on foot from one to the other.",
+          "best": "Reaching Suso along the forest path.",
+          "whatYouFind": [
+            "The Yuso monastery (OpenStreetMap)",
+            "The Suso monastery (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Suso is visited with a ticket and set times: check beforehand",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the cradle of written Spanish.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:pico-san-lorenzo",
+      "tagline": "El techo de La Rioja.",
+      "municipality": "Ezcaray",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/pico-san-lorenzo-1.jpg",
+      "whyGo": "Con 2.271 metros es el pico más alto de La Rioja y el segundo del Sistema Ibérico tras el Moncayo (Wikipedia). Se sube desde la estación de Valdezcaray (OpenStreetMap).",
+      "best": "La cumbre, con media España delante.",
+      "whatYouFind": [
+        "La cumbre del San Lorenzo (Wikipedia)",
+        "La estación de Valdezcaray, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En temporada de esquí no se camina por las pistas",
+        "Hace viento y frío incluso en verano",
+        "Unas 4 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cima de la comunidad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/pico-san-lorenzo-1.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Rioja_1974_04.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/pico-san-lorenzo-2.jpg",
+          "author": "Rowanwindwhistler",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanLorenzo20140525080635SAM_5434.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of La Rioja.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "At 2,271 metres it is the highest peak in La Rioja and the second of the Iberian System after the Moncayo (Wikipedia). The climb starts at the Valdezcaray resort (OpenStreetMap).",
+          "best": "The summit, with half of Spain in front of you.",
+          "whatYouFind": [
+            "The summit of San Lorenzo (Wikipedia)",
+            "The Valdezcaray resort, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In the ski season you do not walk on the slopes",
+            "It is windy and cold even in summer",
+            "About 4 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the region's summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:via-verde-del-rio-oja",
+      "tagline": "El río que da nombre a una región.",
+      "municipality": "Ezcaray",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/via-verde-del-rio-oja-1.jpg",
+      "whyGo": "El camino sigue el valle del Oja de Ezcaray a Ojacastro, sin apenas desnivel (OpenStreetMap).",
+      "best": "La sombra junto al río.",
+      "whatYouFind": [
+        "El casco de Ezcaray (OpenStreetMap)",
+        "El pueblo de Ojacastro, al final (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Empieza y acaba en pueblos distintos",
+        "Se comparte con bicicletas",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el paseo más fácil de la Rioja Alta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/via-verde-del-rio-oja-1.jpg",
+          "author": "David Perez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezcaray_02_by-dpc.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/via-verde-del-rio-oja-2.jpg",
+          "author": "Gonabmo",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atardecer_ermita_santa_barbara_ezcaray.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The river that gives a region its name.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "The path follows the Oja valley from Ezcaray to Ojacastro, with hardly any climbing (OpenStreetMap).",
+          "best": "The shade by the river.",
+          "whatYouFind": [
+            "The old town of Ezcaray (OpenStreetMap)",
+            "The village of Ojacastro, at the end (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It starts and ends in different villages",
+            "It is shared with bicycles",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the easiest walk in Rioja Alta.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:hayedos-de-tobia",
+      "tagline": "Un pueblo de 49 vecinos y un bosque enorme.",
+      "municipality": "Tobía",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/hayedos-de-tobia-1.jpg",
+      "whyGo": "Tobía está en la cuenca del Najerilla (Wikipedia). El camino remonta el valle hasta el área recreativa del río Tobía, junto a El Rajao (OpenStreetMap).",
+      "best": "El suelo de hojas en noviembre.",
+      "whatYouFind": [
+        "El valle del río Tobía (OpenStreetMap)",
+        "El pueblo de Tobía (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va por carretera",
+        "En otoño anochece pronto bajo el hayedo",
+        "Unas 3 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el gran hayedo del Najerilla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/hayedos-de-tobia-1.jpg",
+          "author": "Juanje 2712",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tob%C3%ADa.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A village of 49 people and a huge forest.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "Tobía lies in the Najerilla basin (Wikipedia). The path goes up the valley to the Tobía river picnic area, next to El Rajao (OpenStreetMap).",
+          "best": "The carpet of leaves in November.",
+          "whatYouFind": [
+            "The Tobía river valley (OpenStreetMap)",
+            "The village of Tobía (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs on the road",
+            "In autumn it gets dark early under the beech trees",
+            "About 3 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great beech wood of the Najerilla.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:monasterio-de-valvanera",
+      "tagline": "La patrona de La Rioja, en su bosque.",
+      "municipality": "Anguiano",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/monasterio-de-valvanera-1.jpg",
+      "whyGo": "Valvanera es una abadía benedictina a unos 1.000 metros de altitud, en la sierra de la Demanda (Wikipedia). El sendero da la vuelta al entorno del monasterio (OpenStreetMap).",
+      "best": "Oír las campanas desde el bosque.",
+      "whatYouFind": [
+        "El monasterio de Valvanera (Wikipedia)",
+        "La ermita de la Fuente (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La carretera de acceso tiene muchas curvas",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por juntar monasterio y hayedo en un circuito corto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/monasterio-de-valvanera-1.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valvanera_-_Monasterio_de_Nuestra_Se%C3%B1ora_de_Valvanera_09.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/monasterio-de-valvanera-2.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valvanera_-_Monasterio_de_Nuestra_Se%C3%B1ora_de_Valvanera_04.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "La Rioja's patron saint, in her forest.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "Valvanera is a Benedictine abbey at about 1,000 metres, in the Sierra de la Demanda (Wikipedia). The trail goes around the monastery's surroundings (OpenStreetMap).",
+          "best": "Hearing the bells from the forest.",
+          "whatYouFind": [
+            "The Valvanera monastery (Wikipedia)",
+            "The La Fuente hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The access road has many bends",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining monastery and beech wood in a short loop.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:anguiano-y-sus-hayedos",
+      "tagline": "Del pueblo de los zancos al bosque.",
+      "municipality": "Anguiano",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/anguiano-y-sus-hayedos-1.jpg",
+      "whyGo": "El camino sale de Anguiano, junto al Najerilla, y sube al collado Cervanco (OpenStreetMap).",
+      "best": "Dejar el valle abajo y entrar en el hayedo.",
+      "whatYouFind": [
+        "El pueblo de Anguiano (OpenStreetMap)",
+        "El collado Cervanco (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es seguida: más de 600 metros de desnivel",
+        "Unas 3 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por subir andando desde uno de los pueblos con más tradición.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/anguiano-y-sus-hayedos-1.jpg",
+          "author": "Deivid",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguiano2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the village of the stilt dancers to the forest.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "The path leaves Anguiano, next to the Najerilla, and climbs to the Cervanco pass (OpenStreetMap).",
+          "best": "Leaving the valley below and entering the beech wood.",
+          "whatYouFind": [
+            "The village of Anguiano (OpenStreetMap)",
+            "The Cervanco pass (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is steady: more than 600 metres of ascent",
+            "About 3 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for climbing on foot from one of the villages with the most tradition.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:laguna-de-urbion",
+      "tagline": "El camino largo a la laguna alta.",
+      "municipality": "Viniegra de Abajo",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/laguna-de-urbion-1.jpg",
+      "whyGo": "Los Picos de Urbión separan Burgos, Soria y La Rioja (Wikipedia). Esta ruta remonta el valle del Urbión hasta su laguna, a casi 2.000 metros (OpenStreetMap).",
+      "best": "Llegar a una laguna que poca gente alcanza por este lado.",
+      "whatYouFind": [
+        "La laguna de Urbión (OpenStreetMap)",
+        "El valle de Urbión (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Son más de 26 kilómetros: es una jornada entera",
+        "En invierno y primavera hay nieve arriba",
+        "Unas 8 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el lado salvaje de Urbión.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/laguna-de-urbion-1.jpg",
+          "author": "Heidi Meudt",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_de_Urbi%C3%B3n_in_Urbi%C3%B3n_Mountains_Natural_Park.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The long way to the high lake.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "The Picos de Urbión separate Burgos, Soria and La Rioja (Wikipedia). This route goes up the Urbión valley to its lake, at almost 2,000 metres (OpenStreetMap).",
+          "best": "Reaching a lake that few people get to from this side.",
+          "whatYouFind": [
+            "The Urbión lake (OpenStreetMap)",
+            "The Urbión valley (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is more than 26 kilometres: a full day",
+            "In winter and spring there is snow up high",
+            "About 8 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the wild side of Urbión.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:najera-y-sus-cuevas",
+      "tagline": "La ciudad de los reyes y las cuevas.",
+      "municipality": "Nájera",
+      "zoneName": "Rioja Alta",
+      "image": "pack:es-ri/photos/najera-y-sus-cuevas-1.jpg",
+      "whyGo": "Nájera está atravesada por el río Najerilla (Wikipedia). El paseo pasa bajo el cerro de las cuevas, por el Alcázar, y sube a la cruz de Malpica (OpenStreetMap).",
+      "best": "La ciudad entera desde la cruz.",
+      "whatYouFind": [
+        "El Alcázar de Nájera (OpenStreetMap)",
+        "La cruz de Malpica (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida tiene escalones y zonas con cortado",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por las cuevas abiertas en la pared roja.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/najera-y-sus-cuevas-1.jpg",
+          "author": "CARLOS TEIXIDOR CADENAS",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_de_N%C3%A1jera,_La_Rioja,_Espa%C3%B1a.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/najera-y-sus-cuevas-2.jpg",
+          "author": "m.dolores paderne sa…",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casas_cueva_en_N%C3%A1jera_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The city of kings and caves.",
+          "zoneName": "Rioja Alta",
+          "whyGo": "Nájera is crossed by the Najerilla river (Wikipedia). The walk passes below the hill of caves, by the Alcázar, and climbs to the Malpica cross (OpenStreetMap).",
+          "best": "The whole city from the cross.",
+          "whatYouFind": [
+            "The Alcázar of Nájera (OpenStreetMap)",
+            "The Malpica cross (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb has steps and sections next to drops",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the caves opened in the red rock face.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:cascadas-de-puente-ra",
+      "tagline": "El agua de Cebollera.",
+      "municipality": "Villoslada de Cameros",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/cascadas-de-puente-ra-1.jpg",
+      "whyGo": "La sierra de Cebollera es parque natural (Wikipedia). El camino sale de El Achichuelo y sigue el valle hasta las cascadas de Puente Ra (OpenStreetMap).",
+      "best": "Ir de salto en salto hasta el último.",
+      "whatYouFind": [
+        "Las cascadas de Puente Ra (OpenStreetMap)",
+        "El área de El Achichuelo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La roca junto al agua resbala",
+        "En verano baja mucho el caudal",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruta que todo riojano recomienda.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/cascadas-de-puente-ra-1.jpg",
+          "author": "HACERCANDOME",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSCF9572_(1)_CASCADA_DE_PUENTE_RA.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The waters of Cebollera.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "The Sierra de Cebollera is a natural park (Wikipedia). The path leaves El Achichuelo and follows the valley to the Puente Ra waterfalls (OpenStreetMap).",
+          "best": "Going from fall to fall up to the last one.",
+          "whatYouFind": [
+            "The Puente Ra waterfalls (OpenStreetMap)",
+            "The El Achichuelo area (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The rock by the water is slippery",
+            "In summer the flow drops a lot",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the route every local recommends.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:laguna-de-cebollera",
+      "tagline": "Agua de altura sobre los pinares.",
+      "municipality": "Villoslada de Cameros",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/laguna-de-cebollera-1.jpg",
+      "whyGo": "La sierra de Cebollera está en la vertiente norte del Sistema Ibérico (Wikipedia). Desde la ermita de Lomos de Orios se sube hasta la laguna Cebollera (OpenStreetMap).",
+      "best": "Salir del pinar a la sierra abierta.",
+      "whatYouFind": [
+        "La laguna Cebollera (OpenStreetMap)",
+        "La ermita de Lomos de Orios, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es una ruta dura, con más de 1.100 metros de subida",
+        "Con nieve o niebla, mejor otro día",
+        "Unas 7 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña más solitaria de Cameros.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/laguna-de-cebollera-1.jpg",
+          "author": "Victor Salvador Vilariño",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_Cebollera_6.JPG"
+        },
+        {
+          "asset": "pack:es-ri/photos/laguna-de-cebollera-2.jpg",
+          "author": "Victor Salvador Vilariño",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_Cebollera_5.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "High water above the pine woods.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "The Sierra de Cebollera lies on the northern side of the Iberian System (Wikipedia). From the Lomos de Orios hermitage you climb to the Cebollera lake (OpenStreetMap).",
+          "best": "Leaving the pine wood for the open mountain.",
+          "whatYouFind": [
+            "The Cebollera lake (OpenStreetMap)",
+            "The Lomos de Orios hermitage, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is a hard route, with more than 1,100 metres of climbing",
+            "In snow or fog, better another day",
+            "About 7 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the loneliest mountain of Cameros.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:ermita-de-lomos-de-orios",
+      "tagline": "La ermita dentro del bosque.",
+      "municipality": "Villoslada de Cameros",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/ermita-de-lomos-de-orios-1.jpg",
+      "whyGo": "La ermita de Lomos de Orios está en el parque natural, sobre Villoslada. Se sube andando desde El Achichuelo (OpenStreetMap).",
+      "best": "Salir del pinar y encontrarla delante.",
+      "whatYouFind": [
+        "La ermita de Lomos de Orios (OpenStreetMap)",
+        "El refugio de El Achichuelo, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es continua, pero corta",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el corazón de las romerías de Cameros.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/ermita-de-lomos-de-orios-1.jpg",
+          "author": "Pigmentoazul",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villoslada_-_Ermita_de_la_Virgen_de_Lomos_de_Orio_-_1144176.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The hermitage inside the forest.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "The Lomos de Orios hermitage is in the natural park, above Villoslada. You climb to it on foot from El Achichuelo (OpenStreetMap).",
+          "best": "Leaving the pine wood and finding it in front of you.",
+          "whatYouFind": [
+            "The Lomos de Orios hermitage (OpenStreetMap)",
+            "The El Achichuelo refuge, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is steady, but short",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the heart of the Cameros pilgrimages.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:ortigosa-de-cameros",
+      "tagline": "Cuevas, puentes y un haya famosa.",
+      "municipality": "Ortigosa de Cameros",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/ortigosa-de-cameros-1.jpg",
+      "whyGo": "Ortigosa está en el Camero Nuevo (Wikipedia). El camino sale de sus cuevas, cruza el pueblo y llega al haya de Ortigosa (OpenStreetMap).",
+      "best": "El haya sola, al final del camino.",
+      "whatYouFind": [
+        "Las cuevas de Ortigosa (OpenStreetMap)",
+        "El haya de Ortigosa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va por carretera",
+        "Las cuevas tienen horario propio",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener tanto en tan poco sitio.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/ortigosa-de-cameros-1.jpg",
+          "author": "manuel from Madrid, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ortigosa_de_Cameros_(5906163246).jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/ortigosa-de-cameros-2.jpg",
+          "author": "Luis Rogelio HM",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ortigosa_de_Cameros_-_002_(30598608382).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Caves, bridges and a famous beech.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "Ortigosa lies in the Camero Nuevo (Wikipedia). The path leaves its caves, crosses the village and reaches the Ortigosa beech (OpenStreetMap).",
+          "best": "The lone beech, at the end of the path.",
+          "whatYouFind": [
+            "The Ortigosa caves (OpenStreetMap)",
+            "The Ortigosa beech (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs on the road",
+            "The caves have their own opening hours",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having so much in so little space.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:el-rasillo-y-su-embalse",
+      "tagline": "Un pueblo con playa de montaña.",
+      "municipality": "El Rasillo de Cameros",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/el-rasillo-y-su-embalse-1.jpg",
+      "whyGo": "El Rasillo está en el Camero Nuevo (Wikipedia). El camino baja del pueblo a la orilla del embalse González-Lacasa (OpenStreetMap).",
+      "best": "La orilla, con el pinar detrás.",
+      "whatYouFind": [
+        "El pueblo de El Rasillo (Wikipedia)",
+        "El embalse González-Lacasa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte del camino va por carretera",
+        "La vuelta es cuesta arriba",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un plan de verano para todos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/el-rasillo-y-su-embalse-1.jpg",
+          "author": "Rowanwindwhistler",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ElRasillo20130926171048P1180067.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/el-rasillo-y-su-embalse-2.jpg",
+          "author": "Artistosteles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantano_de_El_Rasillo_orilla.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A village with a mountain beach.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "El Rasillo lies in the Camero Nuevo (Wikipedia). The path goes down from the village to the shore of the González-Lacasa reservoir (OpenStreetMap).",
+          "best": "The shore, with the pine wood behind.",
+          "whatYouFind": [
+            "The village of El Rasillo (Wikipedia)",
+            "The González-Lacasa reservoir (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the way runs on the road",
+            "The way back is uphill",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a summer plan for everyone.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:penas-de-viguera",
+      "tagline": "Las peñas rojas del Iregua.",
+      "municipality": "Viguera",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/penas-de-viguera-1.jpg",
+      "whyGo": "El camino sale del puente medieval de Viguera y sube a la peña de San Esteban (OpenStreetMap).",
+      "best": "Las paredes rojas al atardecer.",
+      "whatYouFind": [
+        "El puente medieval (OpenStreetMap)",
+        "La peña de San Esteban (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es corta pero empinada",
+        "Cuidado con la caída de piedras",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la puerta de roca de los Cameros.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/penas-de-viguera-1.jpg",
+          "author": "Luis Rogelio HM",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viguera_-_016.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/penas-de-viguera-2.jpg",
+          "author": "Luis Rogelio HM",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viguera_-_001.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The red crags of the Iregua.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "The path leaves the medieval bridge of Viguera and climbs to the San Esteban crag (OpenStreetMap).",
+          "best": "The red walls at sunset.",
+          "whatYouFind": [
+            "The medieval bridge (OpenStreetMap)",
+            "The San Esteban crag (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is short but steep",
+            "Watch out for falling rocks",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the rocky gateway to the Cameros.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:clavijo-y-monte-laturce",
+      "tagline": "El castillo sobre la roca.",
+      "municipality": "Clavijo",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/clavijo-y-monte-laturce-1.jpg",
+      "whyGo": "El castillo de Clavijo es del siglo XI y está en lo alto de un escarpe. En sus alrededores se sitúa la batalla de Clavijo (Wikipedia). El circuito sube al monte Laturce y baja por San Prudencio (OpenStreetMap).",
+      "best": "El perfil del castillo desde el Laturce.",
+      "whatYouFind": [
+        "El castillo de Clavijo (Wikipedia)",
+        "El monasterio de San Prudencio, en ruinas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay un tramo pedregoso",
+        "Poca sombra",
+        "Unas 2 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la silueta más famosa de La Rioja.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/clavijo-y-monte-laturce-1.jpg",
+          "author": "Bea.miau",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Clavijo.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/clavijo-y-monte-laturce-2.jpg",
+          "author": "Bea.miau",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_clavijo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The castle on the rock.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "Clavijo castle dates from the 11th century and stands on top of an escarpment. The battle of Clavijo is placed in its surroundings (Wikipedia). The loop climbs Monte Laturce and comes down by San Prudencio (OpenStreetMap).",
+          "best": "The castle's outline from the Laturce.",
+          "whatYouFind": [
+            "Clavijo castle (Wikipedia)",
+            "The ruined San Prudencio monastery (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is a stony stretch",
+            "Little shade",
+            "About 2 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most famous silhouette in La Rioja.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:parque-de-la-grajera",
+      "tagline": "El agua a un paseo de Logroño.",
+      "municipality": "Logroño",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/parque-de-la-grajera-1.jpg",
+      "whyGo": "El embalse de La Grajera está a 5,7 kilómetros del centro de Logroño y por allí pasa el Camino de Santiago (Wikipedia). El circuito rodea sus orillas (OpenStreetMap).",
+      "best": "Los patos y los pinos a última hora.",
+      "whatYouFind": [
+        "El pantano de La Grajera (OpenStreetMap)",
+        "El Camino de Santiago a su paso (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Hay mucha gente en fin de semana",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque el primer sello puede estar al lado de casa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/parque-de-la-grajera-1.jpg",
+          "author": "Artistosteles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Grajera_(1).jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/parque-de-la-grajera-2.jpg",
+          "author": "Artistosteles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Grajera_(2).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Water a short walk from Logroño.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "La Grajera reservoir is 5.7 kilometres from the centre of Logroño and the Camino de Santiago passes by it (Wikipedia). The loop goes around its shores (OpenStreetMap).",
+          "best": "The ducks and the pines late in the day.",
+          "whatYouFind": [
+            "La Grajera reservoir (OpenStreetMap)",
+            "The Camino de Santiago as it passes (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is busy at weekends",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because the first stamp can be right next to home.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:puente-mantible",
+      "tagline": "Los arcos que quedan sobre el Ebro.",
+      "municipality": "Logroño",
+      "zoneName": "Cameros y Logroño",
+      "image": "pack:es-ri/photos/puente-mantible-1.jpg",
+      "whyGo": "El puente Mantible cruzaba el Ebro entre El Cortijo y Laserna, y es monumento desde 1983 (Wikipedia). El camino llega hasta él desde El Cortijo (OpenStreetMap).",
+      "best": "Los arcos rotos dentro del río.",
+      "whatYouFind": [
+        "Los restos del puente Mantible (Wikipedia)",
+        "El Ebro entre viñedos"
+      ],
+      "beforeYouGo": [
+        "No te subas a los restos",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruina más bonita del Ebro riojano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/puente-mantible-1.jpg",
+          "author": "Juanje 2712",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_de_Mantible_DSC_4525.JPG"
+        },
+        {
+          "asset": "pack:es-ri/photos/puente-mantible-2.jpg",
+          "author": "Juanje 2712",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_de_Mantible_DSC_4565.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The arches left standing over the Ebro.",
+          "zoneName": "Cameros and Logroño",
+          "whyGo": "The Mantible bridge crossed the Ebro between El Cortijo and Laserna, and has been a monument since 1983 (Wikipedia). The path reaches it from El Cortijo (OpenStreetMap).",
+          "best": "The broken arches in the river.",
+          "whatYouFind": [
+            "The remains of the Mantible bridge (Wikipedia)",
+            "The Ebro among vineyards"
+          ],
+          "beforeYouGo": [
+            "Do not climb on the remains",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most beautiful ruin on the Rioja Ebro.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:huellas-de-enciso",
+      "tagline": "Pisar donde pisó un dinosaurio.",
+      "municipality": "Enciso",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/huellas-de-enciso-1.jpg",
+      "whyGo": "Enciso tiene un centro paleontológico y varios yacimientos de huellas al lado del pueblo. El paseo une el centro con las primeras (OpenStreetMap).",
+      "best": "Poner la mano al lado de una huella.",
+      "whatYouFind": [
+        "Las huellas de dinosaurio (OpenStreetMap)",
+        "El Centro Paleontológico de Enciso (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No pises las huellas",
+        "Hay un tramo por carretera",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque ningún niño la olvida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/huellas-de-enciso-1.jpg",
+          "author": "Jynus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_of_allosaurus_and_iguanodon_dinosaur_models_at_Virgen_de_Campo_Enciso.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/huellas-de-enciso-2.jpg",
+          "author": "Josi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peleadedinosaurios.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Stepping where a dinosaur stepped.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "Enciso has a palaeontology centre and several track sites next to the village. The walk links the centre with the first ones (OpenStreetMap).",
+          "best": "Putting your hand next to a footprint.",
+          "whatYouFind": [
+            "The dinosaur footprints (OpenStreetMap)",
+            "The Enciso Palaeontology Centre (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not step on the footprints",
+            "There is a stretch on the road",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because no child forgets it.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:via-verde-del-cidacos",
+      "tagline": "El valle entero, de Calahorra a Arnedillo.",
+      "municipality": "Calahorra",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/via-verde-del-cidacos-1.jpg",
+      "whyGo": "El camino natural sigue el antiguo tren del Cidacos durante 33 kilómetros, hasta Arnedillo (OpenStreetMap).",
+      "best": "Ver cambiar el paisaje de huerta a peñas.",
+      "whatYouFind": [
+        "El pueblo de Arnedillo, al final (OpenStreetMap)",
+        "El río Cidacos"
+      ],
+      "beforeYouGo": [
+        "Es muy larga a pie: se puede hacer por tramos",
+        "Se comparte con bicicletas",
+        "Empieza y acaba en sitios distintos",
+        "Unas 7 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la vía verde más larga de La Rioja.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/via-verde-del-cidacos-1.jpg",
+          "author": "Jynus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidacos_river_near_Herce.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/via-verde-del-cidacos-2.jpg",
+          "author": "Jynus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidacos_panorama_near_Arnedillo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The whole valley, from Calahorra to Arnedillo.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The nature trail follows the old Cidacos railway for 33 kilometres, to Arnedillo (OpenStreetMap).",
+          "best": "Watching the landscape change from market gardens to crags.",
+          "whatYouFind": [
+            "The village of Arnedillo, at the end (OpenStreetMap)",
+            "The Cidacos river"
+          ],
+          "beforeYouGo": [
+            "It is very long on foot: it can be done in sections",
+            "It is shared with bicycles",
+            "It starts and ends in different places",
+            "About 7 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the longest greenway in La Rioja.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:arnedillo-y-sus-penas",
+      "tagline": "Aguas calientes y buitres.",
+      "municipality": "Arnedillo",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/arnedillo-y-sus-penas-1.jpg",
+      "whyGo": "El paseo sale de Arnedillo y sube al mirador del Buitre, frente a las peñas (OpenStreetMap).",
+      "best": "Esperar en silencio a que pase un buitre.",
+      "whatYouFind": [
+        "El mirador del Buitre (OpenStreetMap)",
+        "El castillo de Arnedillo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Lleva prismáticos",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ver buitres sin madrugar ni subir montañas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/arnedillo-y-sus-penas-1.jpg",
+          "author": "Luis Rogelio HM",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnedillo_-_006_(30083250194).jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/arnedillo-y-sus-penas-2.jpg",
+          "author": "Luis Rogelio HM",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnedillo_-_005_(30414945550).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Hot springs and vultures.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The walk leaves Arnedillo and climbs to the Buitre viewpoint, facing the crags (OpenStreetMap).",
+          "best": "Waiting in silence for a vulture to fly past.",
+          "whatYouFind": [
+            "The Buitre viewpoint (OpenStreetMap)",
+            "Arnedillo castle (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bring binoculars",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for seeing vultures without an early start or a mountain climb.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:pena-isasa",
+      "tagline": "La cima de la Rioja Baja.",
+      "municipality": "Préjano",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/pena-isasa-1.jpg",
+      "whyGo": "El camino sale de Préjano y sube hasta la cumbre de Peña Isasa (OpenStreetMap).",
+      "best": "Todo el valle del Ebro desde arriba.",
+      "whatYouFind": [
+        "La cumbre de Peña Isasa (OpenStreetMap)",
+        "El pueblo de Préjano (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Más de 800 metros de subida y poca sombra",
+        "Evita los días de mucho calor",
+        "Unas 4 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el mirador más alto de la Rioja Baja.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/pena-isasa-1.jpg",
+          "author": "Muro de Aguas",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isasa.JPG"
+        },
+        {
+          "asset": "pack:es-ri/photos/pena-isasa-2.jpg",
+          "author": "Miguel Ángel García. from Ólvega., España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pena_Isasa_desde_Turruncun.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The summit of Rioja Baja.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The path leaves Préjano and climbs to the summit of Peña Isasa (OpenStreetMap).",
+          "best": "The whole Ebro valley from above.",
+          "whatYouFind": [
+            "The summit of Peña Isasa (OpenStreetMap)",
+            "The village of Préjano (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "More than 800 metres of climbing and little shade",
+            "Avoid very hot days",
+            "About 4 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the highest viewpoint in Rioja Baja.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:contrebia-leucade",
+      "tagline": "Una ciudad excavada en la roca.",
+      "municipality": "Aguilar del Río Alhama",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/contrebia-leucade-1.jpg",
+      "whyGo": "El camino sale de Inestrillas y sigue el Alhama hasta el yacimiento de Contrebia Leucade (OpenStreetMap).",
+      "best": "Ver las casas talladas en la piedra.",
+      "whatYouFind": [
+        "El yacimiento de Contrebia Leucade (OpenStreetMap)",
+        "El palacio de Inestrillas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El yacimiento tiene horario de visita",
+        "Hay cortados cerca",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una ciudad antigua casi desconocida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/contrebia-leucade-1.jpg",
+          "author": "viatorimperi",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contrebia_Leucade_-_53991490637.jpg"
+        },
+        {
+          "asset": "pack:es-ri/photos/contrebia-leucade-2.jpg",
+          "author": "viatorimperi",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contrebia_Leucade_-_53992806485.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A city carved into the rock.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The path leaves Inestrillas and follows the Alhama to the Contrebia Leucade site (OpenStreetMap).",
+          "best": "Seeing the houses cut into the stone.",
+          "whatYouFind": [
+            "The Contrebia Leucade site (OpenStreetMap)",
+            "The Inestrillas palace (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The site has visiting hours",
+            "There are drops nearby",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an ancient city that is almost unknown.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:sotos-de-alfaro",
+      "tagline": "El bosque que deja el Ebro.",
+      "municipality": "Alfaro",
+      "zoneName": "Rioja Baja",
+      "image": "pack:es-ri/photos/sotos-de-alfaro-1.jpg",
+      "whyGo": "El camino sale de Alfaro y llega a los sotos, el bosque de ribera del Ebro (OpenStreetMap).",
+      "best": "Las cigüeñas del pueblo, antes y después.",
+      "whatYouFind": [
+        "El soto junto al Ebro",
+        "La ciudad de Alfaro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Con el río crecido no se puede pasar",
+        "Lleva repelente en verano",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por guardar un bosque de ribera que ya casi no queda.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ri/photos/sotos-de-alfaro-1.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alfaro_-_Colegiata,_cig%C3%BCe%C3%B1as_09.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The forest the Ebro leaves behind.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The path leaves Alfaro and reaches the sotos, the riverside forest of the Ebro (OpenStreetMap).",
+          "best": "The town's storks, before and after.",
+          "whatYouFind": [
+            "The riverside forest by the Ebro",
+            "The town of Alfaro (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "When the river is high you cannot get through",
+            "Bring insect repellent in summer",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for keeping a riverside forest of a kind that is almost gone.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ri:monte-yerga",
+      "tagline": "El mirador de los dos valles.",
+      "municipality": "Autol",
+      "zoneName": "Rioja Baja",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "El camino sale de Autol y sube hasta la cumbre del monte Yerga (OpenStreetMap).",
+      "best": "El Ebro por un lado y la sierra por el otro.",
+      "whatYouFind": [
+        "La cumbre de Yerga (OpenStreetMap)",
+        "El pueblo de Autol, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Son casi 22 kilómetros y más de 1.100 metros de subida",
+        "Lleva agua: no hay fuentes seguras",
+        "Unas 7 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña solitaria del este riojano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [],
+      "translations": {
+        "en": {
+          "tagline": "The viewpoint over two valleys.",
+          "zoneName": "Rioja Baja",
+          "whyGo": "The path leaves Autol and climbs to the summit of Monte Yerga (OpenStreetMap).",
+          "best": "The Ebro on one side and the mountains on the other.",
+          "whatYouFind": [
+            "The summit of Yerga (OpenStreetMap)",
+            "The village of Autol, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Almost 22 kilometres and more than 1,100 metres of climbing",
+            "Bring water: there are no reliable fountains",
+            "About 7 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the lonely mountain of eastern La Rioja.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ri:descubre",
+      "name": "Descubre La Rioja",
+      "tagline": "Viñas, hayedos y huellas de dinosaurio",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-RI"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ri:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ri:primera"
+        },
+        {
+          "id": "ms:es-ri:todas",
+          "threshold": 25,
+          "title": "La Rioja, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ri:todas",
+          "rewardPayload": {
+            "emblem": "ri-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover La Rioja",
+          "tagline": "Vineyards, beech woods and dinosaur footprints",
+          "milestones": {
+            "ms:es-ri:primera": "First stamp",
+            "ms:es-ri:todas": "La Rioja, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:zonas",
+      "name": "Las zonas de La Rioja",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-RI"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 3,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of La Rioja",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:bosques",
+      "name": "Hayedos y pinares",
+      "tagline": "La Rioja que no es viña",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Beech and pine woods",
+          "tagline": "The La Rioja that is not vineyards",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:cumbres",
+      "name": "Cumbres de La Rioja",
+      "tagline": "De San Lorenzo a Peña Isasa",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Summits of La Rioja",
+          "tagline": "From San Lorenzo to Peña Isasa",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:piedra",
+      "name": "Piedra y memoria",
+      "tagline": "Monasterios, castillos y huellas",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Stone and memory",
+          "tagline": "Monasteries, castles and footprints",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:pueblos",
+      "name": "Pueblos con camino",
+      "tagline": "Del Ebro a los Cameros",
+      "icon": "🏘",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "village"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Villages with a path",
+          "tagline": "From the Ebro to the Cameros",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ri:miradores",
+      "name": "Miradores de La Rioja",
+      "tagline": "Riscos sobre el valle",
+      "icon": "🏞",
+      "scope": {
+        "territoryId": "ES-RI",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Viewpoints of La Rioja",
+          "tagline": "Crags above the valley",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

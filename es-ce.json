@@ -1,0 +1,809 @@
+{
+  "contentVersion": 11,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CE",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Ceuta",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CE-ceuta",
+      "parentId": "ES-CE",
+      "level": "zone",
+      "name": "Ceuta",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ce:monte-hacho",
+      "slug": "monte-hacho",
+      "name": "Circular del Monte Hacho",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 10282,
+        "elevationGainMeters": 231,
+        "elevationLossMeters": 235,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CE",
+        "ES-CE-ceuta"
+      ],
+      "primaryTerritoryId": "ES-CE-ceuta",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "mountain",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 6930
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18056030 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.89951,
+          "lon": -5.279988,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.89748,
+        "lon": -5.28058,
+        "source": "OpenStreetMap n9143229075 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ce:murallas-reales",
+      "slug": "murallas-reales",
+      "name": "Murallas Reales",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1842,
+        "elevationGainMeters": 11,
+        "elevationLossMeters": 10,
+        "durationMinutes": 25,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CE",
+        "ES-CE-ceuta"
+      ],
+      "primaryTerritoryId": "ES-CE-ceuta",
+      "tags": [
+        "history",
+        "viewpoint",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 120
+          },
+          {
+            "kind": "road",
+            "value": 300
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.889899,
+          "lon": -5.319271,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.88894,
+        "lon": -5.31909,
+        "source": "OpenStreetMap w819502646 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ce:garcia-aldave",
+      "slug": "garcia-aldave",
+      "name": "García Aldave y el fuerte de Isabel II",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5671,
+        "elevationGainMeters": 257,
+        "elevationLossMeters": 259,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CE",
+        "ES-CE-ceuta"
+      ],
+      "primaryTerritoryId": "ES-CE-ceuta",
+      "tags": [
+        "history",
+        "viewpoint",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 630
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.890847,
+          "lon": -5.365289,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.89251,
+        "lon": -5.36567,
+        "source": "OpenStreetMap n4143576993 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ce:arroyo-de-calamocarro",
+      "slug": "arroyo-de-calamocarro",
+      "name": "Arroyo de Calamocarro",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5951,
+        "elevationGainMeters": 268,
+        "elevationLossMeters": 268,
+        "durationMinutes": 115,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CE",
+        "ES-CE-ceuta"
+      ],
+      "primaryTerritoryId": "ES-CE-ceuta",
+      "tags": [
+        "forest",
+        "nature",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 400
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18056022 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.902821,
+          "lon": -5.371887,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.90282,
+        "lon": -5.37189,
+        "source": "OpenStreetMap r18056022 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ce:costa-de-benzu",
+      "slug": "costa-de-benzu",
+      "name": "Pistas sobre la costa de Benzú",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3491,
+        "elevationGainMeters": 220,
+        "elevationLossMeters": 216,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CE",
+        "ES-CE-ceuta"
+      ],
+      "primaryTerritoryId": "ES-CE-ceuta",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 35.910788,
+          "lon": -5.369217,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 35.91594,
+        "lon": -5.36809,
+        "source": "OpenStreetMap w167184708 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ce:monte-hacho",
+      "tagline": "La columna de Hércules.",
+      "municipality": "Ceuta",
+      "zoneName": "Ceuta",
+      "image": "pack:es-ce/photos/monte-hacho-1.jpg",
+      "whyGo": "El Monte Hacho está frente al peñón de Gibraltar y suele identificarse con una de las dos Columnas de Hércules (Wikipedia).",
+      "best": "África a un lado y Europa al otro.",
+      "whatYouFind": [
+        "El mirador de Punta Almina (OpenStreetMap)",
+        "El Monte Hacho (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La fortaleza es militar: no se entra",
+        "Parte del camino va junto a la carretera",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar la vuelta a un mito.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ce/photos/monte-hacho-1.jpg",
+          "author": "Esteban Romero",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortaleza_de_Monte_Hacho,_en_Ceuta.jpg"
+        },
+        {
+          "asset": "pack:es-ce/photos/monte-hacho-2.jpg",
+          "author": "CarlosVdeHabsburgo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Hacho_(Ceuta).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Pillar of Hercules.",
+          "zoneName": "Ceuta",
+          "whyGo": "Monte Hacho faces the Rock of Gibraltar and is often identified as one of the two Pillars of Hercules (Wikipedia).",
+          "best": "Africa on one side and Europe on the other.",
+          "whatYouFind": [
+            "The Punta Almina viewpoint (OpenStreetMap)",
+            "Monte Hacho (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The fortress is military: no entry",
+            "Part of the way runs next to the road",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for going around a myth.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ce:murallas-reales",
+      "tagline": "Un foso con agua de mar.",
+      "municipality": "Ceuta",
+      "zoneName": "Ceuta",
+      "image": "pack:es-ce/photos/murallas-reales-1.jpg",
+      "whyGo": "Las Murallas Reales de Ceuta son un conjunto monumental con murallas del siglo X, reconstruidas en el XVI (Wikipedia).",
+      "best": "El foso de San Felipe.",
+      "whatYouFind": [
+        "Las murallas (Wikipedia)",
+        "El foso de San Felipe (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Las salas tienen horario",
+        "No te subas a los muros",
+        "Unos 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la historia de Ceuta en un paseo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ce/photos/murallas-reales-1.jpg",
+          "author": "ledpup",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murallas_Reales_de_Ceuta_(3).jpg"
+        },
+        {
+          "asset": "pack:es-ce/photos/murallas-reales-2.jpg",
+          "author": "Mario Sánchez Bueno from Ceuta, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foso_de_las_Murallas_Reales,_Ceuta,_desde_el_sur.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A moat filled with seawater.",
+          "zoneName": "Ceuta",
+          "whyGo": "The Royal Walls of Ceuta are a monumental complex with 10th-century walls, rebuilt in the 16th century (Wikipedia).",
+          "best": "The San Felipe moat.",
+          "whatYouFind": [
+            "The walls (Wikipedia)",
+            "The San Felipe moat (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The rooms have opening hours",
+            "Do not climb on the walls",
+            "About 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Ceuta's history in one walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ce:garcia-aldave",
+      "tagline": "Fuertes en el monte.",
+      "municipality": "Ceuta",
+      "zoneName": "Ceuta",
+      "image": "pack:es-ce/photos/garcia-aldave-1.jpg",
+      "whyGo": "La subida por García Aldave llega al fuerte de Isabel II, en los montes de Ceuta (OpenStreetMap).",
+      "best": "El Estrecho desde arriba.",
+      "whatYouFind": [
+        "El fuerte de Isabel II (OpenStreetMap)",
+        "Los miradores (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El fuerte no se visita por dentro",
+        "Respeta las señales cerca de la frontera",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su balcón sobre dos mares.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ce/photos/garcia-aldave-1.jpg",
+          "author": "CarlosVdeHabsburgo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuartel_Garc%C3%ADa_Aldave_desde_el_Mirador_de_Isabel_II.jpg"
+        },
+        {
+          "asset": "pack:es-ce/photos/garcia-aldave-2.jpg",
+          "author": "Mario Sánchez Bueno",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acuartelamiento_Garc%C3%ADa_Aldave_desde_el_mirador_de_Isabel_II,_Ceuta.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Forts on the hill.",
+          "zoneName": "Ceuta",
+          "whyGo": "The climb along García Aldave reaches the Isabel II fort, in the hills of Ceuta (OpenStreetMap).",
+          "best": "The Strait from above.",
+          "whatYouFind": [
+            "The Isabel II fort (OpenStreetMap)",
+            "The viewpoints (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The fort cannot be visited inside",
+            "Respect the signs near the border",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its balcony over two seas.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ce:arroyo-de-calamocarro",
+      "tagline": "El arroyo verde.",
+      "municipality": "Ceuta",
+      "zoneName": "Ceuta",
+      "image": "pack:es-ce/photos/arroyo-de-calamocarro-1.jpg",
+      "whyGo": "El sendero señalizado remonta el arroyo de Calamocarro hasta el fortín de Aranguren (OpenStreetMap).",
+      "best": "La sombra del arroyo.",
+      "whatYouFind": [
+        "El arroyo (OpenStreetMap)",
+        "El fortín de Aranguren (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Con lluvia hay barro",
+        "La vuelta es por el mismo camino",
+        "Unas 1 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el bosque que no esperas en Ceuta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ce/photos/arroyo-de-calamocarro-1.jpg",
+          "author": "Xemenendura",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calamocarro_00.jpg"
+        },
+        {
+          "asset": "pack:es-ce/photos/arroyo-de-calamocarro-2.jpg",
+          "author": "Thunderbolt u2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calamocarro_N354.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The green stream.",
+          "zoneName": "Ceuta",
+          "whyGo": "The waymarked trail follows the Calamocarro stream up to the Aranguren blockhouse (OpenStreetMap).",
+          "best": "The shade of the stream.",
+          "whatYouFind": [
+            "The stream (OpenStreetMap)",
+            "The Aranguren blockhouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "After rain it is muddy",
+            "You come back the same way",
+            "About 1 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the forest you do not expect in Ceuta.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ce:costa-de-benzu",
+      "tagline": "Encima del Estrecho.",
+      "municipality": "Ceuta",
+      "zoneName": "Ceuta",
+      "image": "pack:es-ce/photos/costa-de-benzu-1.jpg",
+      "whyGo": "Benzú está en el noroeste de Ceuta, junto a la frontera con Marruecos (Wikipedia). Las pistas recorren la ladera sobre la costa (OpenStreetMap).",
+      "best": "El Estrecho lleno de barcos.",
+      "whatYouFind": [
+        "Las pistas sobre el mar (OpenStreetMap)",
+        "La costa de Benzú (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "No te acerques a la valla fronteriza",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ver España desde África.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ce/photos/costa-de-benzu-1.jpg",
+          "author": "Mario Sánchez Bueno from Ceuta, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N-354_hacia_Benz%C3%BA,_Ceuta_(2).jpg"
+        },
+        {
+          "asset": "pack:es-ce/photos/costa-de-benzu-2.jpg",
+          "author": "Mario Sánchez Bueno from Ceuta, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N-354_hacia_Benz%C3%BA,_Ceuta.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Above the Strait.",
+          "zoneName": "Ceuta",
+          "whyGo": "Benzú lies in the north-west of Ceuta, next to the border with Morocco (Wikipedia). The tracks run along the slope above the coast (OpenStreetMap).",
+          "best": "The Strait full of ships.",
+          "whatYouFind": [
+            "The tracks above the sea (OpenStreetMap)",
+            "The Benzú coast (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Keep away from the border fence",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for seeing Spain from Africa.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ce:descubre",
+      "name": "Descubre Ceuta",
+      "tagline": "Dos mares y un monte",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-CE",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-CE"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ce:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ce:primera"
+        },
+        {
+          "id": "ms:es-ce:todas",
+          "threshold": 5,
+          "title": "Ceuta, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ce:todas",
+          "rewardPayload": {
+            "emblem": "ce-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover Ceuta",
+          "tagline": "Two seas and a hill",
+          "milestones": {
+            "ms:es-ce:primera": "First stamp",
+            "ms:es-ce:todas": "Ceuta, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ce:ceuta-completa",
+      "name": "Ceuta completa",
+      "tagline": "La ciudad, el Hacho y los montes",
+      "icon": "⚓",
+      "scope": {
+        "territoryId": "ES-CE",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Ceuta complete",
+          "tagline": "The city, the Hacho and the hills",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

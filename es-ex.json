@@ -1,0 +1,3799 @@
+{
+  "contentVersion": 16,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-EX",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Extremadura",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-EX-caceres",
+      "parentId": "ES-EX",
+      "level": "zone",
+      "name": "Cáceres",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-EX-badajoz",
+      "parentId": "ES-EX",
+      "level": "zone",
+      "name": "Badajoz",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ex:los-pilones",
+      "slug": "los-pilones",
+      "name": "Los Pilones, Garganta de los Infiernos",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4897,
+        "elevationGainMeters": 252,
+        "elevationLossMeters": 249,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "waterfall",
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.200426,
+          "lon": -5.754074,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.20043,
+        "lon": -5.75407,
+        "source": "OpenStreetMap r8394177 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-monfrague",
+      "slug": "castillo-de-monfrague",
+      "name": "Castillo de Monfragüe",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13928,
+        "elevationGainMeters": 483,
+        "elevationLossMeters": 485,
+        "durationMinutes": 255,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "nature",
+        "history",
+        "hiking",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 252805 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.826443,
+          "lon": -6.057186,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.82812,
+        "lon": -6.05148,
+        "source": "OpenStreetMap w40923270 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:cascada-del-caozo",
+      "slug": "cascada-del-caozo",
+      "name": "Cascada del Caozo",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6531,
+        "elevationGainMeters": 204,
+        "elevationLossMeters": 205,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "waterfall",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 640
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 7159489 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.132568,
+          "lon": -5.851737,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.13255,
+        "lon": -5.85152,
+        "source": "OpenStreetMap n3128482311 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:meandro-del-melero",
+      "slug": "meandro-del-melero",
+      "name": "Meandro del Melero",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6364,
+        "elevationGainMeters": 184,
+        "elevationLossMeters": 182,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.390804,
+          "lon": -6.086618,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.39087,
+        "lon": -6.0864,
+        "source": "OpenStreetMap n2110409269 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:chorro-de-la-meancera",
+      "slug": "chorro-de-la-meancera",
+      "name": "Chorro de la Meancera",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2422,
+        "elevationGainMeters": 112,
+        "elevationLossMeters": 114,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "waterfall",
+        "nature",
+        "village",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.390897,
+          "lon": -6.322061,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.39051,
+        "lon": -6.32167,
+        "source": "OpenStreetMap n2478911257 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:los-barruecos",
+      "slug": "los-barruecos",
+      "name": "Los Barruecos",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2602,
+        "elevationGainMeters": 44,
+        "elevationLossMeters": 44,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "nature",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 4145119 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.428908,
+          "lon": -6.482769,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.42667,
+        "lon": -6.49362,
+        "source": "OpenStreetMap r4145119 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:hervas-y-sus-castanares",
+      "slug": "hervas-y-sus-castanares",
+      "name": "Hervás y sus castañares",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7658,
+        "elevationGainMeters": 224,
+        "elevationLossMeters": 223,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "forest",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 320
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.255173,
+          "lon": -5.884316,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.25549,
+        "lon": -5.88562,
+        "source": "OpenStreetMap w1331594540 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:garganta-la-olla",
+      "slug": "garganta-la-olla",
+      "name": "Garganta la Olla y el Mirador de la Serrana",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9469,
+        "elevationGainMeters": 424,
+        "elevationLossMeters": 425,
+        "durationMinutes": 170,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 1320
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 10482188 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.14167,
+          "lon": -5.771653,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.14159,
+        "lon": -5.77161,
+        "source": "OpenStreetMap r10482188 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:monasterio-de-yuste",
+      "slug": "monasterio-de-yuste",
+      "name": "Ruta de Yuste",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6066,
+        "elevationGainMeters": 202,
+        "elevationLossMeters": 198,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "history",
+        "village",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 9645157 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.116003,
+          "lon": -5.739826,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.10313,
+        "lon": -5.72629,
+        "source": "OpenStreetMap r9645157 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:guadalupe-y-las-villuercas",
+      "slug": "guadalupe-y-las-villuercas",
+      "name": "De Navezuelas a Guadalupe",
+      "routeType": "pointToPoint",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 14965,
+        "elevationGainMeters": 546,
+        "elevationLossMeters": 830,
+        "durationMinutes": 295,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "history",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 950
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18763936 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.452506,
+          "lon": -5.326416,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.45203,
+        "lon": -5.32738,
+        "source": "OpenStreetMap n324271689 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:granadilla",
+      "slug": "granadilla",
+      "name": "Granadilla",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 10907,
+        "elevationGainMeters": 217,
+        "elevationLossMeters": 217,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.268268,
+          "lon": -6.106554,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.2682,
+        "lon": -6.10643,
+        "source": "OpenStreetMap n292582374 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:dolmenes-de-valencia-de-alcantara",
+      "slug": "dolmenes-de-valencia-de-alcantara",
+      "name": "Dólmenes de Valencia de Alcántara",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3578,
+        "elevationGainMeters": 87,
+        "elevationLossMeters": 83,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.328066,
+          "lon": -7.215036,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.32981,
+        "lon": -7.21895,
+        "source": "OpenStreetMap n1487325650 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:tajo-internacional",
+      "slug": "tajo-internacional",
+      "name": "Tajo Internacional en Cedillo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2854,
+        "elevationGainMeters": 70,
+        "elevationLossMeters": 70,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.654756,
+          "lon": -7.513739,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.65355,
+        "lon": -7.51463,
+        "source": "OpenStreetMap n3301972594 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:cascada-de-la-cervigona",
+      "slug": "cascada-de-la-cervigona",
+      "name": "Cascada de la Cervigona",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3715,
+        "elevationGainMeters": 105,
+        "elevationLossMeters": 104,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "waterfall",
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.250206,
+          "lon": -6.719913,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.2503,
+        "lon": -6.72001,
+        "source": "OpenStreetMap n1241598238 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:san-martin-de-trevejo",
+      "slug": "san-martin-de-trevejo",
+      "name": "San Martín de Trevejo y A Fala",
+      "routeType": "pointToPoint",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 17254,
+        "elevationGainMeters": 492,
+        "elevationLossMeters": 614,
+        "durationMinutes": 295,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "history",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 19009345 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.224814,
+          "lon": -6.879433,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.21284,
+        "lon": -6.79632,
+        "source": "OpenStreetMap n370948299 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:robledillo-de-gata",
+      "slug": "robledillo-de-gata",
+      "name": "Robledillo de Gata",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4419,
+        "elevationGainMeters": 160,
+        "elevationLossMeters": 155,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-caceres"
+      ],
+      "primaryTerritoryId": "ES-EX-caceres",
+      "tags": [
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.308831,
+          "lon": -6.482415,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.30734,
+        "lon": -6.48259,
+        "source": "OpenStreetMap w918017922 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:sierra-grande-de-hornachos",
+      "slug": "sierra-grande-de-hornachos",
+      "name": "Castillo de Hornachos",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2069,
+        "elevationGainMeters": 180,
+        "elevationLossMeters": 178,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.556838,
+          "lon": -6.061604,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.55667,
+        "lon": -6.06181,
+        "source": "OpenStreetMap n4411392136 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:parque-de-cornalvo",
+      "slug": "parque-de-cornalvo",
+      "name": "Embalse de Cornalvo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 6681,
+        "elevationGainMeters": 5,
+        "elevationLossMeters": 5,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "nature",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 4224462 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.002535,
+          "lon": -6.178802,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.98957,
+        "lon": -6.19187,
+        "source": "OpenStreetMap r4224462 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-alange",
+      "slug": "castillo-de-alange",
+      "name": "Castillo de Alange",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1917,
+        "elevationGainMeters": 82,
+        "elevationLossMeters": 81,
+        "durationMinutes": 35,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "viewpoint",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.786314,
+          "lon": -6.25631,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.78623,
+        "lon": -6.25915,
+        "source": "OpenStreetMap w593058670 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:monasterio-de-tentudia",
+      "slug": "monasterio-de-tentudia",
+      "name": "Monasterio de Tentudía",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 17368,
+        "elevationGainMeters": 538,
+        "elevationLossMeters": 538,
+        "durationMinutes": 280,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 8010
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.0533,
+          "lon": -6.332532,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.05417,
+        "lon": -6.33853,
+        "source": "OpenStreetMap r4757014 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:mina-la-jayona",
+      "slug": "mina-la-jayona",
+      "name": "De la ermita del Ara a La Jayona",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2983,
+        "elevationGainMeters": 121,
+        "elevationLossMeters": 117,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, vías 1266838539 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.120283,
+          "lon": -5.928971,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.11936,
+        "lon": -5.92971,
+        "source": "OpenStreetMap w844349684 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-magacela",
+      "slug": "castillo-de-magacela",
+      "name": "Castillo y dolmen de Magacela",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2388,
+        "elevationGainMeters": 156,
+        "elevationLossMeters": 156,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 240
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.901402,
+          "lon": -5.729603,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.90122,
+        "lon": -5.72942,
+        "source": "OpenStreetMap n3347338328 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:puerto-pena",
+      "slug": "puerto-pena",
+      "name": "Puerto Peña, en La Siberia",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5311,
+        "elevationGainMeters": 124,
+        "elevationLossMeters": 124,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 5130
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.145448,
+          "lon": -5.182264,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.13999,
+        "lon": -5.18415,
+        "source": "OpenStreetMap n614857011 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-feria",
+      "slug": "castillo-de-feria",
+      "name": "Castillo de Feria",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1713,
+        "elevationGainMeters": 114,
+        "elevationLossMeters": 114,
+        "durationMinutes": 45,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.514902,
+          "lon": -6.568252,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.51504,
+        "lon": -6.56785,
+        "source": "OpenStreetMap w151468492 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-burguillos-del-cerro",
+      "slug": "castillo-de-burguillos-del-cerro",
+      "name": "Castillo de Burguillos del Cerro",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2199,
+        "elevationGainMeters": 128,
+        "elevationLossMeters": 127,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 220
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.386058,
+          "lon": -6.591144,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.38623,
+        "lon": -6.59128,
+        "source": "OpenStreetMap n5709437851 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:castillo-de-alburquerque",
+      "slug": "castillo-de-alburquerque",
+      "name": "Castillo de Luna y Sierra de Santa Lucía",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 14080,
+        "elevationGainMeters": 292,
+        "elevationLossMeters": 289,
+        "durationMinutes": 210,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18756575 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.209519,
+          "lon": -6.948011,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.21554,
+        "lon": -6.99851,
+        "source": "OpenStreetMap r18756575 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:olivenza-y-alqueva",
+      "slug": "olivenza-y-alqueva",
+      "name": "Puente de Ajuda, en Olivenza",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1168,
+        "elevationGainMeters": 16,
+        "elevationLossMeters": 18,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.774729,
+          "lon": -7.170151,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.77508,
+        "lon": -7.17024,
+        "source": "OpenStreetMap w916317798 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ex:merida-y-el-guadiana",
+      "slug": "merida-y-el-guadiana",
+      "name": "Mérida y el Guadiana",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1888,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-EX",
+        "ES-EX-badajoz"
+      ],
+      "primaryTerritoryId": "ES-EX-badajoz",
+      "tags": [
+        "history",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.912862,
+          "lon": -6.351441,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.91288,
+        "lon": -6.35145,
+        "source": "OpenStreetMap w770843480 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ex:los-pilones",
+      "tagline": "Pozas talladas en la piedra.",
+      "municipality": "Jerte",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/los-pilones-1.jpg",
+      "whyGo": "La Garganta de los Infiernos es una reserva natural al norte de Cáceres, al final de la sierra de Gredos (Wikipedia). El camino llega a las pozas de Los Pilones (OpenStreetMap).",
+      "best": "Las pozas redondas.",
+      "whatYouFind": [
+        "Los Pilones (OpenStreetMap)",
+        "La reserva natural (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La roca mojada resbala mucho",
+        "En verano hay mucha gente",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unas pozas que parecen hechas a mano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/los-pilones-1.jpg",
+          "author": "Jesusccastillo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_del_Jerte,_Garganta_de_los_Infiernos_10.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/los-pilones-2.jpg",
+          "author": "Anual",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garganta_del_infierno_en_el_valle_del_Jerte_2019An001.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pools carved into the stone.",
+          "zoneName": "Cáceres",
+          "whyGo": "The Garganta de los Infiernos is a nature reserve in the north of Cáceres, at the end of the Sierra de Gredos (Wikipedia). The path reaches the Los Pilones pools (OpenStreetMap).",
+          "best": "The round pools.",
+          "whatYouFind": [
+            "Los Pilones (OpenStreetMap)",
+            "The nature reserve (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Wet rock is very slippery",
+            "It gets crowded in summer",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for pools that look handmade.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-monfrague",
+      "tagline": "Buitres a la altura de los ojos.",
+      "municipality": "Torrejón el Rubio",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/castillo-de-monfrague-1.jpg",
+      "whyGo": "El castillo está en el corazón del parque nacional de Monfragüe (Wikipedia), que atraviesan el Tajo y el Tiétar (Wikipedia).",
+      "best": "Los buitres volando por debajo.",
+      "whatYouFind": [
+        "El castillo (Wikipedia)",
+        "El Salto del Gitano (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Lleva prismáticos",
+        "En verano, solo a primera hora",
+        "Unas 4 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruta de Monfragüe.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-monfrague-1.jpg",
+          "author": "Jörn Wendland",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monfrague_desde_el_castillo.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-monfrague-2.jpg",
+          "author": "isol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_Castillo_de_Monfrag%C3%BCe_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Vultures at eye level.",
+          "zoneName": "Cáceres",
+          "whyGo": "The castle stands at the heart of the Monfragüe national park (Wikipedia), crossed by the Tagus and the Tiétar (Wikipedia).",
+          "best": "The vultures flying below you.",
+          "whatYouFind": [
+            "The castle (Wikipedia)",
+            "The Salto del Gitano (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bring binoculars",
+            "In summer, only first thing in the morning",
+            "About 4 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the Monfragüe route.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:cascada-del-caozo",
+      "tagline": "Cerezos y agua.",
+      "municipality": "Valdastillas",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/cascada-del-caozo-1.jpg",
+      "whyGo": "El valle del Jerte es bien de interés cultural desde 1973 (Wikipedia). La ruta sube desde Valdastillas a la cascada del Caozo (OpenStreetMap).",
+      "best": "La cascada en primavera.",
+      "whatYouFind": [
+        "La cascada del Caozo (OpenStreetMap)",
+        "Los cerezos del valle (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En abril hay mucho tráfico por la floración",
+        "Suelo húmedo junto a la cascada",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener cerezos y cascada.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/cascada-del-caozo-1.jpg",
+          "author": "Anual",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020An001_Cascada_de_Caozo.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/cascada-del-caozo-2.jpg",
+          "author": "Ytha67",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC-Cascada_del_Caozo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Cherry trees and water.",
+          "zoneName": "Cáceres",
+          "whyGo": "The Jerte valley has been a Site of Cultural Interest since 1973 (Wikipedia). The route climbs from Valdastillas to the Caozo waterfall (OpenStreetMap).",
+          "best": "The waterfall in spring.",
+          "whatYouFind": [
+            "The Caozo waterfall (OpenStreetMap)",
+            "The valley's cherry trees (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In April there is a lot of traffic for the blossom",
+            "Damp ground next to the waterfall",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having cherry trees and a waterfall.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:meandro-del-melero",
+      "tagline": "La curva perfecta.",
+      "municipality": "Caminomorisco",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/meandro-del-melero-1.jpg",
+      "whyGo": "El río Alagón, afluente del Tajo, separa aquí Salamanca y Cáceres (Wikipedia). El mirador de La Antigua asoma a su meandro (OpenStreetMap).",
+      "best": "El meandro entero.",
+      "whatYouFind": [
+        "El meandro del Melero (OpenStreetMap)",
+        "El río Alagón (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Con poca agua el dibujo cambia",
+        "Sin sombra",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por una foto que nadie olvida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/meandro-del-melero-1.jpg",
+          "author": "Discasto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meandro_del_Melero_(14_de_abril_de_2017,_Parque_Natural_de_las_Batuecas_y_Sierra_de_Francia)_03.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/meandro-del-melero-2.jpg",
+          "author": "Maijoxe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meandro_del_melero.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The perfect bend.",
+          "zoneName": "Cáceres",
+          "whyGo": "The Alagón river, a tributary of the Tagus, separates Salamanca and Cáceres here (Wikipedia). The La Antigua viewpoint looks over its meander (OpenStreetMap).",
+          "best": "The whole meander.",
+          "whatYouFind": [
+            "The Melero meander (OpenStreetMap)",
+            "The Alagón river (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "With little water the shape changes",
+            "No shade",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a photo nobody forgets.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:chorro-de-la-meancera",
+      "tagline": "Un salto en Las Hurdes.",
+      "municipality": "Nuñomoral",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/chorro-de-la-meancera-1.jpg",
+      "whyGo": "Las Hurdes son una comarca histórica del norte de Cáceres (Wikipedia). Desde El Gasco se llega al Chorro de la Meancera (OpenStreetMap).",
+      "best": "El agua cayendo por la pared.",
+      "whatYouFind": [
+        "El Chorro de la Meancera (OpenStreetMap)",
+        "El Gasco (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El final es por rocas",
+        "En verano lleva poca agua",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el tesoro de Las Hurdes.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/chorro-de-la-meancera-1.jpg",
+          "author": "Isidro Jabato",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Chorro_de_la_Miacera.JPG"
+        },
+        {
+          "asset": "pack:es-ex/photos/chorro-de-la-meancera-2.jpg",
+          "author": "Slcasares",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meandro_de_El_Gasco_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A waterfall in Las Hurdes.",
+          "zoneName": "Cáceres",
+          "whyGo": "Las Hurdes is a historic district in the north of Cáceres (Wikipedia). From El Gasco you reach the Chorro de la Meancera (OpenStreetMap).",
+          "best": "The water falling down the rock face.",
+          "whatYouFind": [
+            "The Chorro de la Meancera (OpenStreetMap)",
+            "El Gasco (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The end is over rocks",
+            "In summer it carries little water",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the treasure of Las Hurdes.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:los-barruecos",
+      "tagline": "Bolos de granito y cigüeñas.",
+      "municipality": "Malpartida de Cáceres",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/los-barruecos-1.jpg",
+      "whyGo": "Los Barruecos es monumento natural desde febrero de 1996 (Wikipedia).",
+      "best": "Las cigüeñas sobre las rocas.",
+      "whatYouFind": [
+        "Las rocas de granito (OpenStreetMap)",
+        "Las charcas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te subas a las rocas con nidos",
+        "Poca sombra",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque es un parque de juegos natural.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/los-barruecos-1.jpg",
+          "author": "Mario Modesto Mata",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserva_Natural_de_los_Barruecos_(Malpartida_de_C%C3%A1ceres).jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/los-barruecos-2.jpg",
+          "author": "Vanbasten 23",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malpartida_de_C%C3%A1ceres_-_Los_Barruecos_-_20200914153427.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Granite boulders and storks.",
+          "zoneName": "Cáceres",
+          "whyGo": "Los Barruecos has been a natural monument since February 1996 (Wikipedia).",
+          "best": "The storks on the rocks.",
+          "whatYouFind": [
+            "The granite rocks (OpenStreetMap)",
+            "The ponds (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not climb rocks with nests",
+            "Little shade",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it is a natural playground.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:hervas-y-sus-castanares",
+      "tagline": "Un bosque a la puerta.",
+      "municipality": "Hervás",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/hervas-y-sus-castanares-1.jpg",
+      "whyGo": "Hervás es el municipio más poblado del valle del Ambroz (Wikipedia). Desde el pueblo se entra en sus castañares (OpenStreetMap).",
+      "best": "El castañar en noviembre.",
+      "whatYouFind": [
+        "El castañar (OpenStreetMap)",
+        "Hervás (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No cojas castañas: tienen dueño",
+        "En otoño llega temprano",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el otoño más bonito del norte de Cáceres.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/hervas-y-sus-castanares-1.jpg",
+          "author": "Patrickpedia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1ar_gallego_Herv%C3%A1s_1.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/hervas-y-sus-castanares-2.jpg",
+          "author": "Leyendasdesevilla",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herv%C3%A1s,_C%C3%A1ceres._32.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A forest on the doorstep.",
+          "zoneName": "Cáceres",
+          "whyGo": "Hervás is the most populated municipality in the Ambroz valley (Wikipedia). From the village you walk into its chestnut woods (OpenStreetMap).",
+          "best": "The chestnut wood in November.",
+          "whatYouFind": [
+            "The chestnut wood (OpenStreetMap)",
+            "Hervás (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Do not pick chestnuts: they belong to someone",
+            "In autumn it gets dark early",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the most beautiful autumn in northern Cáceres.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:garganta-la-olla",
+      "tagline": "El camino de la Serrana.",
+      "municipality": "Garganta la Olla",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/garganta-la-olla-1.jpg",
+      "whyGo": "Garganta la Olla es una villa de La Vera (Wikipedia). El sendero sube al Mirador de la Serrana (OpenStreetMap).",
+      "best": "La Vera desde el mirador.",
+      "whatYouFind": [
+        "El Mirador de la Serrana (OpenStreetMap)",
+        "Garganta la Olla (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Subida constante",
+        "Lleva agua",
+        "Unas 2 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la vista y por la leyenda.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/garganta-la-olla-1.jpg",
+          "author": "Anual",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_Garganta_La_Olla_2020An004.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/garganta-la-olla-2.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garganta_la_Olla_V.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The path of the Serrana.",
+          "zoneName": "Cáceres",
+          "whyGo": "Garganta la Olla is a town in La Vera (Wikipedia). The trail climbs to the Mirador de la Serrana (OpenStreetMap).",
+          "best": "La Vera from the viewpoint.",
+          "whatYouFind": [
+            "The Mirador de la Serrana (OpenStreetMap)",
+            "Garganta la Olla (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "A steady climb",
+            "Bring water",
+            "About 2 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the view and for the legend.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:monasterio-de-yuste",
+      "tagline": "El retiro de un emperador.",
+      "municipality": "Cuacos de Yuste",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/monasterio-de-yuste-1.jpg",
+      "whyGo": "En el monasterio de Yuste se alojó y murió Carlos I tras su abdicación (Wikipedia). La ruta sale y vuelve a Cuacos de Yuste (OpenStreetMap).",
+      "best": "Llegar a Yuste como se llegaba antes.",
+      "whatYouFind": [
+        "El monasterio de Yuste (Wikipedia)",
+        "Cuacos de Yuste (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El monasterio tiene horario y entrada",
+        "Hay cuestas",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por caminar hasta la historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/monasterio-de-yuste-1.jpg",
+          "author": "Alonso de Mendoza",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claustro_renacentista_del_monasterio_de_Yuste,_C%C3%A1ceres.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/monasterio-de-yuste-2.jpg",
+          "author": "Alonso de Mendoza",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_del_monasterio_de_Yuste,_Cuacos_de_Yuste,_C%C3%A1ceres.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An emperor's retreat.",
+          "zoneName": "Cáceres",
+          "whyGo": "Charles I lived and died at the Yuste monastery after his abdication (Wikipedia). The route starts and ends in Cuacos de Yuste (OpenStreetMap).",
+          "best": "Reaching Yuste the way people used to.",
+          "whatYouFind": [
+            "The Yuste monastery (Wikipedia)",
+            "Cuacos de Yuste (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The monastery has opening hours and a ticket",
+            "There are slopes",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for walking up to history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:guadalupe-y-las-villuercas",
+      "tagline": "Como los peregrinos.",
+      "municipality": "Guadalupe",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/guadalupe-y-las-villuercas-1.jpg",
+      "whyGo": "Guadalupe está en la comarca de Villuercas-Ibores-Jara (Wikipedia). Se llega andando desde Navezuelas por la sierra (OpenStreetMap).",
+      "best": "Ver aparecer las torres del monasterio.",
+      "whatYouFind": [
+        "El monasterio de Guadalupe (OpenStreetMap)",
+        "Las sierras de las Villuercas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es de ida: organiza la vuelta",
+        "Larga y sin servicios",
+        "Unas 4 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la llegada.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/guadalupe-y-las-villuercas-1.jpg",
+          "author": "Concepcion AMAT ORTA…",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%AE_GUADALUPE_MONASTERIO_REAL_VIRGEN_DE_GUADALUPE_-_panoramio.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/guadalupe-y-las-villuercas-2.jpg",
+          "author": "No machine-readable author provided. Rpmayor assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Guadalupe.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Like the pilgrims.",
+          "zoneName": "Cáceres",
+          "whyGo": "Guadalupe lies in the Villuercas-Ibores-Jara district (Wikipedia). You walk there from Navezuelas over the mountains (OpenStreetMap).",
+          "best": "Seeing the monastery towers appear.",
+          "whatYouFind": [
+            "The Guadalupe monastery (OpenStreetMap)",
+            "The Villuercas ranges (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is one way: plan your return",
+            "Long and with no services",
+            "About 4 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the arrival.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:granadilla",
+      "tagline": "Un pueblo vacío junto al agua.",
+      "municipality": "Zarza de Granadilla",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/granadilla-1.jpg",
+      "whyGo": "El camino sigue la orilla del embalse de Gabriel y Galán hasta Granadilla, villa amurallada con castillo (OpenStreetMap).",
+      "best": "Subir a la torre del castillo.",
+      "whatYouFind": [
+        "La muralla (OpenStreetMap)",
+        "El castillo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El recinto tiene horario",
+        "Sin sombra",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un pueblo detenido en el tiempo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/granadilla-1.jpg",
+          "author": "Discasto",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_(13_de_agosto_de_2014,_Granadilla).JPG"
+        },
+        {
+          "asset": "pack:es-ex/photos/granadilla-2.jpg",
+          "author": "Roberto Lumbreras from Madrid, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granadilla,_C%C3%A1ceres_(11).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An empty village by the water.",
+          "zoneName": "Cáceres",
+          "whyGo": "The path follows the shore of the Gabriel y Galán reservoir to Granadilla, a walled town with a castle (OpenStreetMap).",
+          "best": "Climbing the castle tower.",
+          "whatYouFind": [
+            "The town walls (OpenStreetMap)",
+            "The castle (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The site has opening hours",
+            "No shade",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a village frozen in time.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:dolmenes-de-valencia-de-alcantara",
+      "tagline": "Piedras de gigantes.",
+      "municipality": "Valencia de Alcántara",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/dolmenes-de-valencia-de-alcantara-1.jpg",
+      "whyGo": "En el municipio de Valencia de Alcántara (Wikipedia), junto a La Aceña de la Borrega, el camino llega al dolmen del Mellizo (OpenStreetMap).",
+      "best": "Entrar en el dolmen.",
+      "whatYouFind": [
+        "El dolmen del Mellizo (OpenStreetMap)",
+        "El berrocal (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te subas a los dólmenes",
+        "Cierra las cancelas",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una búsqueda del tesoro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/dolmenes-de-valencia-de-alcantara-1.jpg",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valencia_de_Alc%C3%A1ntara_1984.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/dolmenes-de-valencia-de-alcantara-2.jpg",
+          "author": "Nexo0311nexo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolmen_La_Miera_en_Valencia_de_Alc%C3%A1ntara_(1).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Giants' stones.",
+          "zoneName": "Cáceres",
+          "whyGo": "In the municipality of Valencia de Alcántara (Wikipedia), next to La Aceña de la Borrega, the path reaches the Mellizo dolmen (OpenStreetMap).",
+          "best": "Going inside the dolmen.",
+          "whatYouFind": [
+            "The Mellizo dolmen (OpenStreetMap)",
+            "The granite boulder field (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not climb on the dolmens",
+            "Close the gates",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a treasure hunt.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:tajo-internacional",
+      "tagline": "Donde acaba España.",
+      "municipality": "Cedillo",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/tajo-internacional-1.jpg",
+      "whyGo": "Cedillo fue fundado por portugueses que llegaron en el siglo XVIII (Wikipedia). El camino se asoma al Tajo, que aquí hace frontera (OpenStreetMap).",
+      "best": "Portugal al otro lado del agua.",
+      "whatYouFind": [
+        "El río Tajo (OpenStreetMap)",
+        "Cedillo (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En verano, solo a primera hora",
+        "Lleva prismáticos",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el rincón más al oeste.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/tajo-internacional-1.jpg",
+          "author": "GualdimG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_do_Tejo_Internacional_02.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/tajo-internacional-2.jpg",
+          "author": "GualdimG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_do_Tejo_Internacional_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where Spain ends.",
+          "zoneName": "Cáceres",
+          "whyGo": "Cedillo was founded by Portuguese settlers who arrived in the 18th century (Wikipedia). The path looks out over the Tagus, which forms the border here (OpenStreetMap).",
+          "best": "Portugal across the water.",
+          "whatYouFind": [
+            "The Tagus river (OpenStreetMap)",
+            "Cedillo (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In summer, only first thing in the morning",
+            "Bring binoculars",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the westernmost corner.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:cascada-de-la-cervigona",
+      "tagline": "La cascada de la sierra de Gata.",
+      "municipality": "Acebo",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/cascada-de-la-cervigona-1.jpg",
+      "whyGo": "Acebo está en la sierra de Gata (Wikipedia). El camino llega a la cascada de la Cervigona (OpenStreetMap).",
+      "best": "El salto entre las rocas.",
+      "whatYouFind": [
+        "La cascada de la Cervigona (OpenStreetMap)",
+        "El valle (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano lleva poca agua",
+        "El final es más estrecho",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser poco conocida y muy fácil.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/cascada-de-la-cervigona-1.jpg",
+          "author": "Vicente Murria",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascada_de_la_Cervigona.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The waterfall of the Sierra de Gata.",
+          "zoneName": "Cáceres",
+          "whyGo": "Acebo lies in the Sierra de Gata (Wikipedia). The path reaches the Cervigona waterfall (OpenStreetMap).",
+          "best": "The fall between the rocks.",
+          "whatYouFind": [
+            "The Cervigona waterfall (OpenStreetMap)",
+            "The valley (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer it carries little water",
+            "The end is narrower",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being little known and very easy.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:san-martin-de-trevejo",
+      "tagline": "Un pueblo con su propia lengua.",
+      "municipality": "San Martín de Trevejo",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/san-martin-de-trevejo-1.jpg",
+      "whyGo": "San Martín de Trevejo se llama Sa Martín de Trevellu en fala (Wikipedia). La ruta recorre la sierra hasta otro pueblo del valle (OpenStreetMap).",
+      "best": "El agua corriendo por las calles.",
+      "whatYouFind": [
+        "San Martín de Trevejo (Wikipedia)",
+        "El valle (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es de ida y larga: organiza la vuelta",
+        "Sal temprano",
+        "Unas 4 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por oír una lengua distinta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/san-martin-de-trevejo-1.jpg",
+          "author": "Jálama07",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_San_Mart%C3%ADn_de_Trevejo.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/san-martin-de-trevejo-2.jpg",
+          "author": "Amenizate hoy",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Martin_de_Trevejo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A village with its own language.",
+          "zoneName": "Cáceres",
+          "whyGo": "San Martín de Trevejo is called Sa Martín de Trevellu in fala (Wikipedia). The route crosses the mountains to another village in the valley (OpenStreetMap).",
+          "best": "The water running down the streets.",
+          "whatYouFind": [
+            "San Martín de Trevejo (Wikipedia)",
+            "The valley (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is one way and long: plan your return",
+            "Set off early",
+            "About 4 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for hearing a different language.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:robledillo-de-gata",
+      "tagline": "Adobe, madera y agua.",
+      "municipality": "Robledillo de Gata",
+      "zoneName": "Cáceres",
+      "image": "pack:es-ex/photos/robledillo-de-gata-1.jpg",
+      "whyGo": "Las casas de adobe y madera de Robledillo le dan un sabor muy serrano (Wikipedia).",
+      "best": "Las calles de Robledillo.",
+      "whatYouFind": [
+        "Robledillo de Gata (Wikipedia)",
+        "El valle del Árrago (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Aparca fuera del pueblo",
+        "Subida a la vuelta",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su pueblo, que parece un nacimiento.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/robledillo-de-gata-1.jpg",
+          "author": "Dario",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robledillo.JPG"
+        },
+        {
+          "asset": "pack:es-ex/photos/robledillo-de-gata-2.jpg",
+          "author": "Chemasanco https://www.flickr.com/photos/chemasanco/",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robledillo_de_Gata_1.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Adobe, timber and water.",
+          "zoneName": "Cáceres",
+          "whyGo": "Robledillo's adobe and timber houses give it a very mountain feel (Wikipedia).",
+          "best": "The streets of Robledillo.",
+          "whatYouFind": [
+            "Robledillo de Gata (Wikipedia)",
+            "The Árrago valley (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Park outside the village",
+            "A climb on the way back",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its village, which looks like a nativity scene.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:sierra-grande-de-hornachos",
+      "tagline": "Un castillo en la cresta.",
+      "municipality": "Hornachos",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/sierra-grande-de-hornachos-1.jpg",
+      "whyGo": "Desde Hornachos se sube al castillo que domina la sierra (OpenStreetMap).",
+      "best": "El llano desde las ruinas.",
+      "whatYouFind": [
+        "El castillo (OpenStreetMap)",
+        "Hornachos (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Corta pero muy empinada",
+        "Cuidado entre las ruinas",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el esfuerzo corto y el premio grande.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/sierra-grande-de-hornachos-1.jpg",
+          "author": "Phillip Capper",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_general_de_Hornachos.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/sierra-grande-de-hornachos-2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hornachos_1.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A castle on the ridge.",
+          "zoneName": "Badajoz",
+          "whyGo": "From Hornachos you climb to the castle that overlooks the range (OpenStreetMap).",
+          "best": "The plain from the ruins.",
+          "whatYouFind": [
+            "The castle (OpenStreetMap)",
+            "Hornachos (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Short but very steep",
+            "Take care among the ruins",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a short effort and a big reward.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:parque-de-cornalvo",
+      "tagline": "Una presa romana.",
+      "municipality": "Mérida",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/parque-de-cornalvo-1.jpg",
+      "whyGo": "Cornalvo es un parque natural de la provincia de Badajoz (Wikipedia). El camino rodea su embalse (OpenStreetMap).",
+      "best": "La presa y el agua quieta.",
+      "whatYouFind": [
+        "El embalse de Cornalvo (OpenStreetMap)",
+        "La dehesa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Poca sombra",
+        "Lleva prismáticos",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser llana y tranquila.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/parque-de-cornalvo-1.jpg",
+          "author": "Esta imagen ha sido tomada por Charly Morlock. Por favor, acredite del siguiente modo: www.charlymorlock.com",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Cornalvo_dam,_Extremadura,_Spain._Pic_01.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/parque-de-cornalvo-2.jpg",
+          "author": "Lorenzo Vallés",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embalse_de_Cornalvo_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A Roman dam.",
+          "zoneName": "Badajoz",
+          "whyGo": "Cornalvo is a natural park in the province of Badajoz (Wikipedia). The path goes around its reservoir (OpenStreetMap).",
+          "best": "The dam and the still water.",
+          "whatYouFind": [
+            "The Cornalvo reservoir (OpenStreetMap)",
+            "The dehesa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Little shade",
+            "Bring binoculars",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being flat and quiet.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-alange",
+      "tagline": "Un castillo sobre el agua.",
+      "municipality": "Alange",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/castillo-de-alange-1.jpg",
+      "whyGo": "El castillo medieval de Alange está en el cerro de la Culebra, a 485 metros (Wikipedia).",
+      "best": "El embalse desde arriba.",
+      "whatYouFind": [
+        "El castillo (Wikipedia)",
+        "El embalse de Alange (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida empinada y al sol",
+        "Cuidado entre las ruinas",
+        "Unos 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por una vista enorme en poco rato.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-alange-1.jpg",
+          "author": "Better",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillu_d%27Alanhi.JPG"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-alange-2.jpg",
+          "author": "Cadoalla",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alange2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A castle above the water.",
+          "zoneName": "Badajoz",
+          "whyGo": "The medieval castle of Alange stands on the Cerro de la Culebra, at 485 metres (Wikipedia).",
+          "best": "The reservoir from above.",
+          "whatYouFind": [
+            "The castle (Wikipedia)",
+            "The Alange reservoir (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A steep climb in the sun",
+            "Take care among the ruins",
+            "About 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a huge view in a short time.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:monasterio-de-tentudia",
+      "tagline": "El punto más alto de Badajoz.",
+      "municipality": "Calera de León",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/monasterio-de-tentudia-1.jpg",
+      "whyGo": "El monasterio de Tentudía, construido en el siglo XIII, está en el punto más alto de la provincia, a 1104 metros (Wikipedia).",
+      "best": "Llegar al monasterio andando.",
+      "whatYouFind": [
+        "El monasterio de Tentudía (Wikipedia)",
+        "La dehesa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es larga: sal temprano",
+        "El monasterio tiene horario",
+        "Unas 4 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el techo de la provincia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/monasterio-de-tentudia-1.jpg",
+          "author": "Desconocido",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Tentud%C3%ADa.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/monasterio-de-tentudia-2.jpg",
+          "author": "Doenjo from Sevilla, España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_Monasterio_de_Tentud%C3%ADa_(47047280631).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The highest point in Badajoz.",
+          "zoneName": "Badajoz",
+          "whyGo": "The Tentudía monastery, built in the 13th century, stands at the highest point of the province, at 1,104 metres (Wikipedia).",
+          "best": "Reaching the monastery on foot.",
+          "whatYouFind": [
+            "The Tentudía monastery (Wikipedia)",
+            "The dehesa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is long: set off early",
+            "The monastery has opening hours",
+            "About 4 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the roof of the province.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:mina-la-jayona",
+      "tagline": "Una mina que se volvió selva.",
+      "municipality": "Fuente del Arco",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/mina-la-jayona-1.jpg",
+      "whyGo": "La Jayona es una antigua mina protegida como monumento natural (OpenStreetMap). El camino llega desde el entorno de la ermita de la Virgen del Ara (OpenStreetMap).",
+      "best": "La entrada de la mina.",
+      "whatYouFind": [
+        "La mina La Jayona (OpenStreetMap)",
+        "La sierra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La mina solo se visita con guía: reserva",
+        "Sin sombra en el camino",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el contraste entre fuera y dentro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/mina-la-jayona-1.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mina_La_Jayona_42.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/mina-la-jayona-2.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mina_La_Jayona_43.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A mine that turned into a jungle.",
+          "zoneName": "Badajoz",
+          "whyGo": "La Jayona is an old mine protected as a natural monument (OpenStreetMap). The path arrives from the area around the Virgen del Ara hermitage (OpenStreetMap).",
+          "best": "The mine entrance.",
+          "whatYouFind": [
+            "La Jayona mine (OpenStreetMap)",
+            "The range (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The mine can only be visited with a guide: book ahead",
+            "No shade on the path",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the contrast between outside and inside.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-magacela",
+      "tagline": "Un dolmen y un castillo.",
+      "municipality": "Magacela",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/castillo-de-magacela-1.jpg",
+      "whyGo": "Magacela es un municipio de Badajoz (Wikipedia). El camino une su dolmen con el castillo del cerro (OpenStreetMap).",
+      "best": "La Serena desde el castillo.",
+      "whatYouFind": [
+        "El castillo (OpenStreetMap)",
+        "El dolmen (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Calles con mucha cuesta",
+        "Cuidado entre las ruinas",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por juntar miles de años en un paseo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-magacela-1.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Magacela_04.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-magacela-2.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Magacela_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A dolmen and a castle.",
+          "zoneName": "Badajoz",
+          "whyGo": "Magacela is a municipality in Badajoz (Wikipedia). The path links its dolmen with the castle on the hill (OpenStreetMap).",
+          "best": "La Serena from the castle.",
+          "whatYouFind": [
+            "The castle (OpenStreetMap)",
+            "The dolmen (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Very steep streets",
+            "Take care among the ruins",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for bringing thousands of years together in one walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:puerto-pena",
+      "tagline": "Buitres sobre el Guadiana.",
+      "municipality": "Talarrubias",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/puerto-pena-1.jpg",
+      "whyGo": "El embalse de García de Sola, en Puerto Peña, se construyó en 1962 cerca de Talarrubias (Wikipedia).",
+      "best": "Las aves sobre la peña.",
+      "whatYouFind": [
+        "Puerto Peña (OpenStreetMap)",
+        "El embalse (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Lleva prismáticos",
+        "En verano, solo a primera hora",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el balcón de La Siberia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/puerto-pena-1.jpg",
+          "author": "Wilrooij",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embalse_de_Garcia_de_Sola_06.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/puerto-pena-2.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embalse_de_Garcia_de_Sola_2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Vultures above the Guadiana.",
+          "zoneName": "Badajoz",
+          "whyGo": "The García de Sola reservoir, at Puerto Peña, was built in 1962 near Talarrubias (Wikipedia).",
+          "best": "The birds over the crag.",
+          "whatYouFind": [
+            "Puerto Peña (OpenStreetMap)",
+            "The reservoir (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Bring binoculars",
+            "In summer, only first thing in the morning",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the balcony of La Siberia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-feria",
+      "tagline": "Una torre que se ve desde lejos.",
+      "municipality": "Feria",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/castillo-de-feria-1.jpg",
+      "whyGo": "Desde el pueblo de Feria se sube andando a su castillo (OpenStreetMap).",
+      "best": "La torre del homenaje.",
+      "whatYouFind": [
+        "El castillo de Feria (OpenStreetMap)",
+        "El pueblo blanco (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Cuesta empinada",
+        "El castillo tiene horario",
+        "Unos 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por un castillo que se ve desde media provincia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-feria-1.jpg",
+          "author": "Alonso de Mendoza",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_localidad_de_Feria,_Badajoz,_desde_su_castillo.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-feria-2.jpg",
+          "author": "Doalex",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feria_castillo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A tower you can see from afar.",
+          "zoneName": "Badajoz",
+          "whyGo": "From the village of Feria you walk up to its castle (OpenStreetMap).",
+          "best": "The keep.",
+          "whatYouFind": [
+            "Feria castle (OpenStreetMap)",
+            "The white village (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A steep slope",
+            "The castle has opening hours",
+            "About 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a castle visible from half the province.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-burguillos-del-cerro",
+      "tagline": "El castillo del cerro.",
+      "municipality": "Burguillos del Cerro",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/castillo-de-burguillos-del-cerro-1.jpg",
+      "whyGo": "El camino sube desde Burguillos del Cerro hasta su castillo (OpenStreetMap).",
+      "best": "Dar la vuelta a las murallas.",
+      "whatYouFind": [
+        "El castillo (OpenStreetMap)",
+        "Burguillos del Cerro (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Cuidado entre las ruinas",
+        "Sin sombra",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un castillo para explorar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-burguillos-del-cerro-1.jpg",
+          "author": "Toñidanialba",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Burguillos_del_Cerro.JPG"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-burguillos-del-cerro-2.jpg",
+          "author": "Chileice",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Burguillos_del_Cerro_05.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The castle on the hill.",
+          "zoneName": "Badajoz",
+          "whyGo": "The path climbs from Burguillos del Cerro to its castle (OpenStreetMap).",
+          "best": "Walking around the walls.",
+          "whatYouFind": [
+            "The castle (OpenStreetMap)",
+            "Burguillos del Cerro (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Take care among the ruins",
+            "No shade",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a castle to explore.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:castillo-de-alburquerque",
+      "tagline": "Frontera de piedra.",
+      "municipality": "Alburquerque",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/castillo-de-alburquerque-1.jpg",
+      "whyGo": "La ruta da la vuelta a la sierra de Santa Lucía y pasa por el castillo de Luna, en Alburquerque (OpenStreetMap).",
+      "best": "El castillo sobre la roca.",
+      "whatYouFind": [
+        "El castillo de Luna (OpenStreetMap)",
+        "La sierra de Santa Lucía (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es larga: lleva agua",
+        "El castillo puede estar cerrado",
+        "Unas 3 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su silueta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/castillo-de-alburquerque-1.jpg",
+          "author": "Jfalerog",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Luna_Festival_Medieval_de_Alburquerque.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/castillo-de-alburquerque-2.jpg",
+          "author": "Jose Luis Filpo Cabana",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_Luna_(Alburquerque)._Badajoz.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A border of stone.",
+          "zoneName": "Badajoz",
+          "whyGo": "The route goes around the Sierra de Santa Lucía and passes the Luna castle, in Alburquerque (OpenStreetMap).",
+          "best": "The castle on the rock.",
+          "whatYouFind": [
+            "The Luna castle (OpenStreetMap)",
+            "The Sierra de Santa Lucía (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is long: bring water",
+            "The castle may be closed",
+            "About 3 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its silhouette.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:olivenza-y-alqueva",
+      "tagline": "Un puente roto entre dos países.",
+      "municipality": "Olivenza",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/olivenza-y-alqueva-1.jpg",
+      "whyGo": "El puente de Ajuda, sobre el Guadiana, se mandó construir en 1510 y quedó parcialmente destruido en 1709, sin reconstruir (Wikipedia).",
+      "best": "Los arcos que faltan.",
+      "whatYouFind": [
+        "El puente de Ajuda (Wikipedia)",
+        "El Guadiana (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No cruces por las ruinas",
+        "Sin sombra",
+        "Unos 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la frontera más fotogénica.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/olivenza-y-alqueva-1.jpg",
+          "author": "Tagido",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponte_da_Ajuda_1.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/olivenza-y-alqueva-2.jpg",
+          "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ru%C3%ADnas_da_Ponte_da_Ajuda_(144715637).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A broken bridge between two countries.",
+          "zoneName": "Badajoz",
+          "whyGo": "The Ajuda bridge over the Guadiana was commissioned in 1510 and partly destroyed in 1709, never to be rebuilt (Wikipedia).",
+          "best": "The missing arches.",
+          "whatYouFind": [
+            "The Ajuda bridge (Wikipedia)",
+            "The Guadiana (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Do not cross over the ruins",
+            "No shade",
+            "About 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most photogenic border.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ex:merida-y-el-guadiana",
+      "tagline": "Cruzar como un romano.",
+      "municipality": "Mérida",
+      "zoneName": "Badajoz",
+      "image": "pack:es-ex/photos/merida-y-el-guadiana-1.jpg",
+      "whyGo": "El puente romano de Mérida se construyó a finales del siglo I a. C. y cruza el Guadiana (Wikipedia).",
+      "best": "Pisar un puente de dos mil años.",
+      "whatYouFind": [
+        "El puente romano (Wikipedia)",
+        "La orilla del Guadiana (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano, al atardecer",
+        "El puente es solo para peatones",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paseo fácil con mucha historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ex/photos/merida-y-el-guadiana-1.jpg",
+          "author": "Ángel M. Felicísimo from Mérida, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_romano_de_M%C3%A9rida.jpg"
+        },
+        {
+          "asset": "pack:es-ex/photos/merida-y-el-guadiana-2.jpg",
+          "author": "A stray sheep",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_Romano_y_Puente_de_Lusitania,_M%C3%A9rida.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Crossing like a Roman.",
+          "zoneName": "Badajoz",
+          "whyGo": "The Roman bridge of Mérida was built at the end of the 1st century BC and crosses the Guadiana (Wikipedia).",
+          "best": "Walking on a two-thousand-year-old bridge.",
+          "whatYouFind": [
+            "The Roman bridge (Wikipedia)",
+            "The bank of the Guadiana (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer, at sunset",
+            "The bridge is for pedestrians only",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an easy walk with a lot of history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ex:descubre",
+      "name": "Descubre Extremadura",
+      "tagline": "Gargantas, dehesas y castillos",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-EX"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ex:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ex:primera"
+        },
+        {
+          "id": "ms:es-ex:todas",
+          "threshold": 25,
+          "title": "Extremadura, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ex:todas",
+          "rewardPayload": {
+            "emblem": "ex-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover Extremadura",
+          "tagline": "Gorges, dehesas and castles",
+          "milestones": {
+            "ms:es-ex:primera": "First stamp",
+            "ms:es-ex:todas": "Extremadura, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ex:zonas",
+      "name": "Las zonas de Extremadura",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-EX"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 2,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of Extremadura",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ex:agua",
+      "name": "Gargantas y cascadas",
+      "tagline": "Del Jerte a Las Hurdes",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "waterfall"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Gorges and waterfalls",
+          "tagline": "From the Jerte to Las Hurdes",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ex:castillos",
+      "name": "Castillos y fronteras",
+      "tagline": "Fortalezas sobre la dehesa",
+      "icon": "🏰",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Castles and borders",
+          "tagline": "Fortresses above the dehesa",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ex:dehesa",
+      "name": "Dehesas y sierras",
+      "tagline": "Monfragüe, Cornalvo y Barruecos",
+      "icon": "🌳",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "nature"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Dehesas and mountains",
+          "tagline": "Monfragüe, Cornalvo and Barruecos",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ex:pueblos",
+      "name": "Pueblos del norte",
+      "tagline": "Judería, entramado y castaños",
+      "icon": "🏘",
+      "scope": {
+        "territoryId": "ES-EX",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "village"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Villages of the north",
+          "tagline": "Jewish quarter, half-timbering and chestnuts",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4320 @@
+{
+  "contentVersion": 13,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-IB",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Illes Balears",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-IB-mallorca",
+      "parentId": "ES-IB",
+      "level": "zone",
+      "name": "Mallorca",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-IB-menorca",
+      "parentId": "ES-IB",
+      "level": "zone",
+      "name": "Menorca",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-IB-eivissa",
+      "parentId": "ES-IB",
+      "level": "zone",
+      "name": "Eivissa",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    },
+    {
+      "id": "ES-IB-formentera",
+      "parentId": "ES-IB",
+      "level": "zone",
+      "name": "Formentera",
+      "shortName": null,
+      "sortOrder": 3,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ib:torrent-de-pareis",
+      "slug": "torrent-de-pareis",
+      "name": "Torrent de Pareis desde sa Calobra",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1950,
+        "elevationGainMeters": 25,
+        "elevationLossMeters": 26,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.85186,
+          "lon": 2.805495,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.85223,
+        "lon": 2.80583,
+        "source": "OpenStreetMap w1446011525 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:barranc-de-biniaraix",
+      "slug": "barranc-de-biniaraix",
+      "name": "Barranc de Biniaraix",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11590,
+        "elevationGainMeters": 846,
+        "elevationLossMeters": 843,
+        "durationMinutes": 300,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "hiking",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.759279,
+          "lon": 2.756038,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.76012,
+        "lon": 2.74698,
+        "source": "OpenStreetMap n1742190775 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:puig-de-massanella",
+      "slug": "puig-de-massanella",
+      "name": "Puig de Massanella",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 11824,
+        "elevationGainMeters": 1055,
+        "elevationLossMeters": 1055,
+        "durationMinutes": 370,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 7950
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.802318,
+          "lon": 2.847681,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.80604,
+        "lon": 2.85295,
+        "source": "OpenStreetMap n26863660 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:puig-tomir",
+      "slug": "puig-tomir",
+      "name": "Puig Tomir",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8596,
+        "elevationGainMeters": 630,
+        "elevationLossMeters": 630,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 740
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.843176,
+          "lon": 2.925719,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.8432,
+        "lon": 2.92572,
+        "source": "OpenStreetMap n485230586 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:castell-d-alaro",
+      "slug": "castell-d-alaro",
+      "name": "Castell d'Alaró",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4641,
+        "elevationGainMeters": 270,
+        "elevationLossMeters": 265,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "hiking",
+        "viewpoint",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.735055,
+          "lon": 2.786822,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.7323,
+        "lon": 2.79359,
+        "source": "OpenStreetMap n1133652541 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cami-de-s-arxiduc",
+      "slug": "cami-de-s-arxiduc",
+      "name": "Camí de s'Arxiduc",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9753,
+        "elevationGainMeters": 744,
+        "elevationLossMeters": 744,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 2610
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.73254,
+          "lon": 2.630239,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.72996,
+        "lon": 2.63521,
+        "source": "OpenStreetMap n370611029 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:soller-deia",
+      "slug": "soller-deia",
+      "name": "Del Port de Sóller a Deià",
+      "routeType": "pointToPoint",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9360,
+        "elevationGainMeters": 447,
+        "elevationLossMeters": 387,
+        "durationMinutes": 185,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "village",
+        "hiking",
+        "viewpoint",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 860
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.747658,
+          "lon": 2.648588,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.74774,
+        "lon": 2.64834,
+        "source": "OpenStreetMap n25656129 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:la-trapa",
+      "slug": "la-trapa",
+      "name": "La Trapa",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7359,
+        "elevationGainMeters": 375,
+        "elevationLossMeters": 372,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "hiking",
+        "viewpoint",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 1260
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.602386,
+          "lon": 2.364279,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.60199,
+        "lon": 2.36343,
+        "source": "OpenStreetMap r2176716 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:sa-dragonera",
+      "slug": "sa-dragonera",
+      "name": "Sa Dragonera: Far de Tramuntana",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3900,
+        "elevationGainMeters": 105,
+        "elevationLossMeters": 104,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "road",
+            "value": 2470
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.598151,
+          "lon": 2.338237,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.59813,
+        "lon": 2.33811,
+        "source": "OpenStreetMap n631872798 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:peninsula-de-formentor",
+      "slug": "peninsula-de-formentor",
+      "name": "Camí vell del Far de Formentor",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2495,
+        "elevationGainMeters": 84,
+        "elevationLossMeters": 85,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.951584,
+          "lon": 3.18461,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.95161,
+        "lon": 3.18458,
+        "source": "OpenStreetMap w377354380 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:talaia-d-alcudia",
+      "slug": "talaia-d-alcudia",
+      "name": "Talaia d'Alcúdia",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4524,
+        "elevationGainMeters": 299,
+        "elevationLossMeters": 296,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.86604,
+          "lon": 3.173677,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.86607,
+        "lon": 3.17364,
+        "source": "OpenStreetMap n12512463372 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:s-albufera-de-mallorca",
+      "slug": "s-albufera-de-mallorca",
+      "name": "S'Albufera de Mallorca",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3302,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 7281274 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.807127,
+          "lon": 3.10017,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.80715,
+        "lon": 3.10018,
+        "source": "OpenStreetMap w606385772 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:parc-de-llevant",
+      "slug": "parc-de-llevant",
+      "name": "Parc de Llevant: Es Verger",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3625,
+        "elevationGainMeters": 126,
+        "elevationLossMeters": 124,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 15858664 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.741833,
+          "lon": 3.352705,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.74183,
+        "lon": 3.35271,
+        "source": "OpenStreetMap r15858664 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:parc-de-mondrago",
+      "slug": "parc-de-mondrago",
+      "name": "Parc natural de Mondragó",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 10965,
+        "elevationGainMeters": 160,
+        "elevationLossMeters": 157,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 280
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.341059,
+          "lon": 3.180251,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.34706,
+        "lon": 3.18609,
+        "source": "OpenStreetMap w27743297 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:es-trenc",
+      "slug": "es-trenc",
+      "name": "Platja des Trenc",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5696,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.338462,
+          "lon": 2.990412,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.33848,
+        "lon": 2.99048,
+        "source": "OpenStreetMap n9528397623 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:arxipelag-de-cabrera",
+      "slug": "arxipelag-de-cabrera",
+      "name": "Far de n'Ensiola, en Cabrera",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4250,
+        "elevationGainMeters": 99,
+        "elevationLossMeters": 96,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-mallorca"
+      ],
+      "primaryTerritoryId": "ES-IB-mallorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.134818,
+          "lon": 2.92728,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.13482,
+        "lon": 2.92728,
+        "source": "OpenStreetMap w38727741 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:macarella",
+      "slug": "macarella",
+      "name": "De Cala Galdana a Macarella",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6323,
+        "elevationGainMeters": 142,
+        "elevationLossMeters": 144,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 790
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.942062,
+          "lon": 3.935776,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.94215,
+        "lon": 3.93583,
+        "source": "OpenStreetMap w38354931 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:barranc-d-algendar",
+      "slug": "barranc-d-algendar",
+      "name": "Barranc d'Algendar",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2200,
+        "elevationGainMeters": 10,
+        "elevationLossMeters": 10,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, vías 150824162 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.960105,
+          "lon": 3.96201,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.9601,
+        "lon": 3.96201,
+        "source": "OpenStreetMap w150824162 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cala-pilar",
+      "slug": "cala-pilar",
+      "name": "Cala del Pilar",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4586,
+        "elevationGainMeters": 148,
+        "elevationLossMeters": 147,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "coast",
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.051839,
+          "lon": 3.975406,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.05063,
+        "lon": 3.97744,
+        "source": "OpenStreetMap n5206733007 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cap-de-cavalleria",
+      "slug": "cap-de-cavalleria",
+      "name": "Cap de Cavalleria",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6182,
+        "elevationGainMeters": 98,
+        "elevationLossMeters": 96,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 2060
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.0888,
+          "lon": 4.092256,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.08897,
+        "lon": 4.09229,
+        "source": "OpenStreetMap w74317241 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cap-de-favaritx",
+      "slug": "cap-de-favaritx",
+      "name": "Cap de Favàritx",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3535,
+        "elevationGainMeters": 60,
+        "elevationLossMeters": 59,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 1550
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.996639,
+          "lon": 4.266311,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.99716,
+        "lon": 4.26667,
+        "source": "OpenStreetMap w132369713 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:s-albufera-des-grau",
+      "slug": "s-albufera-des-grau",
+      "name": "S'Albufera des Grau",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2423,
+        "elevationGainMeters": 14,
+        "elevationLossMeters": 10,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "nature",
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 740
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.947689,
+          "lon": 4.26176,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.94633,
+        "lon": 4.25951,
+        "source": "OpenStreetMap n12451815672 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:monte-toro",
+      "slug": "monte-toro",
+      "name": "Monte Toro",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8848,
+        "elevationGainMeters": 303,
+        "elevationLossMeters": 301,
+        "durationMinutes": 150,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-menorca"
+      ],
+      "primaryTerritoryId": "ES-IB-menorca",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 5530
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.985041,
+          "lon": 4.113665,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.98511,
+        "lon": 4.11386,
+        "source": "OpenStreetMap w114020033 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:sa-talaia",
+      "slug": "sa-talaia",
+      "name": "Sa Talaia",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4678,
+        "elevationGainMeters": 258,
+        "elevationLossMeters": 258,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-eivissa"
+      ],
+      "primaryTerritoryId": "ES-IB-eivissa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.912326,
+          "lon": 1.275452,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.91321,
+        "lon": 1.27581,
+        "source": "OpenStreetMap n1249786706 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:es-vedra",
+      "slug": "es-vedra",
+      "name": "Torre des Savinar, frente a es Vedrà",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1267,
+        "elevationGainMeters": 68,
+        "elevationLossMeters": 65,
+        "durationMinutes": 25,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-eivissa"
+      ],
+      "primaryTerritoryId": "ES-IB-eivissa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, vías 15996461 15997108 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.874195,
+          "lon": 1.228415,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.87418,
+        "lon": 1.22837,
+        "source": "OpenStreetMap w507790845 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:ses-salines",
+      "slug": "ses-salines",
+      "name": "Torre de ses Portes, en ses Salines",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4203,
+        "elevationGainMeters": 6,
+        "elevationLossMeters": 5,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-eivissa"
+      ],
+      "primaryTerritoryId": "ES-IB-eivissa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.832279,
+          "lon": 1.405773,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.8322,
+        "lon": 1.40583,
+        "source": "OpenStreetMap w620648260 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:santa-agnes-de-corona",
+      "slug": "santa-agnes-de-corona",
+      "name": "Santa Agnès de Corona y ses Balandres",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3229,
+        "elevationGainMeters": 84,
+        "elevationLossMeters": 86,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-eivissa"
+      ],
+      "primaryTerritoryId": "ES-IB-eivissa",
+      "tags": [
+        "coast",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.044244,
+          "lon": 1.323664,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.04424,
+        "lon": 1.32366,
+        "source": "OpenStreetMap w26558236 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:riu-de-santa-eularia",
+      "slug": "riu-de-santa-eularia",
+      "name": "Riu de Santa Eulària",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3530,
+        "elevationGainMeters": 165,
+        "elevationLossMeters": 164,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-eivissa"
+      ],
+      "primaryTerritoryId": "ES-IB-eivissa",
+      "tags": [
+        "village",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 170
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.991865,
+          "lon": 1.527312,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.99186,
+        "lon": 1.52731,
+        "source": "OpenStreetMap w566223787 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:es-trucadors",
+      "slug": "es-trucadors",
+      "name": "Es Trucadors",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2860,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-formentera"
+      ],
+      "primaryTerritoryId": "ES-IB-formentera",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.766033,
+          "lon": 1.434673,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.76594,
+        "lon": 1.43484,
+        "source": "OpenStreetMap n3035725479 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cami-de-sa-pujada",
+      "slug": "cami-de-sa-pujada",
+      "name": "Camí de sa Pujada",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2872,
+        "elevationGainMeters": 82,
+        "elevationLossMeters": 81,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-formentera"
+      ],
+      "primaryTerritoryId": "ES-IB-formentera",
+      "tags": [
+        "hiking",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.6714,
+          "lon": 1.529609,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.6714,
+        "lon": 1.52961,
+        "source": "OpenStreetMap w75481283 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:cap-de-barbaria",
+      "slug": "cap-de-barbaria",
+      "name": "Cap de Barbaria",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3577,
+        "elevationGainMeters": 44,
+        "elevationLossMeters": 43,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-formentera"
+      ],
+      "primaryTerritoryId": "ES-IB-formentera",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.641244,
+          "lon": 1.388766,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.64052,
+        "lon": 1.3886,
+        "source": "OpenStreetMap n3097845578 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ib:estany-pudent",
+      "slug": "estany-pudent",
+      "name": "Estany Pudent",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 6200,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-IB",
+        "ES-IB-formentera"
+      ],
+      "primaryTerritoryId": "ES-IB-formentera",
+      "tags": [
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.712545,
+          "lon": 1.440535,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.71254,
+        "lon": 1.44053,
+        "source": "OpenStreetMap w41775988 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ib:torrent-de-pareis",
+      "tagline": "Dos paredes y una playa.",
+      "municipality": "Escorca",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/torrent-de-pareis-1.jpg",
+      "whyGo": "El torrente de Pareis atraviesa la sierra de Tramuntana y baja hasta el mar (Wikipedia). Desde sa Calobra se llega a su desembocadura por túneles en la roca (OpenStreetMap).",
+      "best": "Salir del túnel y ver la playa.",
+      "whatYouFind": [
+        "La desembocadura del torrente (Wikipedia)",
+        "Los túneles peatonales (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No remontes el cañón sin guía",
+        "En verano ve a primera hora",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el final más espectacular de Mallorca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/torrent-de-pareis-1.jpg",
+          "author": "Olaf Tausch",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torrent_de_Pareis_07a.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/torrent-de-pareis-2.jpg",
+          "author": "Vicenç Salvador Torres Guerola",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2.0._Serra_de_Tramuntana._Torrent_de_Pareis._(Escorca,_Mallorca).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Two walls and a beach.",
+          "zoneName": "Mallorca",
+          "whyGo": "The Torrent de Pareis cuts through the Serra de Tramuntana down to the sea (Wikipedia). From Sa Calobra you reach its mouth through tunnels in the rock (OpenStreetMap).",
+          "best": "Coming out of the tunnel and seeing the beach.",
+          "whatYouFind": [
+            "The mouth of the torrent (Wikipedia)",
+            "The pedestrian tunnels (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not go up the canyon without a guide",
+            "In summer go first thing",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the most spectacular finish in Mallorca.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:barranc-de-biniaraix",
+      "tagline": "Mil escalones de piedra.",
+      "municipality": "Sóller",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/barranc-de-biniaraix-1.jpg",
+      "whyGo": "El camino empedrado sube desde Biniaraix por el barranco, entre bancales, hasta el mirador d'en Xim Quesada (OpenStreetMap).",
+      "best": "Sóller a tus espaldas.",
+      "whatYouFind": [
+        "El camino empedrado (OpenStreetMap)",
+        "El mirador d'en Xim Quesada (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Mucha subida seguida",
+        "La piedra mojada resbala",
+        "Unas 5 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la Tramuntana construida a mano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/barranc-de-biniaraix-1.jpg",
+          "author": "Sarang",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biniaraix_80.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/barranc-de-biniaraix-2.jpg",
+          "author": "Txomin Martínez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranc_de_Biniaraix.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A thousand stone steps.",
+          "zoneName": "Mallorca",
+          "whyGo": "The cobbled path climbs from Biniaraix up the ravine, among terraces, to the Xim Quesada viewpoint (OpenStreetMap).",
+          "best": "Sóller behind you.",
+          "whatYouFind": [
+            "The cobbled path (OpenStreetMap)",
+            "The Xim Quesada viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A lot of continuous climbing",
+            "Wet stone is slippery",
+            "About 5 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the Tramuntana built by hand.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:puig-de-massanella",
+      "tagline": "La cima que se puede pisar.",
+      "municipality": "Escorca",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/puig-de-massanella-1.jpg",
+      "whyGo": "Con 1364 metros, el Massanella es la segunda montaña más alta de las Baleares (Wikipedia).",
+      "best": "Las dos costas desde la cumbre.",
+      "whatYouFind": [
+        "La cumbre (Wikipedia)",
+        "La sierra de Tramuntana (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Pasa por una finca privada que cobra el paso",
+        "No subas con niebla",
+        "Unas 6 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran cumbre de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/puig-de-massanella-1.jpg",
+          "author": "Rudolphu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puig_de_Massanella_zwei.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/puig-de-massanella-2.jpg",
+          "author": "Joan Gené",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escorca._Almallutx._Vista_del_puig_de_Massanella.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The summit you can stand on.",
+          "zoneName": "Mallorca",
+          "whyGo": "At 1,364 metres, Massanella is the second highest mountain in the Balearic Islands (Wikipedia).",
+          "best": "Both coasts from the summit.",
+          "whatYouFind": [
+            "The summit (Wikipedia)",
+            "The Serra de Tramuntana (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It crosses a private estate that charges for passage",
+            "Do not climb in fog",
+            "About 6 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the island's great summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:puig-tomir",
+      "tagline": "Roca y cadenas.",
+      "municipality": "Escorca",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/puig-tomir-1.jpg",
+      "whyGo": "El Tomir mide 1103 metros y está en el municipio de Escorca (Wikipedia).",
+      "best": "Las bahías del norte desde arriba.",
+      "whatYouFind": [
+        "La cumbre del Tomir (Wikipedia)",
+        "El encinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay pasos de roca en los que se usan las manos",
+        "No subas con la roca mojada",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una cumbre con aventura.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/puig-tomir-1.jpg",
+          "author": "Bibliopola",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puig_Tomir.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/puig-tomir-2.jpg",
+          "author": "Joan Gené",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pollen%C3%A7a._Cuculla_de_Fart%C3%A0ritx._Vista_del_Tomir.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Rock and chains.",
+          "zoneName": "Mallorca",
+          "whyGo": "Tomir is 1,103 metres high and lies in the municipality of Escorca (Wikipedia).",
+          "best": "The northern bays from above.",
+          "whatYouFind": [
+            "The summit of Tomir (Wikipedia)",
+            "The holm-oak wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There are rocky sections where you use your hands",
+            "Do not climb when the rock is wet",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a summit with adventure.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:castell-d-alaro",
+      "tagline": "Una fortaleza en la roca.",
+      "municipality": "Alaró",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/castell-d-alaro-1.jpg",
+      "whyGo": "El castillo de Alaró es bien de interés cultural desde 1931 y uno de los tres castillos roqueros de Mallorca (Wikipedia).",
+      "best": "Cruzar la puerta del castillo.",
+      "whatYouFind": [
+        "El castillo (Wikipedia)",
+        "La ermita y la hospedería (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Subida constante",
+        "Sin barandillas arriba",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por parecer imposible de conquistar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/castell-d-alaro-1.jpg",
+          "author": "killer_queen1",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castell_d%27Alaro_1.JPG"
+        },
+        {
+          "asset": "pack:es-ib/photos/castell-d-alaro-2.jpg",
+          "author": "killer_queen1",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castell_d%27Alaro_2.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A fortress on the rock.",
+          "zoneName": "Mallorca",
+          "whyGo": "Alaró castle has been a Site of Cultural Interest since 1931 and is one of the three rock castles of Mallorca (Wikipedia).",
+          "best": "Walking through the castle gate.",
+          "whatYouFind": [
+            "The castle (Wikipedia)",
+            "The hermitage and the hostel (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "A steady climb",
+            "No railings at the top",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it looks impossible to conquer.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cami-de-s-arxiduc",
+      "tagline": "Un camino colgado sobre el mar.",
+      "municipality": "Valldemossa",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/cami-de-s-arxiduc-1.jpg",
+      "whyGo": "El camino de s'Arxiduc recorre la cresta sobre Valldemossa (OpenStreetMap).",
+      "best": "El mar a un lado y la isla al otro.",
+      "whatYouFind": [
+        "El camino empedrado (OpenStreetMap)",
+        "Es Caragolí (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El control de acceso puede pedir reserva",
+        "No subas con viento fuerte",
+        "Unas 4 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el camino más bonito de la Tramuntana.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cami-de-s-arxiduc-1.jpg",
+          "author": "Joan Gené",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valldemossa._Cam%C3%AD_de_l%27Arxiduc._Puig_Caragol%C3%AD.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cami-de-s-arxiduc-2.jpg",
+          "author": "Ramessos",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caragoli03.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A path hanging above the sea.",
+          "zoneName": "Mallorca",
+          "whyGo": "The Archduke's Path follows the ridge above Valldemossa (OpenStreetMap).",
+          "best": "The sea on one side and the island on the other.",
+          "whatYouFind": [
+            "The cobbled path (OpenStreetMap)",
+            "Es Caragolí (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The access control may require a booking",
+            "Do not go up in strong wind",
+            "About 4 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most beautiful path in the Tramuntana.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:soller-deia",
+      "tagline": "De pueblo a pueblo entre olivos.",
+      "municipality": "Deià",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/soller-deia-1.jpg",
+      "whyGo": "Deià está en la sierra de Tramuntana y limita con Sóller y Valldemossa (Wikipedia). El camino sigue la Ruta de Pedra en Sec (OpenStreetMap).",
+      "best": "Entrar andando en Deià.",
+      "whatYouFind": [
+        "Los olivares en bancales (OpenStreetMap)",
+        "Deià (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Es de ida: vuelve en autobús",
+        "Lleva agua",
+        "Unas 3 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir mar, olivos y pueblo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/soller-deia-1.jpg",
+          "author": "GerritR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_einen_Teil_von_Dei%C3%A0,_Mallorca_II.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/soller-deia-2.jpg",
+          "author": "GerritR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landschaft_bei_Dei%C3%A0,_Mallorca_II.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From village to village among olive trees.",
+          "zoneName": "Mallorca",
+          "whyGo": "Deià lies in the Serra de Tramuntana and borders Sóller and Valldemossa (Wikipedia). The path follows the Dry Stone Route (OpenStreetMap).",
+          "best": "Walking into Deià.",
+          "whatYouFind": [
+            "The terraced olive groves (OpenStreetMap)",
+            "Deià (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is one way: come back by bus",
+            "Bring water",
+            "About 3 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking sea, olive trees and village.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:la-trapa",
+      "tagline": "Ruinas frente a una isla.",
+      "municipality": "Andratx",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/la-trapa-1.jpg",
+      "whyGo": "Desde Sant Elm se sube a las ruinas del antiguo monasterio de La Trapa (OpenStreetMap).",
+      "best": "Sa Dragonera enfrente.",
+      "whatYouFind": [
+        "La Trapa (OpenStreetMap)",
+        "La vista de sa Dragonera (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay algún paso de roca",
+        "Sin agua en el camino",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su mirador.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/la-trapa-1.jpg",
+          "author": "Antoni Sureda",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaTrapa.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/la-trapa-2.jpg",
+          "author": "Chixoy",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_de_Cala_en_Basset.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Ruins facing an island.",
+          "zoneName": "Mallorca",
+          "whyGo": "From Sant Elm you climb to the ruins of the old La Trapa monastery (OpenStreetMap).",
+          "best": "Sa Dragonera opposite.",
+          "whatYouFind": [
+            "La Trapa (OpenStreetMap)",
+            "The view of Sa Dragonera (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is the odd rocky section",
+            "No water on the way",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its viewpoint.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:sa-dragonera",
+      "tagline": "La isla de las lagartijas.",
+      "municipality": "Andratx",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/sa-dragonera-1.jpg",
+      "whyGo": "Sa Dragonera es una isla al oeste de Mallorca (Wikipedia). Desde el puerto se camina al Far de Tramuntana (OpenStreetMap).",
+      "best": "El faro con Mallorca detrás.",
+      "whatYouFind": [
+        "El Far de Tramuntana (OpenStreetMap)",
+        "Las lagartijas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Solo se llega en barco: mira los horarios",
+        "Los grupos de más de 10 personas necesitan autorización del parque",
+        "No hay bar ni tienda",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una isla entera para andar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/sa-dragonera-1.jpg",
+          "author": "Andrés Nieto Porras from Palma de Mallorca, España",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sa_Dragonera_(4337500771).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/sa-dragonera-2.jpg",
+          "author": "Ingo Mehling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallorca_-_Dragonera.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The island of the lizards.",
+          "zoneName": "Mallorca",
+          "whyGo": "Sa Dragonera is an island west of Mallorca (Wikipedia). From the harbour you walk to the Far de Tramuntana lighthouse (OpenStreetMap).",
+          "best": "The lighthouse with Mallorca behind.",
+          "whatYouFind": [
+            "The Far de Tramuntana (OpenStreetMap)",
+            "The lizards (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You can only get there by boat: check the timetable",
+            "Groups of more than 10 people need permission from the park",
+            "There is no bar or shop",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a whole island to walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:peninsula-de-formentor",
+      "tagline": "El camino antiguo del faro.",
+      "municipality": "Pollença",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/peninsula-de-formentor-1.jpg",
+      "whyGo": "El cabo de Formentor es el extremo más septentrional de Mallorca, con acantilados de hasta 300 metros (Wikipedia). El tramo sigue el camino viejo del faro (OpenStreetMap).",
+      "best": "Los acantilados desde el camino.",
+      "whatYouFind": [
+        "El camino viejo del faro (OpenStreetMap)",
+        "Los acantilados (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En verano la carretera se corta a los coches",
+        "Sin sombra",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ver Formentor sin coche.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/peninsula-de-formentor-1.jpg",
+          "author": "Thomas Wolf, www.foto-tw.de",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cap_Formentor_2015_(Zuschnitt).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/peninsula-de-formentor-2.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Far_de_Formentor_-_Majorca_-_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The old lighthouse path.",
+          "zoneName": "Mallorca",
+          "whyGo": "Cap de Formentor is the northernmost point of Mallorca, with cliffs up to 300 metres (Wikipedia). This stretch follows the old lighthouse path (OpenStreetMap).",
+          "best": "The cliffs from the path.",
+          "whatYouFind": [
+            "The old lighthouse path (OpenStreetMap)",
+            "The cliffs (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In summer the road is closed to cars",
+            "No shade",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for seeing Formentor without a car.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:talaia-d-alcudia",
+      "tagline": "La torre entre dos bahías.",
+      "municipality": "Alcúdia",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/talaia-d-alcudia-1.jpg",
+      "whyGo": "Desde la ermita de la Victòria se sube a la Talaia d'Alcúdia (OpenStreetMap).",
+      "best": "Las bahías de Pollença y Alcúdia a la vez.",
+      "whatYouFind": [
+        "La Talaia (OpenStreetMap)",
+        "La ermita de la Victòria (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El último tramo es de piedra",
+        "Sin sombra arriba",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar dos bahías con una subida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/talaia-d-alcudia-1.jpg",
+          "author": "Wasquewhat",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talaia_d%27Alcudia.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/talaia-d-alcudia-2.jpg",
+          "author": "Graeme Churchard",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talaia_d%27Alc%C3%BAdia_from_Campament_de_la_Vict%C3%B2ria,_Mallorca_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The tower between two bays.",
+          "zoneName": "Mallorca",
+          "whyGo": "From the Victòria hermitage you climb to the Talaia d'Alcúdia (OpenStreetMap).",
+          "best": "The bays of Pollença and Alcúdia at once.",
+          "whatYouFind": [
+            "The Talaia (OpenStreetMap)",
+            "The Victòria hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The last stretch is on stone",
+            "No shade at the top",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for giving two bays with one climb.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:s-albufera-de-mallorca",
+      "tagline": "Pasarelas entre cañas.",
+      "municipality": "Muro",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/s-albufera-de-mallorca-1.jpg",
+      "whyGo": "S'Albufera es la zona húmeda más extensa e importante de las Baleares (Wikipedia).",
+      "best": "Las aves desde el observatorio.",
+      "whatYouFind": [
+        "El humedal (Wikipedia)",
+        "El observatorio de aves (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El permiso de entrada es gratis: se pide en el centro de sa Roca",
+        "Lleva prismáticos",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser llana y llena de aves.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/s-albufera-de-mallorca-1.jpg",
+          "author": "Harald Süpfle",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%27Albufera_de_Mallorca_42_(HS).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/s-albufera-de-mallorca-2.jpg",
+          "author": "Olaf Tausch",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parc_natural_de_s%E2%80%99Albufera_de_Mallorca_10.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Boardwalks among the reeds.",
+          "zoneName": "Mallorca",
+          "whyGo": "S'Albufera is the largest and most important wetland in the Balearic Islands (Wikipedia).",
+          "best": "The birds from the hide.",
+          "whatYouFind": [
+            "The wetland (Wikipedia)",
+            "The bird hide (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The entry permit is free: ask for it at the sa Roca centre",
+            "Bring binoculars",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being flat and full of birds.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:parc-de-llevant",
+      "tagline": "La Mallorca vacía.",
+      "municipality": "Artà",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/parc-de-llevant-1.jpg",
+      "whyGo": "El sendero sube por la península de Llevant, en Artà, hasta Es Verger (OpenStreetMap).",
+      "best": "La bahía desde la ladera.",
+      "whatYouFind": [
+        "La sierra de Artà (OpenStreetMap)",
+        "El sendero señalizado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Lleva agua",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su silencio.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/parc-de-llevant-1.jpg",
+          "author": "Tsungam",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES-Arta_-_2025-05-27_-_Parc_natural_de_la_pen%C3%ADnsula_de_Llevant_(DSC_6159).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/parc-de-llevant-2.jpg",
+          "author": "Tsungam",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES-Arta_-_2025-05-27_-_Parc_natural_de_la_pen%C3%ADnsula_de_Llevant_(DSC_6167).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Empty Mallorca.",
+          "zoneName": "Mallorca",
+          "whyGo": "The trail climbs through the Llevant peninsula, in Artà, to Es Verger (OpenStreetMap).",
+          "best": "The bay from the hillside.",
+          "whatYouFind": [
+            "The Artà hills (OpenStreetMap)",
+            "The waymarked trail (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Bring water",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its silence.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:parc-de-mondrago",
+      "tagline": "Calas de agua clara.",
+      "municipality": "Santanyí",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/parc-de-mondrago-1.jpg",
+      "whyGo": "El camino recorre las calas del parque natural de Mondragó, en Santanyí (OpenStreetMap).",
+      "best": "Pasar de una cala a otra.",
+      "whatYouFind": [
+        "La cala Mondragó (OpenStreetMap)",
+        "Los acantilados bajos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano hay mucha gente",
+        "Lleva bañador",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir baño y paseo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/parc-de-mondrago-1.jpg",
+          "author": "Xxlstier",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_09.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/parc-de-mondrago-2.jpg",
+          "author": "Xxlstier",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Mondrag%C3%B3_06.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Clear-water coves.",
+          "zoneName": "Mallorca",
+          "whyGo": "The path runs along the coves of the Mondragó natural park, in Santanyí (OpenStreetMap).",
+          "best": "Going from one cove to the next.",
+          "whatYouFind": [
+            "Cala Mondragó (OpenStreetMap)",
+            "The low cliffs (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It gets crowded in summer",
+            "Bring a swimsuit",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining a swim and a walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:es-trenc",
+      "tagline": "La playa larga.",
+      "municipality": "Campos",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/es-trenc-1.jpg",
+      "whyGo": "Es Trenc es una playa protegida de Campos, junto a las salinas donde se cosecha flor de sal (Wikipedia).",
+      "best": "Andar descalzo por la orilla.",
+      "whatYouFind": [
+        "La playa (Wikipedia)",
+        "Las dunas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No pises las dunas",
+        "Sin sombra",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran playa virgen de Mallorca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/es-trenc-1.jpg",
+          "author": "Yaroslav Syubayev",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Trenc_Winter.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/es-trenc-2.jpg",
+          "author": "Malopez 21",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Trenc,_playa,_al_fondo_Sa_R%C3%A1pita.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The long beach.",
+          "zoneName": "Mallorca",
+          "whyGo": "Es Trenc is a protected beach in Campos, next to the salt pans where flor de sal is harvested (Wikipedia).",
+          "best": "Walking barefoot along the water's edge.",
+          "whatYouFind": [
+            "The beach (Wikipedia)",
+            "The dunes (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not walk on the dunes",
+            "No shade",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Mallorca's great unspoilt beach.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:arxipelag-de-cabrera",
+      "tagline": "Un parque nacional en el mar.",
+      "municipality": "Palma",
+      "zoneName": "Mallorca",
+      "image": "pack:es-ib/photos/arxipelag-de-cabrera-1.jpg",
+      "whyGo": "Cabrera es parque nacional marítimo-terrestre desde el 29 de abril de 1991 (Wikipedia). El camino lleva hacia el faro de n'Ensiola (OpenStreetMap).",
+      "best": "La isla entera desde el alto.",
+      "whatYouFind": [
+        "El puerto de Cabrera (OpenStreetMap)",
+        "El camino del faro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Solo se llega en barco: salen de Colònia de Sant Jordi. Con barco propio hace falta permiso",
+        "Pregunta en el puerto si el camino está abierto",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el viaje dentro del viaje.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/arxipelag-de-cabrera-1.jpg",
+          "author": "LANOEL",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archipi%C3%A9lago_de_Cabrera_-_Islas_Baleares_-Espa%C3%B1a._Vista_de_la_bah%C3%ADa_del_puerto_desde_la_torre_del_castillo_-_panoramio.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/arxipelag-de-cabrera-2.jpg",
+          "author": "Tommie Hansen from Stockholm, Sweden",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Isla_de_Cabrera_National_Park,_Mallorca_(Spain)_(23407630506).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A national park in the sea.",
+          "zoneName": "Mallorca",
+          "whyGo": "Cabrera has been a maritime-terrestrial national park since 29 April 1991 (Wikipedia). The path leads towards the n'Ensiola lighthouse (OpenStreetMap).",
+          "best": "The whole island from the high point.",
+          "whatYouFind": [
+            "Cabrera harbour (OpenStreetMap)",
+            "The lighthouse path (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You can only get there by boat: they leave from Colònia de Sant Jordi. With your own boat you need a permit",
+            "Ask at the harbour whether the path is open",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the trip within the trip.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:macarella",
+      "tagline": "Pinos y agua turquesa.",
+      "municipality": "Ferreries",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/macarella-1.jpg",
+      "whyGo": "La playa de Macarella está al oeste de Cala Galdana (Wikipedia). Se llega por el Camí de Cavalls (OpenStreetMap).",
+      "best": "Ver la cala desde arriba.",
+      "whatYouFind": [
+        "Cala Macarella (Wikipedia)",
+        "El Camí de Cavalls (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En verano no se llega en coche particular: hay autobús desde Ciutadella",
+        "Lleva agua y bañador",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cala que todos quieren conseguir.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/macarella-1.jpg",
+          "author": "Paul Stephenson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Macarella.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/macarella-2.jpg",
+          "author": "Markus Trienke",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_Macarella_(16418874921).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pines and turquoise water.",
+          "zoneName": "Menorca",
+          "whyGo": "Macarella beach lies west of Cala Galdana (Wikipedia). You reach it along the Camí de Cavalls (OpenStreetMap).",
+          "best": "Seeing the cove from above.",
+          "whatYouFind": [
+            "Cala Macarella (Wikipedia)",
+            "The Camí de Cavalls (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In summer you cannot get there by private car: there is a bus from Ciutadella",
+            "Bring water and swimwear",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the cove everyone wants to get.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:barranc-d-algendar",
+      "tagline": "La Menorca verde.",
+      "municipality": "Ferreries",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/barranc-d-algendar-1.jpg",
+      "whyGo": "El barranco de Algendar es el accidente geográfico más importante del sur de la isla (Wikipedia).",
+      "best": "El verde entre las paredes.",
+      "whatYouFind": [
+        "El barranco (Wikipedia)",
+        "El torrente (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Puede haber barro",
+        "Los laterales son fincas privadas",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sorprender: aquí hay sombra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/barranc-d-algendar-1.jpg",
+          "author": "Ben Salter from Wales",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranc_d%27Algendar_(37360839796).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/barranc-d-algendar-2.jpg",
+          "author": "Ben Salter from Wales",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranc_d%27Algendar_(23556070298).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Green Menorca.",
+          "zoneName": "Menorca",
+          "whyGo": "The Algendar ravine is the most important landform in the south of the island (Wikipedia).",
+          "best": "The green between the walls.",
+          "whatYouFind": [
+            "The ravine (Wikipedia)",
+            "The stream (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "There may be mud",
+            "The sides are private estates",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the surprise: there is shade here.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cala-pilar",
+      "tagline": "Arena roja al norte.",
+      "municipality": "Ciutadella de Menorca",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/cala-pilar-1.jpg",
+      "whyGo": "Cala Pilar es una playa virgen de la costa norte, sin acceso en coche (Wikipedia).",
+      "best": "La cala desde lo alto.",
+      "whatYouFind": [
+        "Cala Pilar (Wikipedia)",
+        "El encinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La vuelta es cuesta arriba",
+        "No te bañes con viento del norte",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque hay que llegar andando.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cala-pilar-1.jpg",
+          "author": "isol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_del_Pilar_-_Menorca_-_panoramio.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cala-pilar-2.jpg",
+          "author": "Nicolas Vigier",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_del_Pilar_-_50288160621.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Red sand in the north.",
+          "zoneName": "Menorca",
+          "whyGo": "Cala Pilar is an unspoilt beach on the north coast, with no car access (Wikipedia).",
+          "best": "The cove from above.",
+          "whatYouFind": [
+            "Cala Pilar (Wikipedia)",
+            "The holm-oak wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The way back is uphill",
+            "Do not swim when the wind is from the north",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because you have to walk there.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cap-de-cavalleria",
+      "tagline": "El final de Menorca.",
+      "municipality": "es Mercadal",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/cap-de-cavalleria-1.jpg",
+      "whyGo": "Es el punto más septentrional de la isla, con acantilados de más de 90 metros (Wikipedia).",
+      "best": "El faro al atardecer.",
+      "whatYouFind": [
+        "El faro (Wikipedia)",
+        "Los acantilados (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No te acerques al borde",
+        "Suele hacer mucho viento",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el norte del norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cap-de-cavalleria-1.jpg",
+          "author": "Nicolas Vigier",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Far_de_Cavalleria_-_00.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cap-de-cavalleria-2.jpg",
+          "author": "Amuntmenorca",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cavalleria_10-2-.10.04-14.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The end of Menorca.",
+          "zoneName": "Menorca",
+          "whyGo": "It is the northernmost point of the island, with cliffs over 90 metres high (Wikipedia).",
+          "best": "The lighthouse at sunset.",
+          "whatYouFind": [
+            "The lighthouse (Wikipedia)",
+            "The cliffs (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Keep away from the edge",
+            "It is usually very windy",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the north of the north.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cap-de-favaritx",
+      "tagline": "Pizarra negra y un faro a rayas.",
+      "municipality": "Maó",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/cap-de-favaritx-1.jpg",
+      "whyGo": "El faro de Favàritx forma parte del parque natural de s'Albufera des Grau (Wikipedia).",
+      "best": "El faro sobre la roca negra.",
+      "whatYouFind": [
+        "El faro (Wikipedia)",
+        "La roca negra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Cuidado con las olas en la roca",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por parecer otro planeta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cap-de-favaritx-1.jpg",
+          "author": "Ben Salter from Wales",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cap_de_Fav%C3%A0ritx_(36737930873).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cap-de-favaritx-2.jpg",
+          "author": "Isidre blanc",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CAP_DE_FAV%C3%80RITX_-_MENORCA_-_IB-245.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Black slate and a striped lighthouse.",
+          "zoneName": "Menorca",
+          "whyGo": "The Favàritx lighthouse is part of the s'Albufera des Grau natural park (Wikipedia).",
+          "best": "The lighthouse on the black rock.",
+          "whatYouFind": [
+            "The lighthouse (Wikipedia)",
+            "The black rock (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Beware of the waves on the rock",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it looks like another planet.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:s-albufera-des-grau",
+      "tagline": "El corazón de la reserva.",
+      "municipality": "Maó",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/s-albufera-des-grau-1.jpg",
+      "whyGo": "Desde es Grau el Camí de Cavalls recorre el parque natural hasta la cala Llimpa (OpenStreetMap).",
+      "best": "La laguna y el mar a la vez.",
+      "whatYouFind": [
+        "La albufera (OpenStreetMap)",
+        "La cala Llimpa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No salgas del camino: hay aves criando",
+        "Sin sombra en parte",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y tener laguna y mar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/s-albufera-des-grau-1.jpg",
+          "author": "Nicolas G. Mertens",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%27Albufera_des_Grau_(Parc_Natural_de)_002.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/s-albufera-des-grau-2.jpg",
+          "author": "Oliver201009",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nature_Parc_S%27Albufera_des_Grau.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The heart of the reserve.",
+          "zoneName": "Menorca",
+          "whyGo": "From Es Grau the Camí de Cavalls crosses the natural park to Cala Llimpa (OpenStreetMap).",
+          "best": "The lagoon and the sea at once.",
+          "whatYouFind": [
+            "The lagoon (OpenStreetMap)",
+            "Cala Llimpa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not leave the path: birds are nesting",
+            "No shade in parts",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and having lagoon and sea.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:monte-toro",
+      "tagline": "El techo de Menorca.",
+      "municipality": "es Mercadal",
+      "zoneName": "Menorca",
+      "image": "pack:es-ib/photos/monte-toro-1.jpg",
+      "whyGo": "El Toro es la montaña más alta de Menorca, con 358 metros (Wikipedia).",
+      "best": "Ver la isla entera.",
+      "whatYouFind": [
+        "El santuario (OpenStreetMap)",
+        "La cumbre (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La subida comparte carretera: ve por el borde",
+        "Sin sombra",
+        "Unas 2 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque desde arriba se entiende la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/monte-toro-1.jpg",
+          "author": "No machine-readable author provided. Gabriel Vidal assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Toro.JPG"
+        },
+        {
+          "asset": "pack:es-ib/photos/monte-toro-2.jpg",
+          "author": "Luc.T from Buggenhout, België",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mare_de_Deu_del_Toro_Sanctuary,_Menorca_(24892174791).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of Menorca.",
+          "zoneName": "Menorca",
+          "whyGo": "El Toro is the highest mountain in Menorca, at 358 metres (Wikipedia).",
+          "best": "Seeing the whole island.",
+          "whatYouFind": [
+            "The sanctuary (OpenStreetMap)",
+            "The summit (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The climb shares the road: keep to the edge",
+            "No shade",
+            "About 2 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because from the top the island makes sense.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:sa-talaia",
+      "tagline": "Lo más alto de Ibiza.",
+      "municipality": "Sant Josep de sa Talaia",
+      "zoneName": "Eivissa",
+      "image": "pack:es-ib/photos/sa-talaia-1.jpg",
+      "whyGo": "Sa Talaia es el monte más alto de la isla, con 475 metros (Wikipedia). Se sube andando desde Sant Josep (OpenStreetMap).",
+      "best": "Formentera en el horizonte.",
+      "whatYouFind": [
+        "La cumbre (Wikipedia)",
+        "El pinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Terreno de piedra suelta",
+        "Lleva agua",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el techo de Ibiza.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/sa-talaia-1.jpg",
+          "author": "Joan Gené",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sant_Josep_de_sa_Talaia._Talaiassa._Vistes_(3).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/sa-talaia-2.jpg",
+          "author": "Joan Gené",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sant_Josep_de_sa_Talaia._Talaiassa._Vistes_(2).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The highest point of Ibiza.",
+          "zoneName": "Eivissa",
+          "whyGo": "Sa Talaia is the highest hill on the island, at 475 metres (Wikipedia). You climb it on foot from Sant Josep (OpenStreetMap).",
+          "best": "Formentera on the horizon.",
+          "whatYouFind": [
+            "The summit (Wikipedia)",
+            "The pine wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Loose stony ground",
+            "Bring water",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the roof of Ibiza.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:es-vedra",
+      "tagline": "Paso a la torre prohibido por los dueños desde 2025.",
+      "municipality": "Sant Josep de sa Talaia",
+      "zoneName": "Eivissa",
+      "image": "pack:es-ib/photos/es-vedra-1.jpg",
+      "whyGo": "Es Vedrà es un islote protegido como reserva natural (Wikipedia). El camino llega a la torre des Savinar, justo enfrente (OpenStreetMap).",
+      "best": "Es Vedrà, que también se ve desde la playa de Cala d'Hort.",
+      "whatYouFind": [
+        "La torre des Savinar (OpenStreetMap)",
+        "Es Vedrà (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No vayas a la torre ahora: los dueños de las fincas prohíben el paso desde febrero de 2025. Pregunta en Sant Josep si ha cambiado",
+        "Los aparcamientos de la zona han estado cerrados y se multa por dejar el coche en el arcén",
+        "No te acerques al borde",
+        "Unos 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la foto de Ibiza.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/es-vedra-1.jpg",
+          "author": "David Holderbach",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Vedr%C3%A0,_Ibiza_(31239358684).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/es-vedra-2.jpg",
+          "author": "Vicenç Salvador Torres Guerola",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1._Es_Vedr%C3%A0_(vessant_migjorn_-_Eivissa).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Access to the tower banned by the landowners since 2025.",
+          "zoneName": "Eivissa",
+          "whyGo": "Es Vedrà is an islet protected as a nature reserve (Wikipedia). The path reaches the Torre des Savinar, right opposite (OpenStreetMap).",
+          "best": "Es Vedrà, which you can also see from Cala d'Hort beach.",
+          "whatYouFind": [
+            "The Torre des Savinar (OpenStreetMap)",
+            "Es Vedrà (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Do not go to the tower now: the landowners have banned access since February 2025. Ask in Sant Josep whether this has changed",
+            "The car parks in the area have been closed and cars left on the verge are fined",
+            "Keep away from the edge",
+            "About 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the photo of Ibiza.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:ses-salines",
+      "tagline": "Una torre entre dos playas.",
+      "municipality": "Sant Josep de sa Talaia",
+      "zoneName": "Eivissa",
+      "image": "pack:es-ib/photos/ses-salines-1.jpg",
+      "whyGo": "El camino va por la costa de ses Salines hasta la torre de ses Portes (OpenStreetMap).",
+      "best": "Formentera desde la torre.",
+      "whatYouFind": [
+        "La torre de ses Portes (OpenStreetMap)",
+        "Las playas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "No pises las dunas",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la Ibiza tranquila.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/ses-salines-1.jpg",
+          "author": "Zavijavah",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibiza_playa_de_ses_salines_2333.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/ses-salines-2.jpg",
+          "author": "Lesbardd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SesSalines07LB.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A tower between two beaches.",
+          "zoneName": "Eivissa",
+          "whyGo": "The path follows the Ses Salines coast to the Torre de ses Portes (OpenStreetMap).",
+          "best": "Formentera from the tower.",
+          "whatYouFind": [
+            "The Torre de ses Portes (OpenStreetMap)",
+            "The beaches (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Do not walk on the dunes",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being quiet Ibiza.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:santa-agnes-de-corona",
+      "tagline": "Almendros y acantilados.",
+      "municipality": "Sant Antoni de Portmany",
+      "zoneName": "Eivissa",
+      "image": "pack:es-ib/photos/santa-agnes-de-corona-1.jpg",
+      "whyGo": "Santa Agnès de Corona es un pueblo pequeño del municipio de Sant Antoni (Wikipedia). El camino sale hacia los acantilados de ses Balandres (OpenStreetMap).",
+      "best": "El mar apareciendo de golpe.",
+      "whatYouFind": [
+        "El pla de Corona (OpenStreetMap)",
+        "Los acantilados (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No bajes al mar por las rocas",
+        "No te acerques al borde",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por los almendros en flor de enero y febrero.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/santa-agnes-de-corona-1.jpg",
+          "author": "Joan Gené",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Agn%C3%A8s_de_Corona._Esgl%C3%A9sia._Exterior.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/santa-agnes-de-corona-2.jpg",
+          "author": "JanManu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KircheSantAgnes.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Almond trees and cliffs.",
+          "zoneName": "Eivissa",
+          "whyGo": "Santa Agnès de Corona is a small village in the municipality of Sant Antoni (Wikipedia). The path heads out to the Ses Balandres cliffs (OpenStreetMap).",
+          "best": "The sea appearing all of a sudden.",
+          "whatYouFind": [
+            "The Pla de Corona (OpenStreetMap)",
+            "The cliffs (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not climb down to the sea over the rocks",
+            "Keep away from the edge",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the almond blossom in January and February.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:riu-de-santa-eularia",
+      "tagline": "El río de Ibiza.",
+      "municipality": "Santa Eulària des Riu",
+      "zoneName": "Eivissa",
+      "image": "pack:es-ib/photos/riu-de-santa-eularia-1.jpg",
+      "whyGo": "El río de Santa Eulària recorre el norte de la isla (Wikipedia). El paseo sigue su cauce y sube al Puig de Missa (OpenStreetMap).",
+      "best": "El pueblo desde lo alto.",
+      "whatYouFind": [
+        "El río (Wikipedia)",
+        "El Puig de Missa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El cauce puede ir seco",
+        "Hay cuestas al final",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruta más fácil con niños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/riu-de-santa-eularia-1.jpg",
+          "author": "Josi",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Riu_de_Santa_Eul%C3%A0ria.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/riu-de-santa-eularia-2.jpg",
+          "author": "Gerda Arendt",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entranca_to_Santa_Eul%C3%A0ria_des_Riu,_Ibiza.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The river of Ibiza.",
+          "zoneName": "Eivissa",
+          "whyGo": "The Santa Eulària river runs through the north of the island (Wikipedia). The walk follows its bed and climbs the Puig de Missa (OpenStreetMap).",
+          "best": "The town from the top.",
+          "whatYouFind": [
+            "The river (Wikipedia)",
+            "The Puig de Missa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The riverbed may be dry",
+            "There are slopes at the end",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the easiest route with children.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:es-trucadors",
+      "tagline": "La última arena de Formentera.",
+      "municipality": "Formentera",
+      "zoneName": "Formentera",
+      "image": "pack:es-ib/photos/es-trucadors-1.jpg",
+      "whyGo": "Ses Illetes está en la punta de es Trucadors, dentro del parque natural de ses Salines (Wikipedia).",
+      "best": "Mar a los dos lados.",
+      "whatYouFind": [
+        "La playa de ses Illetes (Wikipedia)",
+        "La punta de es Trucadors (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En temporada los coches y motos pagan para entrar; a pie y en bici es gratis",
+        "No cruces a nado a s'Espalmador",
+        "Sin sombra",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una playa que se acaba en punta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/es-trucadors-1.jpg",
+          "author": "MrPepanos",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formentera_-_Platja_De_Ses_Illetes_-_panoramio_(1).jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/es-trucadors-2.jpg",
+          "author": "MrPepanos",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formentera_-_Platja_De_Ses_Illetes_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The last sand of Formentera.",
+          "zoneName": "Formentera",
+          "whyGo": "Ses Illetes lies at the tip of Es Trucadors, inside the Ses Salines natural park (Wikipedia).",
+          "best": "Sea on both sides.",
+          "whatYouFind": [
+            "Ses Illetes beach (Wikipedia)",
+            "The tip of Es Trucadors (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In season cars and motorbikes pay to get in; walking and cycling are free",
+            "Do not swim across to s'Espalmador",
+            "No shade",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a beach that ends in a point.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cami-de-sa-pujada",
+      "tagline": "El camino antiguo de La Mola.",
+      "municipality": "Formentera",
+      "zoneName": "Formentera",
+      "image": "pack:es-ib/photos/cami-de-sa-pujada-1.jpg",
+      "whyGo": "El camino de sa Pujada sube desde es Caló hacia La Mola por un empedrado antiguo (OpenStreetMap).",
+      "best": "La isla estrecha vista desde arriba.",
+      "whatYouFind": [
+        "El empedrado (OpenStreetMap)",
+        "Es Caló (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Corta pero con subida",
+        "Con sol fuerte, a primera hora",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la mejor vista de Formentera.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cami-de-sa-pujada-1.jpg",
+          "author": "Einhornzüchter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Cal%C3%B3_de_Sant_Agust%C3%AD,_Formentera,_im_Oktober_2021.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cami-de-sa-pujada-2.jpg",
+          "author": "Chixoy",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sargantana_cam%C3%AD_de_sa_pujada_1.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The old path to La Mola.",
+          "zoneName": "Formentera",
+          "whyGo": "The Sa Pujada path climbs from Es Caló towards La Mola along old paving (OpenStreetMap).",
+          "best": "The narrow island seen from above.",
+          "whatYouFind": [
+            "The old paving (OpenStreetMap)",
+            "Es Caló (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Short but with a climb",
+            "In strong sun, go first thing",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the best view of Formentera.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:cap-de-barbaria",
+      "tagline": "Un faro en la nada.",
+      "municipality": "Formentera",
+      "zoneName": "Formentera",
+      "image": "pack:es-ib/photos/cap-de-barbaria-1.jpg",
+      "whyGo": "Una carretera estrecha y vacía llega al faro del cap de Barbaria (OpenStreetMap).",
+      "best": "La silueta del faro.",
+      "whatYouFind": [
+        "El faro (OpenStreetMap)",
+        "El cabo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te acerques al borde",
+        "Sin sombra",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el final más limpio de las islas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/cap-de-barbaria-1.jpg",
+          "author": "Beni Marull",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cap_de_Barbaria,_Formentera_06.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/cap-de-barbaria-2.jpg",
+          "author": "Beni Marull",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cap_de_Barbaria,_Formentera_07.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A lighthouse in the middle of nowhere.",
+          "zoneName": "Formentera",
+          "whyGo": "A narrow, empty road leads to the Cap de Barbaria lighthouse (OpenStreetMap).",
+          "best": "The lighthouse's silhouette.",
+          "whatYouFind": [
+            "The lighthouse (OpenStreetMap)",
+            "The cape (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Keep away from the edge",
+            "No shade",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the cleanest ending in the islands.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ib:estany-pudent",
+      "tagline": "Vuelta al agua quieta.",
+      "municipality": "Formentera",
+      "zoneName": "Formentera",
+      "image": "pack:es-ib/photos/estany-pudent-1.jpg",
+      "whyGo": "El Estany Pudent es una laguna de 3,5 km² incluida en el parque natural de ses Salines (Wikipedia).",
+      "best": "Los flamencos, si hay suerte.",
+      "whatYouFind": [
+        "La laguna (Wikipedia)",
+        "La Savina (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Lleva prismáticos",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser llana y cercana al puerto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ib/photos/estany-pudent-1.jpg",
+          "author": "Formesar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estany_Pudent_Formentera,_invierno.jpg"
+        },
+        {
+          "asset": "pack:es-ib/photos/estany-pudent-2.jpg",
+          "author": "Zavijavah",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estany_pudent2397.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Around the still water.",
+          "zoneName": "Formentera",
+          "whyGo": "The Estany Pudent is a 3.5 km² lagoon within the Ses Salines natural park (Wikipedia).",
+          "best": "The flamingos, if you are lucky.",
+          "whatYouFind": [
+            "The lagoon (Wikipedia)",
+            "La Savina (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Bring binoculars",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being flat and close to the port.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ib:descubre",
+      "name": "Descubre Illes Balears",
+      "tagline": "Cuatro islas a pie",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-IB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-IB"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ib:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ib:primera"
+        },
+        {
+          "id": "ms:es-ib:todas",
+          "threshold": 25,
+          "title": "Illes Balears, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ib:todas",
+          "rewardPayload": {
+            "emblem": "ib-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Balearic Islands",
+          "tagline": "Four islands on foot",
+          "milestones": {
+            "ms:es-ib:primera": "First stamp",
+            "ms:es-ib:todas": "The Balearic Islands, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ib:zonas",
+      "name": "Las zonas de Illes Balears",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-IB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-IB"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 4,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Balearic Islands",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ib:tramuntana",
+      "name": "Serra de Tramuntana",
+      "tagline": "Las cumbres de piedra en seco",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-IB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Serra de Tramuntana",
+          "tagline": "The dry-stone summits",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ib:calas",
+      "name": "Calas sin carretera",
+      "tagline": "A las que se llega andando",
+      "icon": "🏖",
+      "scope": {
+        "territoryId": "ES-IB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 10,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Coves without a road",
+          "tagline": "The ones you reach on foot",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ib:faros",
+      "name": "Miradores y faros",
+      "tagline": "El final de cada isla",
+      "icon": "🗼",
+      "scope": {
+        "territoryId": "ES-IB",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 9,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Viewpoints and lighthouses",
+          "tagline": "The end of each island",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

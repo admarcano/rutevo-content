@@ -1,0 +1,5463 @@
+{
+  "contentVersion": 16,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CN",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Canarias",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CN-tenerife",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "Tenerife",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-CN-gran-canaria",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "Gran Canaria",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-CN-lanzarote-y-la-graciosa",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "Lanzarote y La Graciosa",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    },
+    {
+      "id": "ES-CN-fuerteventura",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "Fuerteventura",
+      "shortName": null,
+      "sortOrder": 3,
+      "published": true
+    },
+    {
+      "id": "ES-CN-la-palma",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "La Palma",
+      "shortName": null,
+      "sortOrder": 4,
+      "published": true
+    },
+    {
+      "id": "ES-CN-la-gomera",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "La Gomera",
+      "shortName": null,
+      "sortOrder": 5,
+      "published": true
+    },
+    {
+      "id": "ES-CN-el-hierro",
+      "parentId": "ES-CN",
+      "level": "zone",
+      "name": "El Hierro",
+      "shortName": null,
+      "sortOrder": 6,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-cn:teide-montana-blanca",
+      "slug": "teide-montana-blanca",
+      "name": "Teide: Montaña Blanca y La Rambleta",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 16468,
+        "elevationGainMeters": 1184,
+        "elevationLossMeters": 1184,
+        "durationMinutes": 405,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 3533
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 416827 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.273702,
+          "lon": -16.638892,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.27369,
+        "lon": -16.63898,
+        "source": "OpenStreetMap n8903610875 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:roques-de-garcia",
+      "slug": "roques-de-garcia",
+      "name": "Roques de García",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3609,
+        "elevationGainMeters": 158,
+        "elevationLossMeters": 160,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "altitude",
+            "value": 2182
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 163337 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.231719,
+          "lon": -16.6409,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.2247,
+        "lon": -16.63181,
+        "source": "OpenStreetMap n2062509919 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:montana-de-guajara",
+      "slug": "montana-de-guajara",
+      "name": "Montaña de Guajara",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7493,
+        "elevationGainMeters": 601,
+        "elevationLossMeters": 602,
+        "durationMinutes": 210,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 1640
+          },
+          {
+            "kind": "altitude",
+            "value": 2712
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.216946,
+          "lon": -16.611961,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.21699,
+        "lon": -16.61229,
+        "source": "OpenStreetMap n296391176 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:chinyero",
+      "slug": "chinyero",
+      "name": "Volcán Chinyero",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3285,
+        "elevationGainMeters": 108,
+        "elevationLossMeters": 103,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "mountain",
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.294347,
+          "lon": -16.752374,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.29435,
+        "lon": -16.75237,
+        "source": "OpenStreetMap w42807785 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:paisaje-lunar",
+      "slug": "paisaje-lunar",
+      "name": "Paisaje Lunar de Vilaflor",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13124,
+        "elevationGainMeters": 697,
+        "elevationLossMeters": 697,
+        "durationMinutes": 280,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "forest",
+        "nature",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1965
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 1589537 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.190189,
+          "lon": -16.605313,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.19097,
+        "lon": -16.60393,
+        "source": "OpenStreetMap w334188614 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:sendero-de-los-sentidos",
+      "slug": "sendero-de-los-sentidos",
+      "name": "Cruz del Carmen y los sentidos",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1183,
+        "elevationGainMeters": 74,
+        "elevationLossMeters": 77,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "forest",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.526591,
+          "lon": -16.280423,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.52659,
+        "lon": -16.28042,
+        "source": "OpenStreetMap w79091558 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:chinamada",
+      "slug": "chinamada",
+      "name": "De Las Carboneras a Chinamada",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5594,
+        "elevationGainMeters": 237,
+        "elevationLossMeters": 237,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "village",
+        "hiking",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.561866,
+          "lon": -16.291178,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.56194,
+        "lon": -16.29115,
+        "source": "OpenStreetMap n301437192 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:barranco-de-masca",
+      "slug": "barranco-de-masca",
+      "name": "Barranco de Masca",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4366,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 539,
+        "durationMinutes": 115,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "nature",
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 4160
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-28"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.289189,
+          "lon": -16.862132,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.28919,
+        "lon": -16.86213,
+        "source": "OpenStreetMap w201042333 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:barranco-del-infierno",
+      "slug": "barranco-del-infierno",
+      "name": "Barranco del Infierno",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6284,
+        "elevationGainMeters": 259,
+        "elevationLossMeters": 260,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-tenerife"
+      ],
+      "primaryTerritoryId": "ES-CN-tenerife",
+      "tags": [
+        "waterfall",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18668037 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.136763,
+          "lon": -16.70219,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.13676,
+        "lon": -16.70219,
+        "source": "OpenStreetMap r18668037 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:roque-nublo",
+      "slug": "roque-nublo",
+      "name": "Roque Nublo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3076,
+        "elevationGainMeters": 174,
+        "elevationLossMeters": 171,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 120
+          },
+          {
+            "kind": "altitude",
+            "value": 1752
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.970722,
+          "lon": -15.612734,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.97082,
+        "lon": -15.6126,
+        "source": "OpenStreetMap n303985477 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:pinar-de-tamadaba",
+      "slug": "pinar-de-tamadaba",
+      "name": "Pinar de Tamadaba",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4016,
+        "elevationGainMeters": 260,
+        "elevationLossMeters": 260,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "forest",
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.048073,
+          "lon": -15.689094,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.04947,
+        "lon": -15.68771,
+        "source": "OpenStreetMap n948806770 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:los-tilos-de-moya",
+      "slug": "los-tilos-de-moya",
+      "name": "Los Tilos de Moya",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3642,
+        "elevationGainMeters": 98,
+        "elevationLossMeters": 94,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 17720286 · 1 hueco unido por la red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.087788,
+          "lon": -15.592881,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.09451,
+        "lon": -15.59484,
+        "source": "OpenStreetMap n1441042106 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:barranco-de-azuaje",
+      "slug": "barranco-de-azuaje",
+      "name": "Barranco de Azuaje",
+      "routeType": "pointToPoint",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3404,
+        "elevationGainMeters": 177,
+        "elevationLossMeters": 224,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "nature",
+        "waterfall",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 830
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 17437426 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.105783,
+          "lon": -15.564344,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.09867,
+        "lon": -15.57071,
+        "source": "OpenStreetMap w193802020 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:caldera-de-bandama",
+      "slug": "caldera-de-bandama",
+      "name": "Caldera de Bandama",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2235,
+        "elevationGainMeters": 181,
+        "elevationLossMeters": 184,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.031691,
+          "lon": -15.454509,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.0321,
+        "lon": -15.45447,
+        "source": "OpenStreetMap n5955125644 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:dunas-de-maspalomas",
+      "slug": "dunas-de-maspalomas",
+      "name": "Dunas de Maspalomas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5863,
+        "elevationGainMeters": 21,
+        "elevationLossMeters": 23,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-gran-canaria"
+      ],
+      "primaryTerritoryId": "ES-CN-gran-canaria",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "tidal"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.735101,
+          "lon": -15.59885,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.73519,
+        "lon": -15.59892,
+        "source": "OpenStreetMap w60043460 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:caldera-blanca",
+      "slug": "caldera-blanca",
+      "name": "Caldera Blanca",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9848,
+        "elevationGainMeters": 350,
+        "elevationLossMeters": 354,
+        "durationMinutes": 190,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-lanzarote-y-la-graciosa"
+      ],
+      "primaryTerritoryId": "ES-CN-lanzarote-y-la-graciosa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 542364 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 29.03758,
+          "lon": -13.735737,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 29.03441,
+        "lon": -13.73175,
+        "source": "OpenStreetMap n948783994 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:risco-de-famara",
+      "slug": "risco-de-famara",
+      "name": "Risco de Famara",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3717,
+        "elevationGainMeters": 142,
+        "elevationLossMeters": 146,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-lanzarote-y-la-graciosa"
+      ],
+      "primaryTerritoryId": "ES-CN-lanzarote-y-la-graciosa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 9730103 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 29.092332,
+          "lon": -13.537382,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 29.09233,
+        "lon": -13.53738,
+        "source": "OpenStreetMap r9730103 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:volcan-de-la-corona",
+      "slug": "volcan-de-la-corona",
+      "name": "Volcán de La Corona",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3627,
+        "elevationGainMeters": 131,
+        "elevationLossMeters": 134,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-lanzarote-y-la-graciosa"
+      ],
+      "primaryTerritoryId": "ES-CN-lanzarote-y-la-graciosa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 290
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 29.185584,
+          "lon": -13.481633,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 29.18539,
+        "lon": -13.48287,
+        "source": "OpenStreetMap n11956196838 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:papagayo",
+      "slug": "papagayo",
+      "name": "Playas de Papagayo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3327,
+        "elevationGainMeters": 87,
+        "elevationLossMeters": 89,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-lanzarote-y-la-graciosa"
+      ],
+      "primaryTerritoryId": "ES-CN-lanzarote-y-la-graciosa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.842886,
+          "lon": -13.788157,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.84246,
+        "lon": -13.78829,
+        "source": "OpenStreetMap w27308511 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:la-graciosa",
+      "slug": "la-graciosa",
+      "name": "La Graciosa: playa de La Cocina",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7125,
+        "elevationGainMeters": 45,
+        "elevationLossMeters": 45,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-lanzarote-y-la-graciosa"
+      ],
+      "primaryTerritoryId": "ES-CN-lanzarote-y-la-graciosa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 19043635 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 29.220381,
+          "lon": -13.536704,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 29.22066,
+        "lon": -13.53697,
+        "source": "OpenStreetMap w156819635 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:calderon-hondo",
+      "slug": "calderon-hondo",
+      "name": "Calderón Hondo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5119,
+        "elevationGainMeters": 110,
+        "elevationLossMeters": 107,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-fuerteventura"
+      ],
+      "primaryTerritoryId": "ES-CN-fuerteventura",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 4243063 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.703193,
+          "lon": -13.914729,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.70319,
+        "lon": -13.91473,
+        "source": "OpenStreetMap r4243063 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:isla-de-lobos",
+      "slug": "isla-de-lobos",
+      "name": "Isla de Lobos: faro de Martiño",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7444,
+        "elevationGainMeters": 72,
+        "elevationLossMeters": 72,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-fuerteventura"
+      ],
+      "primaryTerritoryId": "ES-CN-fuerteventura",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.764893,
+          "lon": -13.814834,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.76489,
+        "lon": -13.81486,
+        "source": "OpenStreetMap r16740349 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:barranco-de-las-penitas",
+      "slug": "barranco-de-las-penitas",
+      "name": "Barranco de las Peñitas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3718,
+        "elevationGainMeters": 68,
+        "elevationLossMeters": 73,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-fuerteventura"
+      ],
+      "primaryTerritoryId": "ES-CN-fuerteventura",
+      "tags": [
+        "nature",
+        "hiking",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 180
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.388783,
+          "lon": -14.102888,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.38881,
+        "lon": -14.10289,
+        "source": "OpenStreetMap w196857141 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:cofete",
+      "slug": "cofete",
+      "name": "Gran Valle y Cofete",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 12891,
+        "elevationGainMeters": 586,
+        "elevationLossMeters": 583,
+        "durationMinutes": 270,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-fuerteventura"
+      ],
+      "primaryTerritoryId": "ES-CN-fuerteventura",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 4243264 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.102981,
+          "lon": -14.388131,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.10231,
+        "lon": -14.38882,
+        "source": "OpenStreetMap n29021962 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:ajuy",
+      "slug": "ajuy",
+      "name": "Cuevas de Ajuy",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1623,
+        "elevationGainMeters": 26,
+        "elevationLossMeters": 29,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-fuerteventura"
+      ],
+      "primaryTerritoryId": "ES-CN-fuerteventura",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.403407,
+          "lon": -14.15599,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.40342,
+        "lon": -14.15595,
+        "source": "OpenStreetMap n319804504 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:caldera-de-taburiente",
+      "slug": "caldera-de-taburiente",
+      "name": "Caldera de Taburiente",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11042,
+        "elevationGainMeters": 433,
+        "elevationLossMeters": 433,
+        "durationMinutes": 220,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-palma"
+      ],
+      "primaryTerritoryId": "ES-CN-la-palma",
+      "tags": [
+        "mountain",
+        "forest",
+        "nature",
+        "waterfall"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 100
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.724684,
+          "lon": -17.874297,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.7246,
+        "lon": -17.87457,
+        "source": "OpenStreetMap w653762028 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:marcos-y-cordero",
+      "slug": "marcos-y-cordero",
+      "name": "Nacientes de Marcos y Cordero",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8876,
+        "elevationGainMeters": 427,
+        "elevationLossMeters": 426,
+        "durationMinutes": 200,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-palma"
+      ],
+      "primaryTerritoryId": "ES-CN-la-palma",
+      "tags": [
+        "forest",
+        "waterfall",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 2280
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.762203,
+          "lon": -17.830613,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.76271,
+        "lon": -17.83096,
+        "source": "OpenStreetMap n347670134 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:cubo-de-la-galga",
+      "slug": "cubo-de-la-galga",
+      "name": "Cubo de La Galga",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2567,
+        "elevationGainMeters": 174,
+        "elevationLossMeters": 173,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-palma"
+      ],
+      "primaryTerritoryId": "ES-CN-la-palma",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.756188,
+          "lon": -17.781701,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.75618,
+        "lon": -17.7817,
+        "source": "OpenStreetMap n10766118812 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:roque-de-los-muchachos",
+      "slug": "roque-de-los-muchachos",
+      "name": "Del Mirador de los Andenes al Roque de los Muchachos",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5983,
+        "elevationGainMeters": 383,
+        "elevationLossMeters": 378,
+        "durationMinutes": 140,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-palma"
+      ],
+      "primaryTerritoryId": "ES-CN-la-palma",
+      "tags": [
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 2424
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.754417,
+          "lon": -17.885089,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.75423,
+        "lon": -17.88489,
+        "source": "OpenStreetMap n29011809 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:volcan-de-teneguia",
+      "slug": "volcan-de-teneguia",
+      "name": "Volcán de Teneguía",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6821,
+        "elevationGainMeters": 366,
+        "elevationLossMeters": 369,
+        "durationMinutes": 145,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-palma"
+      ],
+      "primaryTerritoryId": "ES-CN-la-palma",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.472531,
+          "lon": -17.853612,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.4718,
+        "lon": -17.8519,
+        "source": "OpenStreetMap n12392345887 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:bosque-del-cedro",
+      "slug": "bosque-del-cedro",
+      "name": "Bosque del Cedro",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5249,
+        "elevationGainMeters": 19,
+        "elevationLossMeters": 548,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-gomera"
+      ],
+      "primaryTerritoryId": "ES-CN-la-gomera",
+      "tags": [
+        "forest",
+        "nature",
+        "waterfall"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 2270
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.136076,
+          "lon": -17.2141,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.13608,
+        "lon": -17.21431,
+        "source": "OpenStreetMap n327755502 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:alto-de-garajonay",
+      "slug": "alto-de-garajonay",
+      "name": "Alto de Garajonay",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2518,
+        "elevationGainMeters": 143,
+        "elevationLossMeters": 146,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-gomera"
+      ],
+      "primaryTerritoryId": "ES-CN-la-gomera",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 200
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.109784,
+          "lon": -17.248354,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.10974,
+        "lon": -17.24834,
+        "source": "OpenStreetMap n2361042960 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:valle-gran-rey",
+      "slug": "valle-gran-rey",
+      "name": "De Arure a Valle Gran Rey por La Mérica",
+      "routeType": "pointToPoint",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9090,
+        "elevationGainMeters": 418,
+        "elevationLossMeters": 1150,
+        "durationMinutes": 245,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-gomera"
+      ],
+      "primaryTerritoryId": "ES-CN-la-gomera",
+      "tags": [
+        "viewpoint",
+        "hiking",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 530
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 680
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.096396,
+          "lon": -17.334368,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.09623,
+        "lon": -17.33453,
+        "source": "OpenStreetMap n2308890579 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:roque-cano",
+      "slug": "roque-cano",
+      "name": "Roque Cano",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3086,
+        "elevationGainMeters": 95,
+        "elevationLossMeters": 94,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-gomera"
+      ],
+      "primaryTerritoryId": "ES-CN-la-gomera",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 150
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 440
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.189379,
+          "lon": -17.260069,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.18938,
+        "lon": -17.26007,
+        "source": "OpenStreetMap w259341815 (ODbL)|OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:agulo",
+      "slug": "agulo",
+      "name": "De Agulo al mirador de Abrante",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4100,
+        "elevationGainMeters": 422,
+        "elevationLossMeters": 418,
+        "durationMinutes": 135,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-la-gomera"
+      ],
+      "primaryTerritoryId": "ES-CN-la-gomera",
+      "tags": [
+        "village",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 660
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 28.185901,
+          "lon": -17.201476,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 28.18606,
+        "lon": -17.20098,
+        "source": "OpenStreetMap n4415562825 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:el-sabinar",
+      "slug": "el-sabinar",
+      "name": "El Sabinar y mirador de Bascos",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6701,
+        "elevationGainMeters": 339,
+        "elevationLossMeters": 337,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-el-hierro"
+      ],
+      "primaryTerritoryId": "ES-CN-el-hierro",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.754819,
+          "lon": -18.118272,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.75507,
+        "lon": -18.11806,
+        "source": "OpenStreetMap n1022701856 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:bosque-de-la-llania",
+      "slug": "bosque-de-la-llania",
+      "name": "Bosque de La Llanía",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4514,
+        "elevationGainMeters": 135,
+        "elevationLossMeters": 137,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-el-hierro"
+      ],
+      "primaryTerritoryId": "ES-CN-el-hierro",
+      "tags": [
+        "forest",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 1827912 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.737095,
+          "lon": -17.988779,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.73823,
+        "lon": -17.997,
+        "source": "OpenStreetMap n431514923 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:camino-de-jinama",
+      "slug": "camino-de-jinama",
+      "name": "Camino de Jinama",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4093,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 883,
+        "durationMinutes": 120,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-el-hierro"
+      ],
+      "primaryTerritoryId": "ES-CN-el-hierro",
+      "tags": [
+        "hiking",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.75531,
+          "lon": -18.001741,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.75536,
+        "lon": -18.0016,
+        "source": "OpenStreetMap w308728682 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:las-puntas-la-maceta",
+      "slug": "las-puntas-la-maceta",
+      "name": "De Las Puntas a La Maceta",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3517,
+        "elevationGainMeters": 51,
+        "elevationLossMeters": 54,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-el-hierro"
+      ],
+      "primaryTerritoryId": "ES-CN-el-hierro",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.78623,
+          "lon": -18.008603,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.78648,
+        "lon": -18.00848,
+        "source": "OpenStreetMap n1622737501 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-cn:faro-de-orchilla",
+      "slug": "faro-de-orchilla",
+      "name": "Faro de Orchilla",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5001,
+        "elevationGainMeters": 116,
+        "elevationLossMeters": 114,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-CN",
+        "ES-CN-el-hierro"
+      ],
+      "primaryTerritoryId": "ES-CN-el-hierro",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 1980
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 27.711934,
+          "lon": -18.141734,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 27.70668,
+        "lon": -18.14753,
+        "source": "OpenStreetMap w700377374 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-cn:teide-montana-blanca",
+      "tagline": "A las puertas del cielo.",
+      "municipality": "La Orotava",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/teide-montana-blanca-1.jpg",
+      "whyGo": "El Teide, con 3715 metros, es el pico más alto de España (Wikipedia). Este camino sube por Montaña Blanca hasta La Rambleta, al pie del cono final (OpenStreetMap).",
+      "best": "El mar de nubes desde La Rambleta.",
+      "whatYouFind": [
+        "Montaña Blanca (OpenStreetMap)",
+        "La Rambleta (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hace falta permiso para este sendero: se pide en Tenerife ON, hasta 56 días antes",
+        "Subir al pico es otro sendero, con su propio permiso",
+        "Es alta montaña: puedes marearte por la altitud",
+        "Unas 6 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la subida a pie al gigante.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/teide-montana-blanca-1.jpg",
+          "author": "Falk2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tf3.06_Teide,_Monta_Blanca.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/teide-montana-blanca-2.jpg",
+          "author": "Falk2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tf3.12_Monta%C3%B1a_Blanca,_los_Huevos_del_Teide.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "At the gates of the sky.",
+          "zoneName": "Tenerife",
+          "whyGo": "The Teide, at 3,715 metres, is the highest peak in Spain (Wikipedia). This path climbs by Montaña Blanca to La Rambleta, at the foot of the final cone (OpenStreetMap).",
+          "best": "The sea of clouds from La Rambleta.",
+          "whatYouFind": [
+            "Montaña Blanca (OpenStreetMap)",
+            "La Rambleta (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You need a permit for this trail: request it on Tenerife ON, up to 56 days ahead",
+            "Going up to the peak is another trail, with its own permit",
+            "It is high mountain terrain: you may get altitude sickness",
+            "About 6 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the climb on foot up the giant.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:roques-de-garcia",
+      "tagline": "El decorado del Teide.",
+      "municipality": "La Orotava",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/roques-de-garcia-1.jpg",
+      "whyGo": "Los Roques de García son un conjunto de formaciones rocosas del parque nacional del Teide, patrimonio de la humanidad (Wikipedia).",
+      "best": "El Roque Cinchado con el Teide detrás.",
+      "whatYouFind": [
+        "El Roque Cinchado (OpenStreetMap)",
+        "El llano de Ucanca (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El tramo final sube con ganas",
+        "Sol muy fuerte: protégete",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar lo mejor del Teide en poco rato.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/roques-de-garcia-1.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caldera_de_las_Ca%C3%B1adas_-_Roques_de_Garc%C3%ADa_01.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/roques-de-garcia-2.jpg",
+          "author": "Ingo Mehling",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teide_Roques_de_Garcia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Teide's stage set.",
+          "zoneName": "Tenerife",
+          "whyGo": "The Roques de García are a group of rock formations in the Teide national park, a World Heritage Site (Wikipedia).",
+          "best": "The Roque Cinchado with the Teide behind.",
+          "whatYouFind": [
+            "The Roque Cinchado (OpenStreetMap)",
+            "The Ucanca plain (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The final stretch is a stiff climb",
+            "Very strong sun: protect yourself",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for giving the best of the Teide in a short time.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:montana-de-guajara",
+      "tagline": "El mejor balcón del Teide.",
+      "municipality": "La Orotava",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/montana-de-guajara-1.jpg",
+      "whyGo": "Con 2715 metros, Guajara es el pico más alto de los que rodean Las Cañadas (Wikipedia).",
+      "best": "El Teide entero enfrente.",
+      "whatYouFind": [
+        "La cumbre (Wikipedia)",
+        "Las Cañadas (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Terreno de piedra suelta",
+        "Puede haber hielo en invierno",
+        "Unas 3 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque el Teide se ve mejor desde fuera.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/montana-de-guajara-1.jpg",
+          "author": "Puusterke",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_Guajara_02.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/montana-de-guajara-2.jpg",
+          "author": "Puusterke",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Roques_de_Garc%C3%ADa_y_la_Monta%C3%B1a_Guajara.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The best balcony on the Teide.",
+          "zoneName": "Tenerife",
+          "whyGo": "At 2,715 metres, Guajara is the highest of the peaks surrounding Las Cañadas (Wikipedia).",
+          "best": "The whole Teide in front of you.",
+          "whatYouFind": [
+            "The summit (Wikipedia)",
+            "Las Cañadas (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Loose stony ground",
+            "There may be ice in winter",
+            "About 3 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because the Teide looks better from outside.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:chinyero",
+      "tagline": "La vuelta a un volcán.",
+      "municipality": "Santiago del Teide",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/chinyero-1.jpg",
+      "whyGo": "El volcán Chinyero está en una reserva natural de 2379 hectáreas (Wikipedia). El camino cruza coladas y pinar (OpenStreetMap).",
+      "best": "Pinos verdes sobre lava negra.",
+      "whatYouFind": [
+        "La colada (OpenStreetMap)",
+        "El pinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te salgas del camino: la lava es frágil",
+        "Lleva abrigo",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un volcán fácil para niños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/chinyero-1.jpg",
+          "author": "Marco Felhofer",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinyero_Tenerife_October_2014.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/chinyero-2.jpg",
+          "author": "El Grafo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinyero_and_pines.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Around a volcano.",
+          "zoneName": "Tenerife",
+          "whyGo": "The Chinyero volcano is in a nature reserve of 2,379 hectares (Wikipedia). The path crosses lava flows and pine wood (OpenStreetMap).",
+          "best": "Green pines on black lava.",
+          "whatYouFind": [
+            "The lava flow (OpenStreetMap)",
+            "The pine wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not leave the path: the lava is fragile",
+            "Bring warm clothes",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an easy volcano for children.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:paisaje-lunar",
+      "tagline": "Conos de otro planeta.",
+      "municipality": "Vilaflor de Chasna",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/paisaje-lunar-1.jpg",
+      "whyGo": "Vilaflor está a 1415 metros de altitud (Wikipedia). La ruta circular sube por el pinar hasta el Paisaje Lunar (OpenStreetMap).",
+      "best": "Las columnas blancas.",
+      "whatYouFind": [
+        "El Paisaje Lunar (OpenStreetMap)",
+        "El pinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es larga: lleva agua",
+        "No pises las formaciones",
+        "Unas 4 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el nombre y porque lo cumple.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/paisaje-lunar-1.jpg",
+          "author": "Bgabel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SP-teneriffa-vilaflor-paisaie_lunar-weg.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/paisaje-lunar-2.jpg",
+          "author": "Dreol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paisaje_Lunar_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Cones from another planet.",
+          "zoneName": "Tenerife",
+          "whyGo": "Vilaflor lies at 1,415 metres (Wikipedia). The circular route climbs through the pine wood to the Paisaje Lunar (OpenStreetMap).",
+          "best": "The white columns.",
+          "whatYouFind": [
+            "The Paisaje Lunar (OpenStreetMap)",
+            "The pine wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is long: bring water",
+            "Do not step on the formations",
+            "About 4 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its name, and because it lives up to it.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:sendero-de-los-sentidos",
+      "tagline": "Oler, tocar y escuchar el bosque.",
+      "municipality": "San Cristóbal de La Laguna",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/sendero-de-los-sentidos-1.jpg",
+      "whyGo": "Anaga es reserva de la biosfera desde 2015 (Wikipedia). El Sendero de los Sentidos empieza en Cruz del Carmen (OpenStreetMap).",
+      "best": "El túnel de ramas.",
+      "whatYouFind": [
+        "La laurisilva (OpenStreetMap)",
+        "El mirador de Cruz del Carmen (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Suele haber niebla y barro",
+        "Lleva abrigo aunque haga sol en la costa",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la primera ruta de muchos niños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/sendero-de-los-sentidos-1.jpg",
+          "author": "Mentxuwiki",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruz_del_Carmen_4.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/sendero-de-los-sentidos-2.jpg",
+          "author": "Tuxyso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruz-del-Carmen-Anaga-2011.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Smelling, touching and listening to the forest.",
+          "zoneName": "Tenerife",
+          "whyGo": "Anaga has been a biosphere reserve since 2015 (Wikipedia). The Sendero de los Sentidos starts at Cruz del Carmen (OpenStreetMap).",
+          "best": "The tunnel of branches.",
+          "whatYouFind": [
+            "The laurel forest (OpenStreetMap)",
+            "The Cruz del Carmen viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is usually fog and mud",
+            "Bring warm clothes even if it is sunny on the coast",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being many children's first route.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:chinamada",
+      "tagline": "Casas dentro de la roca.",
+      "municipality": "San Cristóbal de La Laguna",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/chinamada-1.jpg",
+      "whyGo": "Chinamada es un caserío del macizo de Anaga, en La Laguna (Wikipedia). Se llega andando desde Las Carboneras (OpenStreetMap).",
+      "best": "El mar entre los roques.",
+      "whatYouFind": [
+        "Chinamada (Wikipedia)",
+        "Los roques de Anaga (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay tramos estrechos",
+        "La vuelta tiene subida",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un pueblo metido en la montaña.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/chinamada-1.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coast_at_Chinamada_-_Tenerife_04.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/chinamada-2.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinamada_-_Tenerife_03.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Houses inside the rock.",
+          "zoneName": "Tenerife",
+          "whyGo": "Chinamada is a hamlet in the Anaga massif, in La Laguna (Wikipedia). You walk there from Las Carboneras (OpenStreetMap).",
+          "best": "The sea between the rocks.",
+          "whatYouFind": [
+            "Chinamada (Wikipedia)",
+            "The rocks of Anaga (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There are narrow stretches",
+            "The way back has a climb",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a village tucked into the mountain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:barranco-de-masca",
+      "tagline": "Del caserío al mar.",
+      "municipality": "Buenavista del Norte",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/barranco-de-masca-1.jpg",
+      "whyGo": "El barranco de Masca es un desfiladero estrecho del macizo de Teno (Wikipedia). El camino empieza en el pueblo y llega a la playa (OpenStreetMap).",
+      "best": "Las paredes cerrándose sobre ti.",
+      "whatYouFind": [
+        "El desfiladero (Wikipedia)",
+        "El caserío de Masca (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay que reservar el acceso y también el barco de salida, en la web oficial del camino",
+        "Es solo de bajada: se sale en barco desde la playa",
+        "Puede cerrar por el tiempo o por riesgo de incendio: míralo el mismo día",
+        "Unas 1 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el barranco que todos quieren conseguir.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/barranco-de-masca-1.jpg",
+          "author": "Aliasnamesake",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masca_Gorge_view_towards_north-northeast,_sunset_(Dec_2014).jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/barranco-de-masca-2.jpg",
+          "author": "Aliasnamesake",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masca_Gorge_view_towards_north-west,_sunset_(Dec_2014).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the hamlet to the sea.",
+          "zoneName": "Tenerife",
+          "whyGo": "The Masca ravine is a narrow gorge in the Teno massif (Wikipedia). The path starts in the village and reaches the beach (OpenStreetMap).",
+          "best": "The walls closing in over you.",
+          "whatYouFind": [
+            "The gorge (Wikipedia)",
+            "The hamlet of Masca (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You must book both the trail and the boat out, on the official trail website",
+            "It is downhill only: you leave by boat from the beach",
+            "It may close because of weather or fire risk: check on the day",
+            "About 1 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the ravine everyone wants to get.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:barranco-del-infierno",
+      "tagline": "Una cascada en el sur seco.",
+      "municipality": "Adeje",
+      "zoneName": "Tenerife",
+      "image": "pack:es-cn/photos/barranco-del-infierno-1.jpg",
+      "whyGo": "El sendero entra por el barranco del Infierno, en Adeje, hasta su cascada (OpenStreetMap).",
+      "best": "La cascada al final del barranco.",
+      "whatYouFind": [
+        "La cascada (OpenStreetMap)",
+        "El barranco (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hace falta reserva y entrada",
+        "Puede cerrar por viento o lluvia",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por encontrar agua donde no la esperas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/barranco-del-infierno-1.jpg",
+          "author": "Ronny Siegel",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranco_del_Infierno_-_Tenerife_-_14.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/barranco-del-infierno-2.jpg",
+          "author": "Ronny Siegel",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranco_del_Infierno_-_Tenerife_-_05.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A waterfall in the dry south.",
+          "zoneName": "Tenerife",
+          "whyGo": "The trail goes into the Barranco del Infierno, in Adeje, up to its waterfall (OpenStreetMap).",
+          "best": "The waterfall at the end of the ravine.",
+          "whatYouFind": [
+            "The waterfall (OpenStreetMap)",
+            "The ravine (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You need a booking and a ticket",
+            "It may close because of wind or rain",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for finding water where you do not expect it.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:roque-nublo",
+      "tagline": "El símbolo de Gran Canaria.",
+      "municipality": "Tejeda",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/roque-nublo-1.jpg",
+      "whyGo": "El Roque Nublo, en Tejeda, es monumento natural desde 1994 y uno de los símbolos de la isla (Wikipedia).",
+      "best": "Estar a los pies del roque.",
+      "whatYouFind": [
+        "El Roque Nublo (Wikipedia)",
+        "El Teide en el horizonte (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "De 9 a 17 h hay que reservar el acceso por La Goleta, en la web del Cabildo",
+        "No se aparca en La Goleta: se sube en autobús lanzadera",
+        "En la cumbre hace viento",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque es la foto de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/roque-nublo-1.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_Nublo_-_Gran_Canaria.JPG"
+        },
+        {
+          "asset": "pack:es-cn/photos/roque-nublo-2.jpg",
+          "author": "Caschi1948",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_Nublo_panorama.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The symbol of Gran Canaria.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "The Roque Nublo, in Tejeda, has been a natural monument since 1994 and is one of the symbols of the island (Wikipedia).",
+          "best": "Standing at the foot of the rock.",
+          "whatYouFind": [
+            "The Roque Nublo (Wikipedia)",
+            "The Teide on the horizon (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "From 9 am to 5 pm you must book access from La Goleta, on the Cabildo website",
+            "There is no parking at La Goleta: a shuttle bus goes up",
+            "It is windy at the top",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it is the photo of the island.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:pinar-de-tamadaba",
+      "tagline": "Pinos sobre el acantilado.",
+      "municipality": "Artenara",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/pinar-de-tamadaba-1.jpg",
+      "whyGo": "El pinar de Tamadaba es parque natural desde 1987, en el noroeste de Gran Canaria (Wikipedia).",
+      "best": "El Teide sobre las nubes.",
+      "whatYouFind": [
+        "El pinar (Wikipedia)",
+        "La cumbre de Tamadaba (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Cuidado en los bordes",
+        "Puede haber niebla",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el gran pinar de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/pinar-de-tamadaba-1.jpg",
+          "author": "Tamara k",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamadaba,_Pinos_Canarios.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/pinar-de-tamadaba-2.jpg",
+          "author": "MiljenkoSuljic",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamadaba_forest.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pines above the cliff.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "The Tamadaba pine forest has been a natural park since 1987, in the north-west of Gran Canaria (Wikipedia).",
+          "best": "The Teide above the clouds.",
+          "whatYouFind": [
+            "The pine forest (Wikipedia)",
+            "The summit of Tamadaba (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Take care at the edges",
+            "There may be fog",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the island's great pine forest.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:los-tilos-de-moya",
+      "tagline": "Lo que queda del bosque antiguo.",
+      "municipality": "Moya",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/los-tilos-de-moya-1.jpg",
+      "whyGo": "Los Tilos de Moya es un resto de laurisilva de 91 hectáreas en el barranco de Moya (Wikipedia).",
+      "best": "La sombra de los árboles.",
+      "whatYouFind": [
+        "La laurisilva (Wikipedia)",
+        "El sendero circular (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Suelo húmedo",
+        "No arranques plantas",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y mágica.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/los-tilos-de-moya-1.jpg",
+          "author": "Fährtenleser",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rboles_tila_en_el_Laurisilva_de_Los_Tilos.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/los-tilos-de-moya-2.jpg",
+          "author": "Nanosanchez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilos_de_Moya264.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "What is left of the ancient forest.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "Los Tilos de Moya is a 91-hectare remnant of laurel forest in the Moya ravine (Wikipedia).",
+          "best": "The shade of the trees.",
+          "whatYouFind": [
+            "The laurel forest (Wikipedia)",
+            "The circular trail (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Damp ground",
+            "Do not pull up plants",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and magical.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:barranco-de-azuaje",
+      "tagline": "La selva de Gran Canaria.",
+      "municipality": "Firgas",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/barranco-de-azuaje-1.jpg",
+      "whyGo": "El camino cruza el barranco de Azuaje entre Moya y Firgas (OpenStreetMap).",
+      "best": "El fondo verde del barranco.",
+      "whatYouFind": [
+        "El barranco (OpenStreetMap)",
+        "Firgas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay que bajar y volver a subir",
+        "No entres si ha llovido fuerte",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su verde inesperado.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/barranco-de-azuaje-1.jpg",
+          "author": "Hecsuag",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranco_de_Azuaje_II.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/barranco-de-azuaje-2.jpg",
+          "author": "Teknad",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horno_de_cal,_barranco_de_Azuaje,_Gran_Canaria_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The jungle of Gran Canaria.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "The path crosses the Azuaje ravine between Moya and Firgas (OpenStreetMap).",
+          "best": "The green floor of the ravine.",
+          "whatYouFind": [
+            "The ravine (OpenStreetMap)",
+            "Firgas (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You have to go down and climb back up",
+            "Do not go in after heavy rain",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its unexpected green.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:caldera-de-bandama",
+      "tagline": "Bajar a un volcán.",
+      "municipality": "Las Palmas de Gran Canaria",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/caldera-de-bandama-1.jpg",
+      "whyGo": "La Caldera de Bandama es una gran caldera volcánica de paredes escarpadas, al noreste de la isla (Wikipedia).",
+      "best": "Mirar el cielo desde el fondo.",
+      "whatYouFind": [
+        "El fondo de la caldera (OpenStreetMap)",
+        "Las paredes del cráter (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Todo lo que bajas lo subes",
+        "Sin sombra en la subida",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque se entra dentro del cráter.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/caldera-de-bandama-1.jpg",
+          "author": "Martin Falbisoner",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandama_Caldera,_Gran_Canaria,_May_2018.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/caldera-de-bandama-2.jpg",
+          "author": "W. Edlmeier",
+          "license": "CC BY 1.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandama_Caldera_2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Going down into a volcano.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "The Caldera de Bandama is a large volcanic caldera with steep walls, in the north-east of the island (Wikipedia).",
+          "best": "Looking at the sky from the bottom.",
+          "whatYouFind": [
+            "The floor of the caldera (OpenStreetMap)",
+            "The crater walls (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Everything you go down you climb back up",
+            "No shade on the climb",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because you go inside the crater.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:dunas-de-maspalomas",
+      "tagline": "Un desierto junto al faro.",
+      "municipality": "San Bartolomé de Tirajana",
+      "zoneName": "Gran Canaria",
+      "image": "pack:es-cn/photos/dunas-de-maspalomas-1.jpg",
+      "whyGo": "Las dunas de Maspalomas son reserva natural especial, al sur de Gran Canaria (Wikipedia).",
+      "best": "Las dunas al atardecer.",
+      "whatYouFind": [
+        "Las dunas (Wikipedia)",
+        "El faro de Maspalomas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Camina solo por el paso señalizado",
+        "La arena quema a mediodía",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un desierto de bolsillo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/dunas-de-maspalomas-1.jpg",
+          "author": "Marcela Střelcová",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas,_Gran_Canaria.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/dunas-de-maspalomas-2.jpg",
+          "author": "Marc Ryckaert (MJJR)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GC_Dunas_de_Maspalomas_R08.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A desert next to the lighthouse.",
+          "zoneName": "Gran Canaria",
+          "whyGo": "The Maspalomas dunes are a special nature reserve in the south of Gran Canaria (Wikipedia).",
+          "best": "The dunes at sunset.",
+          "whatYouFind": [
+            "The dunes (Wikipedia)",
+            "The Maspalomas lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Only walk on the signposted path",
+            "The sand burns at midday",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a pocket-sized desert.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:caldera-blanca",
+      "tagline": "El gran cráter de Lanzarote.",
+      "municipality": "Tinajo",
+      "zoneName": "Lanzarote y La Graciosa",
+      "image": "pack:es-cn/photos/caldera-blanca-1.jpg",
+      "whyGo": "La ruta cruza la lava y rodea el cráter de Caldera Blanca, en Tinajo (OpenStreetMap).",
+      "best": "Asomarse al cráter.",
+      "whatYouFind": [
+        "El cráter de Caldera Blanca (OpenStreetMap)",
+        "La colada de lava (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se prepara un acceso en autobús desde Mancha Blanca: comprueba si ya se puede llegar en coche",
+        "Sin sombra y con viento",
+        "La lava corta: lleva calzado cerrado",
+        "Unas 3 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el volcán más impresionante de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/caldera-blanca-1.jpg",
+          "author": "GerritR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCdseite_der_Caldera_Blanca,_Lanzarote.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/caldera-blanca-2.jpg",
+          "author": "GerritR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auf_dem_Rand_der_Caldera_Blanca,_Lanzarote_II.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The great crater of Lanzarote.",
+          "zoneName": "Lanzarote and La Graciosa",
+          "whyGo": "The route crosses the lava and goes around the Caldera Blanca crater, in Tinajo (OpenStreetMap).",
+          "best": "Looking into the crater.",
+          "whatYouFind": [
+            "The Caldera Blanca crater (OpenStreetMap)",
+            "The lava flow (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bus access from Mancha Blanca is being prepared: check whether you can still get there by car",
+            "No shade, and windy",
+            "The lava is sharp: wear closed shoes",
+            "About 3 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most impressive volcano on the island.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:risco-de-famara",
+      "tagline": "El balcón del Atlántico.",
+      "municipality": "Teguise",
+      "zoneName": "Lanzarote y La Graciosa",
+      "image": "pack:es-cn/photos/risco-de-famara-1.jpg",
+      "whyGo": "El sendero recorre lo alto del risco de Famara desde la ermita de las Nieves (OpenStreetMap).",
+      "best": "La Graciosa abajo.",
+      "whatYouFind": [
+        "El risco de Famara (OpenStreetMap)",
+        "La ermita de las Nieves (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Este camino va por lo alto. El de media ladera se cerró en mayo de 2026 por un desprendimiento: no bajes por él",
+        "Sopla mucho el viento",
+        "No te acerques al borde",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la mejor vista de Lanzarote.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/risco-de-famara-1.jpg",
+          "author": "Frank Vincentz",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teguise_-_Risco_de_Famara_(Caleta_de_Famara)_03_ies.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/risco-de-famara-2.jpg",
+          "author": "GerritR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_der_Steilkante_des_Famara-Massivs,_Blick_zur_Radarstation.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The balcony of the Atlantic.",
+          "zoneName": "Lanzarote and La Graciosa",
+          "whyGo": "The trail runs along the top of the Famara cliff from the Las Nieves hermitage (OpenStreetMap).",
+          "best": "La Graciosa below.",
+          "whatYouFind": [
+            "The Famara cliff (OpenStreetMap)",
+            "The Las Nieves hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "This path runs along the top. The one halfway down was closed in May 2026 after a rockfall: do not take it",
+            "It gets very windy",
+            "Keep away from the edge",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the best view of Lanzarote.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:volcan-de-la-corona",
+      "tagline": "Viñas y un cráter.",
+      "municipality": "Haría",
+      "zoneName": "Lanzarote y La Graciosa",
+      "image": "pack:es-cn/photos/volcan-de-la-corona-1.jpg",
+      "whyGo": "Desde Ye se sube entre viñas hasta el borde del volcán de La Corona (OpenStreetMap).",
+      "best": "El cráter bajo tus pies.",
+      "whatYouFind": [
+        "El cráter (OpenStreetMap)",
+        "Las viñas en la lava (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El último tramo es empinado",
+        "No bajes al cráter",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y con cráter de verdad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/volcan-de-la-corona-1.jpg",
+          "author": "Chrumps",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Corona.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/volcan-de-la-corona-2.jpg",
+          "author": "Canario1",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_La_Corona_Lanzarote.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Vineyards and a crater.",
+          "zoneName": "Lanzarote and La Graciosa",
+          "whyGo": "From Ye you climb among vineyards to the rim of the La Corona volcano (OpenStreetMap).",
+          "best": "The crater beneath your feet.",
+          "whatYouFind": [
+            "The crater (OpenStreetMap)",
+            "The vineyards in the lava (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The last stretch is steep",
+            "Do not go down into the crater",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and with a real crater.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:papagayo",
+      "tagline": "Calas doradas.",
+      "municipality": "Yaiza",
+      "zoneName": "Lanzarote y La Graciosa",
+      "image": "pack:es-cn/photos/papagayo-1.jpg",
+      "whyGo": "El camino pasa de playa en playa por la costa de Papagayo, en Yaiza (OpenStreetMap).",
+      "best": "La cala de Papagayo desde arriba.",
+      "whatYouFind": [
+        "Playa Mujeres (OpenStreetMap)",
+        "La playa de Papagayo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Andando es gratis; en coche se paga la entrada",
+        "Sin sombra",
+        "Lleva agua y bañador",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por encadenar playas sin carretera.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/papagayo-1.jpg",
+          "author": "Lviatour",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lanzarote_1_Luc_Viatour.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/papagayo-2.jpg",
+          "author": "Axel Cotón Gutiérrez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_Papagayo_2014_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Golden coves.",
+          "zoneName": "Lanzarote and La Graciosa",
+          "whyGo": "The path goes from beach to beach along the Papagayo coast, in Yaiza (OpenStreetMap).",
+          "best": "The Papagayo cove from above.",
+          "whatYouFind": [
+            "Playa Mujeres (OpenStreetMap)",
+            "Papagayo beach (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is free on foot; cars pay to get in",
+            "No shade",
+            "Bring water and swimwear",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for stringing beaches together without a road.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:la-graciosa",
+      "tagline": "Una isla sin asfalto.",
+      "municipality": "Teguise",
+      "zoneName": "Lanzarote y La Graciosa",
+      "image": "pack:es-cn/photos/la-graciosa-1.jpg",
+      "whyGo": "La Graciosa es la única isla habitada del archipiélago Chinijo (Wikipedia). El camino va a la playa de La Cocina (OpenStreetMap).",
+      "best": "El agua al pie de la Montaña Amarilla.",
+      "whatYouFind": [
+        "La playa de La Cocina (OpenStreetMap)",
+        "La Montaña Amarilla (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se llega en barco: mira la última vuelta",
+        "Sin sombra ni agua",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser otra isla más que conseguir.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/la-graciosa-1.jpg",
+          "author": "Edmundo Sáez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Graciosa_from_Mirador_del_Rio.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/la-graciosa-2.jpg",
+          "author": "MiljenkoSuljic",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_Amarilla_(La_Graciosa).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An island without tarmac.",
+          "zoneName": "Lanzarote and La Graciosa",
+          "whyGo": "La Graciosa is the only inhabited island of the Chinijo archipelago (Wikipedia). The path goes to La Cocina beach (OpenStreetMap).",
+          "best": "The water at the foot of Montaña Amarilla.",
+          "whatYouFind": [
+            "La Cocina beach (OpenStreetMap)",
+            "Montaña Amarilla (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You get there by boat: check the last return",
+            "No shade or water",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one more island to get.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:calderon-hondo",
+      "tagline": "El cráter más fácil de mirar.",
+      "municipality": "La Oliva",
+      "zoneName": "Fuerteventura",
+      "image": "pack:es-cn/photos/calderon-hondo-1.jpg",
+      "whyGo": "Desde Lajares un sendero sube hasta el borde del Calderón Hondo (OpenStreetMap).",
+      "best": "El cráter de golpe.",
+      "whatYouFind": [
+        "El cráter (OpenStreetMap)",
+        "La isla de Lobos a lo lejos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No des de comer a las ardillas",
+        "Mucho viento arriba",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un volcán para estrenarse.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/calderon-hondo-1.jpg",
+          "author": "Alexey Komarov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calder%C3%B3n_Hondo,_Fuerteventura_2023-09-09-7.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/calderon-hondo-2.jpg",
+          "author": "Matzetatz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calderon_Hondo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The easiest crater to look into.",
+          "zoneName": "Fuerteventura",
+          "whyGo": "From Lajares a trail climbs to the rim of Calderón Hondo (OpenStreetMap).",
+          "best": "The crater all at once.",
+          "whatYouFind": [
+            "The crater (OpenStreetMap)",
+            "The island of Lobos in the distance (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not feed the squirrels",
+            "Very windy at the top",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a volcano to start with.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:isla-de-lobos",
+      "tagline": "De punta a punta de una isla.",
+      "municipality": "La Oliva",
+      "zoneName": "Fuerteventura",
+      "image": "pack:es-cn/photos/isla-de-lobos-1.jpg",
+      "whyGo": "El camino cruza la isla de Lobos desde el muelle hasta el faro de Martiño (OpenStreetMap).",
+      "best": "Fuerteventura y Lanzarote desde el faro.",
+      "whatYouFind": [
+        "El faro de Martiño (OpenStreetMap)",
+        "Las lagunas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hace falta autorización del Cabildo: es gratis y por turnos",
+        "Se llega en barco desde Corralejo",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una isla para un día.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/isla-de-lobos-1.jpg",
+          "author": "Bengt Nyman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isla_de_Lobos_Spain_2016_05.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/isla-de-lobos-2.jpg",
+          "author": "Dreizung",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_Marti%C3%B1o_2018_2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From one end of an island to the other.",
+          "zoneName": "Fuerteventura",
+          "whyGo": "The path crosses the island of Lobos from the jetty to the Martiño lighthouse (OpenStreetMap).",
+          "best": "Fuerteventura and Lanzarote from the lighthouse.",
+          "whatYouFind": [
+            "The Martiño lighthouse (OpenStreetMap)",
+            "The lagoons (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You need a permit from the Cabildo: it is free and given in time slots",
+            "You get there by boat from Corralejo",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an island for a day.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:barranco-de-las-penitas",
+      "tagline": "Palmeras y una ermita.",
+      "municipality": "Betancuria",
+      "zoneName": "Fuerteventura",
+      "image": "pack:es-cn/photos/barranco-de-las-penitas-1.jpg",
+      "whyGo": "Desde Vega de Río Palmas el camino pasa la presa de las Peñitas y baja a una ermita escondida (OpenStreetMap).",
+      "best": "La ermita entre las rocas.",
+      "whatYouFind": [
+        "La presa de las Peñitas (OpenStreetMap)",
+        "La ermita (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Escalones de piedra al final",
+        "Con lluvia no entres",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la Fuerteventura de montaña.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/barranco-de-las-penitas-1.jpg",
+          "author": "Krd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embalse_de_las_Pe%C3%B1itas_09.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/barranco-de-las-penitas-2.jpg",
+          "author": "Tamara Kulikova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vega_del_R%C3%ADo_Palmas,_La_Ermita.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Palm trees and a hermitage.",
+          "zoneName": "Fuerteventura",
+          "whyGo": "From Vega de Río Palmas the path passes the Las Peñitas dam and goes down to a hidden hermitage (OpenStreetMap).",
+          "best": "The hermitage among the rocks.",
+          "whatYouFind": [
+            "The Las Peñitas dam (OpenStreetMap)",
+            "The hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Stone steps at the end",
+            "Do not go in when it rains",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being mountain Fuerteventura.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:cofete",
+      "tagline": "La playa del fin del mundo.",
+      "municipality": "Pájara",
+      "zoneName": "Fuerteventura",
+      "image": "pack:es-cn/photos/cofete-1.jpg",
+      "whyGo": "Cofete es una playa de unos 14 km en el parque natural de Jandía (Wikipedia). Se llega por el paso antiguo de Gran Valle (OpenStreetMap).",
+      "best": "Ver Cofete desde la degollada.",
+      "whatYouFind": [
+        "La degollada de Cofete (OpenStreetMap)",
+        "La playa (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El mar es muy peligroso: no te bañes",
+        "Todo lo que bajas lo subes al volver",
+        "Unas 4 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por llegar a pie donde casi nadie llega.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/cofete-1.jpg",
+          "author": "JensKunstfreund",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Strand_von_Cofete_01.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/cofete-2.jpg",
+          "author": "JensKunstfreund",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Strand_von_Cofete_04.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The beach at the end of the world.",
+          "zoneName": "Fuerteventura",
+          "whyGo": "Cofete is a beach about 14 km long in the Jandía natural park (Wikipedia). You get there by the old pass of Gran Valle (OpenStreetMap).",
+          "best": "Seeing Cofete from the pass.",
+          "whatYouFind": [
+            "The Cofete pass (OpenStreetMap)",
+            "The beach (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The sea is very dangerous: do not swim",
+            "Everything you go down you climb on the way back",
+            "About 4 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for reaching on foot where almost nobody goes.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:ajuy",
+      "tagline": "Cuevas negras y mar blanco.",
+      "municipality": "Pájara",
+      "zoneName": "Fuerteventura",
+      "image": "pack:es-cn/photos/ajuy-1.jpg",
+      "whyGo": "Ajuy es un caserío de Pájara, en la desembocadura de su barranco (Wikipedia). Desde la playa un paseo lleva a las cuevas (OpenStreetMap).",
+      "best": "Entrar en la cueva con el mar abajo.",
+      "whatYouFind": [
+        "La playa negra (OpenStreetMap)",
+        "Las cuevas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Con mala mar no bajes",
+        "Escalones sin barandilla en algún punto",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar tanto en tan poco.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/ajuy-1.jpg",
+          "author": "Rudolphu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caleta_Negra._Cuevas_de_Ajuy.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/ajuy-2.jpg",
+          "author": "Frank Vincentz",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A1jara_-_Ajuy_03_ies.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Black caves and white sea.",
+          "zoneName": "Fuerteventura",
+          "whyGo": "Ajuy is a hamlet in Pájara, at the mouth of its ravine (Wikipedia). From the beach a walk leads to the caves (OpenStreetMap).",
+          "best": "Entering the cave with the sea below.",
+          "whatYouFind": [
+            "The black beach (OpenStreetMap)",
+            "The caves (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In rough seas do not go down",
+            "Steps without a railing at some points",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for giving so much in so little.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:caldera-de-taburiente",
+      "tagline": "Dentro de la caldera.",
+      "municipality": "El Paso",
+      "zoneName": "La Palma",
+      "image": "pack:es-cn/photos/caldera-de-taburiente-1.jpg",
+      "whyGo": "El parque nacional se distingue por la gran cantidad de agua que tiene (Wikipedia). El camino va de Los Brecitos a la playa de Taburiente (OpenStreetMap).",
+      "best": "Las paredes de la caldera alrededor.",
+      "whatYouFind": [
+        "La playa de Taburiente (OpenStreetMap)",
+        "El pinar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "A Los Brecitos se sube en taxi desde Las Angustias: en coche propio no se puede aparcar arriba",
+        "No sigas si hay aviso de lluvia",
+        "Unas 3 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el corazón de La Palma.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/caldera-de-taburiente-1.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_on_the_Caldera_de_Taburiente_02.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/caldera-de-taburiente-2.jpg",
+          "author": "imehling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Palma_-_Caldera_de_Taburiente_Interior_-_4.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Inside the caldera.",
+          "zoneName": "La Palma",
+          "whyGo": "The national park stands out for the large amount of water it holds (Wikipedia). The path goes from Los Brecitos to the Taburiente beach (OpenStreetMap).",
+          "best": "The walls of the caldera all around.",
+          "whatYouFind": [
+            "The Taburiente beach (OpenStreetMap)",
+            "The pine wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You go up to Los Brecitos by taxi from Las Angustias: private cars cannot park at the top",
+            "Do not continue if there is a rain warning",
+            "About 3 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the heart of La Palma.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:marcos-y-cordero",
+      "tagline": "Túneles con agua.",
+      "municipality": "San Andrés y Sauces",
+      "zoneName": "La Palma",
+      "image": "pack:es-cn/photos/marcos-y-cordero-1.jpg",
+      "whyGo": "El sendero va junto al canal, atravesando túneles, hasta los nacientes de Marcos (OpenStreetMap).",
+      "best": "Salir mojado del túnel.",
+      "whatYouFind": [
+        "Los túneles del canal (OpenStreetMap)",
+        "El naciente de Marcos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Lleva linterna, casco y chubasquero",
+        "A Casa del Monte solo se sube en 4x4: hay taxis desde Los Tilos",
+        "Hay tramos con mucha caída",
+        "Unas 3 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la aventura de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/marcos-y-cordero-1.jpg",
+          "author": "Miguel Angel Ortiz Pérez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcos_y_Cordero_(1).jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/marcos-y-cordero-2.jpg",
+          "author": "Miguel Angel Ortiz Pérez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcos_y_Cordero_(detalle_canal)_(2).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Tunnels with water.",
+          "zoneName": "La Palma",
+          "whyGo": "The trail runs beside the canal, through tunnels, to the Marcos springs (OpenStreetMap).",
+          "best": "Coming out of the tunnel wet.",
+          "whatYouFind": [
+            "The canal tunnels (OpenStreetMap)",
+            "The Marcos spring (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bring a torch, a helmet and a raincoat",
+            "Only 4x4 vehicles go up to Casa del Monte: there are taxis from Los Tilos",
+            "There are stretches with big drops",
+            "About 3 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the island's adventure.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:cubo-de-la-galga",
+      "tagline": "Helechos gigantes.",
+      "municipality": "Puntallana",
+      "zoneName": "La Palma",
+      "image": "pack:es-cn/photos/cubo-de-la-galga-1.jpg",
+      "whyGo": "El sendero entra en el barranco del Cubo de La Galga, en Puntallana, entre laurisilva (OpenStreetMap).",
+      "best": "El bosque cerrándose.",
+      "whatYouFind": [
+        "La laurisilva (OpenStreetMap)",
+        "El salto de agua (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Suelo mojado y resbaladizo",
+        "Lleva abrigo",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por parecer un bosque de dinosaurios.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/cubo-de-la-galga-1.jpg",
+          "author": "Yann from Madrid, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubo_de_la_Galga-Puntallana-La_Palma.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/cubo-de-la-galga-2.jpg",
+          "author": "Johan N",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cubo_de_La_Galga_002.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Giant ferns.",
+          "zoneName": "La Palma",
+          "whyGo": "The trail enters the Cubo de La Galga ravine, in Puntallana, through laurel forest (OpenStreetMap).",
+          "best": "The forest closing in.",
+          "whatYouFind": [
+            "The laurel forest (OpenStreetMap)",
+            "The waterfall (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Wet, slippery ground",
+            "Bring warm clothes",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it looks like a dinosaur forest.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:roque-de-los-muchachos",
+      "tagline": "La cresta de La Palma.",
+      "municipality": "Garafía",
+      "zoneName": "La Palma",
+      "image": "pack:es-cn/photos/roque-de-los-muchachos-1.jpg",
+      "whyGo": "El Roque de los Muchachos, a 2428 metros, es el punto más alto de La Palma (Wikipedia). Se llega por el borde de la caldera (OpenStreetMap).",
+      "best": "La caldera a tus pies.",
+      "whatYouFind": [
+        "El borde de la caldera (OpenStreetMap)",
+        "El Roque de los Muchachos (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Mucho viento y altitud",
+        "En invierno puede haber hielo",
+        "Unas 2 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por caminar sobre las nubes.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/roque-de-los-muchachos-1.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_de_los_Muchachos_-_Rocks_01.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/roque-de-los-muchachos-2.jpg",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_de_los_Muchachos_-_ORM_-_NOT_-_ATC_-_WHT_-_DOT_-_LT_-_SST_-_MT_-_GOTO_-_INT_-_JKT.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The ridge of La Palma.",
+          "zoneName": "La Palma",
+          "whyGo": "The Roque de los Muchachos, at 2,428 metres, is the highest point of La Palma (Wikipedia). You get there along the rim of the caldera (OpenStreetMap).",
+          "best": "The caldera at your feet.",
+          "whatYouFind": [
+            "The rim of the caldera (OpenStreetMap)",
+            "The Roque de los Muchachos (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "A lot of wind and altitude",
+            "In winter there may be ice",
+            "About 2 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for walking above the clouds.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:volcan-de-teneguia",
+      "tagline": "Tierra casi nueva.",
+      "municipality": "Fuencaliente de La Palma",
+      "zoneName": "La Palma",
+      "image": "pack:es-cn/photos/volcan-de-teneguia-1.jpg",
+      "whyGo": "El Teneguía nació en la erupción que empezó el 26 de octubre de 1971 (Wikipedia).",
+      "best": "Pisar suelo tan joven.",
+      "whatYouFind": [
+        "El volcán de Teneguía (Wikipedia)",
+        "El volcán de San Antonio (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Vuelta cuesta arriba",
+        "Unas 2 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser más joven que los abuelos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/volcan-de-teneguia-1.jpg",
+          "author": "Benjamín Núñez González",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tenegu%C3%ADa,_Geograf%C3%ADa_de_Fuentecaliente,_La_Palma,_Espa%C3%B1a,_2015.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/volcan-de-teneguia-2.jpg",
+          "author": "Ingo Mehling",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Palma_-_Volcan_de_Teneguia-_3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Almost new land.",
+          "zoneName": "La Palma",
+          "whyGo": "Teneguía was born in the eruption that began on 26 October 1971 (Wikipedia).",
+          "best": "Standing on such young ground.",
+          "whatYouFind": [
+            "The Teneguía volcano (Wikipedia)",
+            "The San Antonio volcano (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "The way back is uphill",
+            "About 2 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being younger than grandparents.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:bosque-del-cedro",
+      "tagline": "El bosque de las nieblas.",
+      "municipality": "Hermigua",
+      "zoneName": "La Gomera",
+      "image": "pack:es-cn/photos/bosque-del-cedro-1.jpg",
+      "whyGo": "El parque nacional de Garajonay es patrimonio de la humanidad desde 1986 (Wikipedia). El camino baja del Contadero a El Cedro (OpenStreetMap).",
+      "best": "El arroyo entre los árboles.",
+      "whatYouFind": [
+        "La laurisilva (OpenStreetMap)",
+        "El caserío de El Cedro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es de ida: organiza la vuelta",
+        "Suele haber barro",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el bosque más mágico de Canarias.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/bosque-del-cedro-1.jpg",
+          "author": "Jesus De Diego",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_Del_Cedro_(182877453).jpeg"
+        },
+        {
+          "asset": "pack:es-cn/photos/bosque-del-cedro-2.jpg",
+          "author": "Till Niermann",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_del_Cedro,_Garajonay.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The forest of fog.",
+          "zoneName": "La Gomera",
+          "whyGo": "The Garajonay national park has been a World Heritage Site since 1986 (Wikipedia). The path goes down from El Contadero to El Cedro (OpenStreetMap).",
+          "best": "The stream among the trees.",
+          "whatYouFind": [
+            "The laurel forest (OpenStreetMap)",
+            "The hamlet of El Cedro (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is one way: plan your return",
+            "There is usually mud",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most magical forest in the Canaries.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:alto-de-garajonay",
+      "tagline": "El techo de La Gomera.",
+      "municipality": "Vallehermoso",
+      "zoneName": "La Gomera",
+      "image": "pack:es-cn/photos/alto-de-garajonay-1.jpg",
+      "whyGo": "Con 1485 metros, el Alto de Garajonay es el punto más elevado de la isla (Wikipedia).",
+      "best": "Contar islas desde arriba.",
+      "whatYouFind": [
+        "La cumbre (Wikipedia)",
+        "El monte alrededor (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Puede haber niebla",
+        "Lleva abrigo",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una cumbre para todos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/alto-de-garajonay-1.jpg",
+          "author": "Tsungam",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES-Parque_Nacional_de_Garajonay_-_2026-10-31_-_Alto_de_Garajonay_(DSC01981).jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/alto-de-garajonay-2.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_Encantado,_Parque_nacional_de_Garajonay,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_19.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of La Gomera.",
+          "zoneName": "La Gomera",
+          "whyGo": "At 1,485 metres, the Alto de Garajonay is the highest point of the island (Wikipedia).",
+          "best": "Counting islands from the top.",
+          "whatYouFind": [
+            "The summit (Wikipedia)",
+            "The forest around it (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There may be fog",
+            "Bring warm clothes",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a summit for everyone.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:valle-gran-rey",
+      "tagline": "Bajar al mar por La Mérica.",
+      "municipality": "Valle Gran Rey",
+      "zoneName": "La Gomera",
+      "image": "pack:es-cn/photos/valle-gran-rey-1.jpg",
+      "whyGo": "El nombre recuerda a Hupalupa, rey de los gomeros (Wikipedia). El camino baja desde Arure por la meseta de La Mérica (OpenStreetMap).",
+      "best": "El valle y el mar a la vez.",
+      "whatYouFind": [
+        "La Mérica (OpenStreetMap)",
+        "La Calera (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es de ida: sube en autobús y baja andando",
+        "Bajada larga, cuida las rodillas",
+        "Unas 4 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la llegada más bonita a una playa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/valle-gran-rey-1.jpg",
+          "author": "Llez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_Gran_Rey_-_La_Gomera_01.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/valle-gran-rey-2.jpg",
+          "author": "Llez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Playa_-_Valle_Gran_Rey_-_La_Gomera_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Down to the sea by La Mérica.",
+          "zoneName": "La Gomera",
+          "whyGo": "The name recalls Hupalupa, king of the Gomeros (Wikipedia). The path goes down from Arure across the La Mérica plateau (OpenStreetMap).",
+          "best": "The valley and the sea at once.",
+          "whatYouFind": [
+            "La Mérica (OpenStreetMap)",
+            "La Calera (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is one way: go up by bus and walk down",
+            "A long descent, look after your knees",
+            "About 4 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most beautiful way to arrive at a beach.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:roque-cano",
+      "tagline": "El colmillo de Vallehermoso.",
+      "municipality": "Vallehermoso",
+      "zoneName": "La Gomera",
+      "image": "pack:es-cn/photos/roque-cano-1.jpg",
+      "whyGo": "Desde Vallehermoso el camino sube frente al Roque Cano (OpenStreetMap).",
+      "best": "El roque sobre las casas.",
+      "whatYouFind": [
+        "El Roque Cano (OpenStreetMap)",
+        "Vallehermoso (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida al sol",
+        "No intentes trepar al roque",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por esa roca que se ve desde todo el valle.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/roque-cano-1.jpg",
+          "author": "Llez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_Cano_-_La_Gomera_-_02.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/roque-cano-2.jpg",
+          "author": "Tamara k",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roque_Cano_over_Vallehermoso.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The fang of Vallehermoso.",
+          "zoneName": "La Gomera",
+          "whyGo": "From Vallehermoso the path climbs opposite the Roque Cano (OpenStreetMap).",
+          "best": "The rock above the houses.",
+          "whatYouFind": [
+            "The Roque Cano (OpenStreetMap)",
+            "Vallehermoso (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A climb in the sun",
+            "Do not try to climb the rock",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for that rock you can see from the whole valley.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:agulo",
+      "tagline": "Subir la pared.",
+      "municipality": "Agulo",
+      "zoneName": "La Gomera",
+      "image": "pack:es-cn/photos/agulo-1.jpg",
+      "whyGo": "Agulo es el municipio más pequeño de La Gomera, con 25,39 km² (Wikipedia). El camino sube la pared hasta el mirador de Abrante (OpenStreetMap).",
+      "best": "El Teide enfrente.",
+      "whatYouFind": [
+        "El mirador de Abrante (OpenStreetMap)",
+        "Agulo (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Subida fuerte",
+        "El camino es estrecho",
+        "Unas 2 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por un pueblo visto a vista de pájaro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/agulo-1.jpg",
+          "author": "Gerd Eichmann",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Gomera-Agulo-06-Siedlung-2015-gje.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/agulo-2.jpg",
+          "author": "Gerd Eichmann",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Gomera-Agulo-02-Kueste-2015-gje.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Climbing the wall.",
+          "zoneName": "La Gomera",
+          "whyGo": "Agulo is the smallest municipality in La Gomera, at 25.39 km² (Wikipedia). The path climbs the wall to the Abrante viewpoint (OpenStreetMap).",
+          "best": "The Teide opposite.",
+          "whatYouFind": [
+            "The Abrante viewpoint (OpenStreetMap)",
+            "Agulo (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "A hard climb",
+            "The path is narrow",
+            "About 2 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a village seen from a bird's-eye view.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:el-sabinar",
+      "tagline": "Árboles que se rinden al viento.",
+      "municipality": "Frontera",
+      "zoneName": "El Hierro",
+      "image": "pack:es-cn/photos/el-sabinar-1.jpg",
+      "whyGo": "El camino pasa por El Sabinar, en La Dehesa, hasta el mirador de Bascos (OpenStreetMap).",
+      "best": "La primera sabina tumbada.",
+      "whatYouFind": [
+        "Las sabinas (OpenStreetMap)",
+        "El mirador de Bascos (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No te subas a los árboles",
+        "Viento muy fuerte",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el árbol que es el símbolo de El Hierro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/el-sabinar-1.jpg",
+          "author": "javiersanp",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Sabinar_-_panoramio_(1).jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/el-sabinar-2.jpg",
+          "author": "El Coleccionista de Instantes  Fotografía & Video",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Sabinar,_el_bosque_encantado_de_la_Isla_de_El_Hierro_-_Flickr_-_El_Coleccionista_de_Instantes.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Trees that bow to the wind.",
+          "zoneName": "El Hierro",
+          "whyGo": "The path passes El Sabinar, in La Dehesa, to the Bascos viewpoint (OpenStreetMap).",
+          "best": "The first wind-bent juniper.",
+          "whatYouFind": [
+            "The junipers (OpenStreetMap)",
+            "The Bascos viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not climb the trees",
+            "Very strong wind",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the tree that is the symbol of El Hierro.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:bosque-de-la-llania",
+      "tagline": "Musgo y silencio.",
+      "municipality": "Frontera",
+      "zoneName": "El Hierro",
+      "image": "pack:es-cn/photos/bosque-de-la-llania-1.jpg",
+      "whyGo": "El sendero circular cruza el fayal-brezal de La Llanía (OpenStreetMap).",
+      "best": "El bosque cubierto de musgo.",
+      "whatYouFind": [
+        "El bosque (OpenStreetMap)",
+        "El mirador de La Llanía (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Suele haber niebla",
+        "Lleva abrigo",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el bosque de los cuentos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/bosque-de-la-llania-1.jpg",
+          "author": "Alexander Geistlinger",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_bosque_laurisilva_en_la_cumbre.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/bosque-de-la-llania-2.jpg",
+          "author": "Pablo Montesdeoca",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fayal-brezal_de_La_Llan%C3%ADa_(El_Hierro).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Moss and silence.",
+          "zoneName": "El Hierro",
+          "whyGo": "The circular trail crosses the faya-heath forest of La Llanía (OpenStreetMap).",
+          "best": "The forest covered in moss.",
+          "whatYouFind": [
+            "The forest (OpenStreetMap)",
+            "The La Llanía viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is usually fog",
+            "Bring warm clothes",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the forest of fairy tales.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:camino-de-jinama",
+      "tagline": "La bajada al Golfo.",
+      "municipality": "Frontera",
+      "zoneName": "El Hierro",
+      "image": "pack:es-cn/photos/camino-de-jinama-1.jpg",
+      "whyGo": "El antiguo camino empedrado baja del mirador de Jinama a Frontera (OpenStreetMap).",
+      "best": "El Golfo entero desde arriba.",
+      "whatYouFind": [
+        "El mirador de Jinama (OpenStreetMap)",
+        "El camino empedrado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es de ida: organiza la vuelta",
+        "Bajada larga, la piedra resbala",
+        "Unas 2 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el camino histórico de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/camino-de-jinama-1.jpg",
+          "author": "Casacanarias",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Golfo,_Frontera_y_el_Campanario.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/camino-de-jinama-2.jpg",
+          "author": "Matthias Bethke",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-12-06_12-12-46-_Mirador_de_Jinama.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The way down to El Golfo.",
+          "zoneName": "El Hierro",
+          "whyGo": "The old cobbled path goes down from the Jinama viewpoint to Frontera (OpenStreetMap).",
+          "best": "The whole of El Golfo from above.",
+          "whatYouFind": [
+            "The Jinama viewpoint (OpenStreetMap)",
+            "The cobbled path (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is one way: plan your return",
+            "A long descent, the stone is slippery",
+            "About 2 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the island's historic path.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:las-puntas-la-maceta",
+      "tagline": "Andar junto a las olas.",
+      "municipality": "Frontera",
+      "zoneName": "El Hierro",
+      "image": "pack:es-cn/photos/las-puntas-la-maceta-1.jpg",
+      "whyGo": "Un paseo de madera va por la costa desde Las Puntas hasta los charcos de La Maceta (OpenStreetMap).",
+      "best": "Bañarse en La Maceta.",
+      "whatYouFind": [
+        "Las columnas de basalto (OpenStreetMap)",
+        "Los charcos de La Maceta (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Con mala mar no te bañes",
+        "Sin sombra",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruta fácil de la isla.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/las-puntas-la-maceta-1.jpg",
+          "author": "Jose Luis Espinosa",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arco_De_Las_Puntas_(151902399).jpeg"
+        },
+        {
+          "asset": "pack:es-cn/photos/las-puntas-la-maceta-2.jpg",
+          "author": "Tanrod",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Frontera,_El_Hierro_4.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Walking beside the waves.",
+          "zoneName": "El Hierro",
+          "whyGo": "A wooden walkway runs along the coast from Las Puntas to the La Maceta rock pools (OpenStreetMap).",
+          "best": "A swim at La Maceta.",
+          "whatYouFind": [
+            "The basalt columns (OpenStreetMap)",
+            "The La Maceta rock pools (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In rough seas do not swim",
+            "No shade",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the island's easy route.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-cn:faro-de-orchilla",
+      "tagline": "Donde acababa el mundo.",
+      "municipality": "El Pinar de El Hierro",
+      "zoneName": "El Hierro",
+      "image": "pack:es-cn/photos/faro-de-orchilla-1.jpg",
+      "whyGo": "El faro de Orchilla está en un punto citado en los mapas desde la época de Ptolomeo (Wikipedia). El paseo sale del monumento al Meridiano Cero (OpenStreetMap).",
+      "best": "El faro sobre la lava.",
+      "whatYouFind": [
+        "El faro (Wikipedia)",
+        "El monumento al Meridiano Cero (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra ni agua",
+        "Carretera larga para llegar",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el rincón más al oeste de España.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-cn/photos/faro-de-orchilla-1.jpg",
+          "author": "J. de Hdez. y Nieves",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_Orchilla.jpg"
+        },
+        {
+          "asset": "pack:es-cn/photos/faro-de-orchilla-2.jpg",
+          "author": "S.Wetzel (unterwegs)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ElHierro3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where the world used to end.",
+          "zoneName": "El Hierro",
+          "whyGo": "The Orchilla lighthouse stands at a point cited on maps since the time of Ptolemy (Wikipedia). The walk starts at the Prime Meridian monument (OpenStreetMap).",
+          "best": "The lighthouse on the lava.",
+          "whatYouFind": [
+            "The lighthouse (Wikipedia)",
+            "The Prime Meridian monument (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade or water",
+            "A long road to get there",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the westernmost corner of Spain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-cn:descubre",
+      "name": "Descubre Canarias",
+      "tagline": "Siete islas de fuego y laurisilva",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-CN"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-cn:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-cn:primera"
+        },
+        {
+          "id": "ms:es-cn:todas",
+          "threshold": 25,
+          "title": "Canarias, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-cn:todas",
+          "rewardPayload": {
+            "emblem": "cn-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Canary Islands",
+          "tagline": "Seven islands of fire and laurel forest",
+          "milestones": {
+            "ms:es-cn:primera": "First stamp",
+            "ms:es-cn:todas": "The Canary Islands, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-cn:zonas",
+      "name": "Las zonas de Canarias",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-CN"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 7,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Canary Islands",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-cn:volcanes",
+      "name": "Volcanes",
+      "tagline": "Cráteres, coladas y malpaíses",
+      "icon": "🌋",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 10,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Volcanoes",
+          "tagline": "Craters, lava flows and badlands",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-cn:laurisilva",
+      "name": "Bosques de niebla",
+      "tagline": "Laurisilva, fayal y pinar",
+      "icon": "🌿",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 8,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Cloud forests",
+          "tagline": "Laurel forest, faya-heath and pine",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-cn:orillas",
+      "name": "Orillas atlánticas",
+      "tagline": "Playas, faros y charcos",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 10,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Atlantic shores",
+          "tagline": "Beaches, lighthouses and rock pools",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-cn:miradores",
+      "name": "Miradores de las islas",
+      "tagline": "Donde se ve otra isla",
+      "icon": "👁",
+      "scope": {
+        "territoryId": "ES-CN",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 10,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Island viewpoints",
+          "tagline": "Where you can see another island",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

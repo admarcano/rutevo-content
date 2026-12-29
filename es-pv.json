@@ -1,0 +1,4908 @@
+{
+  "contentVersion": 12,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-PV",
+      "parentId": "ES",
+      "level": "region",
+      "name": "País Vasco",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-PV-bizkaia",
+      "parentId": "ES-PV",
+      "level": "zone",
+      "name": "Bizkaia",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-PV-gipuzkoa",
+      "parentId": "ES-PV",
+      "level": "zone",
+      "name": "Gipuzkoa",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-PV-alava",
+      "parentId": "ES-PV",
+      "level": "zone",
+      "name": "Álava",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-pv:san-juan-de-gaztelugatxe",
+      "slug": "san-juan-de-gaztelugatxe",
+      "name": "San Juan de Gaztelugatxe",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3320,
+        "elevationGainMeters": 241,
+        "elevationLossMeters": 243,
+        "durationMinutes": 85,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 810
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "tidal"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.447183,
+          "lon": -2.785223,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.44726,
+        "lon": -2.78504,
+        "source": "OpenStreetMap n2610912196 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:marismas-de-urdaibai",
+      "slug": "marismas-de-urdaibai",
+      "name": "Marismas de Urdaibai",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2861,
+        "elevationGainMeters": 43,
+        "elevationLossMeters": 45,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.346782,
+          "lon": -2.656836,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.34718,
+        "lon": -2.6574,
+        "source": "OpenStreetMap w335587717 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:bosque-de-oma",
+      "slug": "bosque-de-oma",
+      "name": "Bosque de Oma y Basondo",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5984,
+        "elevationGainMeters": 232,
+        "elevationLossMeters": 236,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8508238 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.333199,
+          "lon": -2.615224,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.33635,
+        "lon": -2.6169,
+        "source": "OpenStreetMap n2523799166 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:ermita-de-san-pedro-de-atxarre",
+      "slug": "ermita-de-san-pedro-de-atxarre",
+      "name": "Ermita de San Pedro de Atxarre",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5121,
+        "elevationGainMeters": 265,
+        "elevationLossMeters": 263,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.394117,
+          "lon": -2.664503,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.39651,
+        "lon": -2.67122,
+        "source": "OpenStreetMap n2610869479 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:cabo-matxitxako",
+      "slug": "cabo-matxitxako",
+      "name": "Cabo Matxitxako",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5129,
+        "elevationGainMeters": 223,
+        "elevationLossMeters": 227,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.455355,
+          "lon": -2.752896,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.45536,
+        "lon": -2.75284,
+        "source": "OpenStreetMap w227917522 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:ogono-y-elantxobe",
+      "slug": "ogono-y-elantxobe",
+      "name": "Cabo Ogoño y Elantxobe",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 3994,
+        "elevationGainMeters": 277,
+        "elevationLossMeters": 277,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "village",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.414244,
+          "lon": -2.648583,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.41424,
+        "lon": -2.64858,
+        "source": "OpenStreetMap n2610873165 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:acantilados-de-la-galea",
+      "slug": "acantilados-de-la-galea",
+      "name": "Acantilados de La Galea",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4233,
+        "elevationGainMeters": 55,
+        "elevationLossMeters": 51,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.373141,
+          "lon": -3.035899,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.37329,
+        "lon": -3.03608,
+        "source": "OpenStreetMap w512372851 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:anboto-desde-urkiola",
+      "slug": "anboto-desde-urkiola",
+      "name": "Anboto desde Urkiola",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9239,
+        "elevationGainMeters": 867,
+        "elevationLossMeters": 866,
+        "durationMinutes": 290,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 1410
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.087929,
+          "lon": -2.596247,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.08793,
+        "lon": -2.59624,
+        "source": "OpenStreetMap n26862484 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:cruz-del-gorbeia",
+      "slug": "cruz-del-gorbeia",
+      "name": "Cruz del Gorbeia",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 12149,
+        "elevationGainMeters": 729,
+        "elevationLossMeters": 731,
+        "durationMinutes": 270,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.033945,
+          "lon": -2.781368,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.03394,
+        "lon": -2.78137,
+        "source": "OpenStreetMap n511135960 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:hayedo-de-otzarreta",
+      "slug": "hayedo-de-otzarreta",
+      "name": "Hayedo de Otzarreta",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3641,
+        "elevationGainMeters": 16,
+        "elevationLossMeters": 18,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.050484,
+          "lon": -2.713107,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.04917,
+        "lon": -2.71307,
+        "source": "OpenStreetMap n7660431851 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:monte-serantes",
+      "slug": "monte-serantes",
+      "name": "Monte Serantes",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6542,
+        "elevationGainMeters": 444,
+        "elevationLossMeters": 443,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 300
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.334426,
+          "lon": -3.062691,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.33441,
+        "lon": -3.06278,
+        "source": "OpenStreetMap n301562987 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:pagasarri-desde-bilbao",
+      "slug": "pagasarri-desde-bilbao",
+      "name": "Pagasarri desde Bilbao",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 10548,
+        "elevationGainMeters": 587,
+        "elevationLossMeters": 586,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.219628,
+          "lon": -2.946583,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.21963,
+        "lon": -2.94658,
+        "source": "OpenStreetMap n511120231 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:dolmen-de-katillotxu",
+      "slug": "dolmen-de-katillotxu",
+      "name": "Dólmenes de Katillotxu",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8334,
+        "elevationGainMeters": 372,
+        "elevationLossMeters": 373,
+        "durationMinutes": 155,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "history",
+        "hiking",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 60
+          },
+          {
+            "kind": "tidal"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8941401 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.388391,
+          "lon": -2.712935,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.39487,
+        "lon": -2.71532,
+        "source": "OpenStreetMap w592355698 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:flysch-de-zumaia-a-deba",
+      "slug": "flysch-de-zumaia-a-deba",
+      "name": "Flysch de Zumaia a Deba",
+      "routeType": "pointToPoint",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13151,
+        "elevationGainMeters": 695,
+        "elevationLossMeters": 692,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 100
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "tidal"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 5497397 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.293031,
+          "lon": -2.354171,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.30021,
+        "lon": -2.26088,
+        "source": "OpenStreetMap w513659495 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:pasaia-a-donostia-por-ulia",
+      "slug": "pasaia-a-donostia-por-ulia",
+      "name": "De Pasaia a Donostia por Ulia",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5229,
+        "elevationGainMeters": 235,
+        "elevationLossMeters": 301,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 230
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 640
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.327187,
+          "lon": -1.971323,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.33033,
+        "lon": -1.95842,
+        "source": "OpenStreetMap n3406103381 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:monte-jaizkibel",
+      "slug": "monte-jaizkibel",
+      "name": "Monte Jaizkibel",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4787,
+        "elevationGainMeters": 235,
+        "elevationLossMeters": 233,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "coast",
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.353264,
+          "lon": -1.841809,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.35326,
+        "lon": -1.84181,
+        "source": "OpenStreetMap w202316520 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:penas-de-aia",
+      "slug": "penas-de-aia",
+      "name": "Peñas de Aia",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7748,
+        "elevationGainMeters": 620,
+        "elevationLossMeters": 624,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 100
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.293382,
+          "lon": -1.787458,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.28687,
+        "lon": -1.78349,
+        "source": "OpenStreetMap n479370796 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:txindoki",
+      "slug": "txindoki",
+      "name": "Txindoki desde Larraitz",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 10114,
+        "elevationGainMeters": 1029,
+        "elevationLossMeters": 1030,
+        "durationMinutes": 340,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 1810
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.019134,
+          "lon": -2.095409,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.02274,
+        "lon": -2.08843,
+        "source": "OpenStreetMap n4034337070 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:aizkorri-desde-arantzazu",
+      "slug": "aizkorri-desde-arantzazu",
+      "name": "Aizkorri desde Arantzazu",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 22530,
+        "elevationGainMeters": 1269,
+        "elevationLossMeters": 1270,
+        "durationMinutes": 490,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1511
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.951344,
+          "lon": -2.325247,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.95134,
+        "lon": -2.32523,
+        "source": "OpenStreetMap n5182240730 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:tunel-de-san-adrian",
+      "slug": "tunel-de-san-adrian",
+      "name": "Túnel de San Adrián",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4692,
+        "elevationGainMeters": 297,
+        "elevationLossMeters": 294,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "history",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18056173 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.936188,
+          "lon": -2.317464,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.93517,
+        "lon": -2.31569,
+        "source": "OpenStreetMap w118349252 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:monte-urgull",
+      "slug": "monte-urgull",
+      "name": "Monte Urgull",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2824,
+        "elevationGainMeters": 149,
+        "elevationLossMeters": 149,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 640
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.324117,
+          "lon": -1.992781,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.32485,
+        "lon": -1.98942,
+        "source": "OpenStreetMap n1249947305 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:getaria-a-zarautz",
+      "slug": "getaria-a-zarautz",
+      "name": "De Getaria a Zarautz",
+      "routeType": "pointToPoint",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4164,
+        "elevationGainMeters": 47,
+        "elevationLossMeters": 61,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "coast",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 240
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "tidal"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.287036,
+          "lon": -2.174551,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.30446,
+        "lon": -2.20374,
+        "source": "OpenStreetMap n27552586 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:parque-de-pagoeta",
+      "slug": "parque-de-pagoeta",
+      "name": "Parque de Pagoeta",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11913,
+        "elevationGainMeters": 678,
+        "elevationLossMeters": 678,
+        "durationMinutes": 250,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "nature",
+        "forest",
+        "hiking",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 6318144 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.248968,
+          "lon": -2.196667,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.24897,
+        "lon": -2.19667,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:via-verde-del-leitzaran",
+      "slug": "via-verde-del-leitzaran",
+      "name": "Vía verde del Leitzaran",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 12836,
+        "elevationGainMeters": 151,
+        "elevationLossMeters": 148,
+        "durationMinutes": 185,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (antiguo ferrocarril) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.173522,
+          "lon": -1.983971,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.17525,
+        "lon": -1.98289,
+        "source": "OpenStreetMap w436289172 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:monte-ernio",
+      "slug": "monte-ernio",
+      "name": "Monte Ernio desde Iturriotz",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7994,
+        "elevationGainMeters": 495,
+        "elevationLossMeters": 494,
+        "durationMinutes": 195,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-gipuzkoa"
+      ],
+      "primaryTerritoryId": "ES-PV-gipuzkoa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.170242,
+          "lon": -2.152775,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.17026,
+        "lon": -2.15276,
+        "source": "OpenStreetMap n948467963 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:salto-del-nervion",
+      "slug": "salto-del-nervion",
+      "name": "Salto del Nervión",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5401,
+        "elevationGainMeters": 171,
+        "elevationLossMeters": 174,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "waterfall",
+        "viewpoint",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2636547 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.939715,
+          "lon": -2.98143,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.93974,
+        "lon": -2.981,
+        "source": "OpenStreetMap n626586056 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:desfiladero-del-rio-puron",
+      "slug": "desfiladero-del-rio-puron",
+      "name": "Desfiladero del río Purón",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9849,
+        "elevationGainMeters": 270,
+        "elevationLossMeters": 274,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "nature",
+        "hiking",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.838811,
+          "lon": -3.235127,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.83882,
+        "lon": -3.23513,
+        "source": "OpenStreetMap n3428874882 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:laguardia-y-sus-lagunas",
+      "slug": "laguardia-y-sus-lagunas",
+      "name": "Laguardia y sus lagunas",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9088,
+        "elevationGainMeters": 92,
+        "elevationLossMeters": 92,
+        "durationMinutes": 120,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "nature",
+        "village",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 290
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.537367,
+          "lon": -2.564967,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.54277,
+        "lon": -2.56638,
+        "source": "OpenStreetMap w579825186 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:humedales-de-salburua",
+      "slug": "humedales-de-salburua",
+      "name": "Humedales de Salburua",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4830,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.857501,
+          "lon": -2.624958,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.86024,
+        "lon": -2.64227,
+        "source": "OpenStreetMap w41248969 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:cascada-de-gujuli",
+      "slug": "cascada-de-gujuli",
+      "name": "Cascada de Gujuli",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2902,
+        "elevationGainMeters": 78,
+        "elevationLossMeters": 78,
+        "durationMinutes": 45,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "waterfall",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.971136,
+          "lon": -2.911474,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.97348,
+        "lon": -2.91013,
+        "source": "OpenStreetMap n2210245632 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:monte-tolono",
+      "slug": "monte-tolono",
+      "name": "Toloño, balcón de La Rioja",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7894,
+        "elevationGainMeters": 615,
+        "elevationLossMeters": 615,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.622738,
+          "lon": -2.764247,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.62286,
+        "lon": -2.764,
+        "source": "OpenStreetMap n861317298 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:parque-de-izki",
+      "slug": "parque-de-izki",
+      "name": "Robledales de Izki",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 6129,
+        "elevationGainMeters": 69,
+        "elevationLossMeters": 66,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18056212 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.6593,
+          "lon": -2.482719,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.6638,
+        "lon": -2.50737,
+        "source": "OpenStreetMap w805424680 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:salinas-de-anana",
+      "slug": "salinas-de-anana",
+      "name": "Salinas de Añana y lago de Arreo",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 10212,
+        "elevationGainMeters": 332,
+        "elevationLossMeters": 336,
+        "durationMinutes": 175,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "history",
+        "nature",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 11183230 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.799533,
+          "lon": -2.986205,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.80011,
+        "lon": -2.98501,
+        "source": "OpenStreetMap n11083957869 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:garaio-y-ullibarri-gamboa",
+      "slug": "garaio-y-ullibarri-gamboa",
+      "name": "Garaio, a orillas de Ullíbarri-Gamboa",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3027,
+        "elevationGainMeters": 75,
+        "elevationLossMeters": 72,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-alava"
+      ],
+      "primaryTerritoryId": "ES-PV-alava",
+      "tags": [
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.908808,
+          "lon": -2.537156,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.90858,
+        "lon": -2.53629,
+        "source": "OpenStreetMap w503832741 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-pv:itsaslur-de-pobena-a-kobaron",
+      "slug": "itsaslur-de-pobena-a-kobaron",
+      "name": "Itsaslur, de Pobeña a Kobaron",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7281,
+        "elevationGainMeters": 157,
+        "elevationLossMeters": 156,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-PV",
+        "ES-PV-bizkaia"
+      ],
+      "primaryTerritoryId": "ES-PV-bizkaia",
+      "tags": [
+        "coast",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 210
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.351147,
+          "lon": -3.149778,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.35081,
+        "lon": -3.15011,
+        "source": "OpenStreetMap w98007326 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-pv:san-juan-de-gaztelugatxe",
+      "tagline": "Una ermita en un islote, al final de la escalera.",
+      "municipality": "Bermeo",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/san-juan-de-gaztelugatxe-1.jpg",
+      "whyGo": "Gaztelugatxe es un islote de Bermeo unido a tierra por un puente de dos arcos. Arriba hay una ermita dedicada a San Juan, cuyo origen se sitúa en el siglo X (Wikipedia).",
+      "best": "Subir el último tramo con el mar a los dos lados.",
+      "whatYouFind": [
+        "El puente de dos arcos y la ermita (Wikipedia)",
+        "El mirador sobre el islote, a la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Toda la bajada hay que volver a subirla",
+        "Los días de acceso controlado hace falta un tique gratuito: mira el calendario en bizkaia.eus",
+        "Unas 1 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la imagen más conocida de la costa vasca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/san-juan-de-gaztelugatxe-1.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaztelugache,_Bermeo,_Pa%C3%ADs_Vasco,_Espa%C3%B1a,_2019-08-13,_DD_14.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/san-juan-de-gaztelugatxe-2.jpg",
+          "author": "Nuri Lopez bartalamus",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_juan_de_gaztelugatxe,_Bilbao_(Unsplash).jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/san-juan-de-gaztelugatxe-3.jpg",
+          "author": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Access_path_to_San_Juan_de_Gaztelugatxe_hermitage,_Spain_(PPL1-Corrected_julesvernex2.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A hermitage on an islet, at the end of the staircase.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Gaztelugatxe is an islet in Bermeo joined to the land by a two-arched bridge. At the top there is a hermitage dedicated to Saint John, whose origin is placed in the 10th century (Wikipedia).",
+          "best": "Climbing the last stretch with the sea on both sides.",
+          "whatYouFind": [
+            "The two-arched bridge and the hermitage (Wikipedia)",
+            "The viewpoint above the islet, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Every step down has to be climbed back up",
+            "On controlled-access days you need a free ticket: check the calendar at bizkaia.eus",
+            "About 1 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best-known image of the Basque coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:marismas-de-urdaibai",
+      "tagline": "Un paseo hacia las aves de la ría.",
+      "municipality": "Gautegiz Arteaga",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/marismas-de-urdaibai-1.jpg",
+      "whyGo": "Urdaibai es reserva de la biosfera desde 1984 y zona de descanso e invernada de aves migratorias (Wikipedia). El paseo va de Gautegiz Arteaga al centro de aves de la marisma.",
+      "best": "Pararse a mirar sin prisa.",
+      "whatYouFind": [
+        "El Urdaibai Bird Center (OpenStreetMap)",
+        "La marisma de la ría de Oka"
+      ],
+      "beforeYouGo": [
+        "Consulta el horario del centro",
+        "Lleva prismáticos",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el humedal más importante del País Vasco.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/marismas-de-urdaibai-1.jpg",
+          "author": "FLAVIVSAETIVS",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marismas_del_Oka_03.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/marismas-de-urdaibai-2.jpg",
+          "author": "Miguel Sanz Alcántara",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marismas_de_Gautegiz_Arteaga_con_torre_al_fondo.JPG"
+        },
+        {
+          "asset": "pack:es-pv/photos/marismas-de-urdaibai-3.jpg",
+          "author": "Vanbasten 23",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrada_al_Urdaibai_Bird_Center.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A walk towards the birds of the estuary.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Urdaibai has been a biosphere reserve since 1984 and is a resting and wintering area for migratory birds (Wikipedia). The walk goes from Gautegiz Arteaga to the bird centre on the marsh.",
+          "best": "Stopping to watch, without hurrying.",
+          "whatYouFind": [
+            "The Urdaibai Bird Center (OpenStreetMap)",
+            "The marsh of the Oka estuary"
+          ],
+          "beforeYouGo": [
+            "Check the centre's opening hours",
+            "Bring binoculars",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most important wetland in the Basque Country.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:bosque-de-oma",
+      "tagline": "El bosque pintado y el valle que lo rodea.",
+      "municipality": "Kortezubi",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/bosque-de-oma-1.jpg",
+      "whyGo": "El bosque de Oma es la obra que Agustín Ibarrola pintó sobre los troncos entre 1982 y 1985, en el valle de Oma y cerca de la cueva de Santimamiñe (Wikipedia). El sendero PR-BI 180 recorre el valle en circuito.",
+      "best": "Buscar el punto exacto desde el que encajan las figuras.",
+      "whatYouFind": [
+        "El valle y el barrio de Oma (OpenStreetMap)",
+        "Encinares y caseríos de Kortezubi"
+      ],
+      "beforeYouGo": [
+        "Para entrar al bosque pintado hay que reservar antes, también en visita libre. Este circuito recorre el valle",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por mezclar arte, bosque y caseríos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/bosque-de-oma-1.jpg",
+          "author": "Simoncio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_de_Oma_(10).JPG"
+        },
+        {
+          "asset": "pack:es-pv/photos/bosque-de-oma-2.jpg",
+          "author": "Simoncio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_de_Oma_(26).JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The painted forest and the valley around it.",
+          "zoneName": "Bizkaia",
+          "whyGo": "The Oma forest is the work Agustín Ibarrola painted on the tree trunks between 1982 and 1985, in the Oma valley near the Santimamiñe cave (Wikipedia). The PR-BI 180 trail makes a loop through the valley.",
+          "best": "Finding the exact spot from which the figures line up.",
+          "whatYouFind": [
+            "The valley and hamlet of Oma (OpenStreetMap)",
+            "Holm-oak woods and farmhouses of Kortezubi"
+          ],
+          "beforeYouGo": [
+            "To enter the painted forest you must book ahead, even for an unguided visit. This loop goes around the valley",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for mixing art, forest and farmhouses.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:ermita-de-san-pedro-de-atxarre",
+      "tagline": "El balcón de Urdaibai.",
+      "municipality": "Ibarrangelu",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/ermita-de-san-pedro-de-atxarre-1.jpg",
+      "whyGo": "La cima de Atxarre, con su ermita de San Pedro, se asoma a la desembocadura de la ría (OpenStreetMap). Urdaibai es reserva de la biosfera desde 1984 (Wikipedia).",
+      "best": "Ver la ría y los arenales desde arriba.",
+      "whatYouFind": [
+        "El mirador de San Pedro de Atxarre (OpenStreetMap)",
+        "Encinar cantábrico en la subida"
+      ],
+      "beforeYouGo": [
+        "El tramo final es empinado",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener la mejor vista de Urdaibai.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/ermita-de-san-pedro-de-atxarre-1.jpg",
+          "author": "Euskaldunaa",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atxarre,_Euskal_Herria.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/ermita-de-san-pedro-de-atxarre-2.jpg",
+          "author": "Euskaldunaa",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atxarreko_baseliza,_Euskal_Herria.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/ermita-de-san-pedro-de-atxarre-3.jpg",
+          "author": "Telle",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_pedro_atxarre_mendia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The balcony of Urdaibai.",
+          "zoneName": "Bizkaia",
+          "whyGo": "The summit of Atxarre, with its San Pedro hermitage, looks out over the mouth of the estuary (OpenStreetMap). Urdaibai has been a biosphere reserve since 1984 (Wikipedia).",
+          "best": "Seeing the estuary and the sandbanks from above.",
+          "whatYouFind": [
+            "The San Pedro de Atxarre viewpoint (OpenStreetMap)",
+            "Cantabrian holm-oak wood on the way up"
+          ],
+          "beforeYouGo": [
+            "The final stretch is steep",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having the best view of Urdaibai.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:cabo-matxitxako",
+      "tagline": "Al faro más saliente de Bizkaia.",
+      "municipality": "Bermeo",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/cabo-matxitxako-1.jpg",
+      "whyGo": "La ruta va desde el monumento a los marinos del combate de Matxitxako hasta el faro, en la punta del cabo (OpenStreetMap).",
+      "best": "Llegar a donde se acaba la tierra.",
+      "whatYouFind": [
+        "El monumento a los marinos del combate de Matxitxako (OpenStreetMap)",
+        "El faro viejo y el nuevo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte del camino va por carretera",
+        "Con viento fuerte, aléjate del borde",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el cabo de Bizkaia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/cabo-matxitxako-1.jpg",
+          "author": "Vanbasten 23",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matxitxako_Lighthouse_(1).jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/cabo-matxitxako-2.jpg",
+          "author": "Tiia Monto",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_of_Matxitxako_-_path_7.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/cabo-matxitxako-3.jpg",
+          "author": "Jesús Ignacio Bravo Soler",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Lighthouse_(101048441).jpeg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "To the outermost lighthouse in Bizkaia.",
+          "zoneName": "Bizkaia",
+          "whyGo": "The route goes from the monument to the sailors of the battle of Matxitxako to the lighthouse, at the tip of the cape (OpenStreetMap).",
+          "best": "Reaching the point where the land ends.",
+          "whatYouFind": [
+            "The monument to the sailors of the battle of Matxitxako (OpenStreetMap)",
+            "The old and new lighthouses (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the way runs on the road",
+            "In strong wind, keep away from the edge",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the cape of Bizkaia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:ogono-y-elantxobe",
+      "tagline": "Del pueblo colgado al acantilado.",
+      "municipality": "Elantxobe",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/ogono-y-elantxobe-1.jpg",
+      "whyGo": "Elantxobe nació de un barrio de Ibarrangelu que fue creciendo hacia el puerto (Wikipedia). Desde sus calles en cuesta se sube al cabo Ogoño y a su mirador (OpenStreetMap).",
+      "best": "Ver Elantxobe desde el puerto y luego desde el monte.",
+      "whatYouFind": [
+        "Elantxobe y su puerto",
+        "El mirador del cabo Ogoño (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Arriba hay cortados sin protección",
+        "La subida es corta pero empinada",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por juntar un pueblo en cuesta y un gran acantilado.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/ogono-y-elantxobe-1.jpg",
+          "author": "Ander Abadia Zallo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:27032018-Elantxobe-general.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/ogono-y-elantxobe-2.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elanchove_-_026.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the hanging village to the cliff.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Elantxobe grew out of a neighbourhood of Ibarrangelu that spread down towards the harbour (Wikipedia). From its steep streets you climb to Cape Ogoño and its viewpoint (OpenStreetMap).",
+          "best": "Seeing Elantxobe from the harbour and then from the hill.",
+          "whatYouFind": [
+            "Elantxobe and its harbour",
+            "The Cape Ogoño viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At the top there are unprotected drops",
+            "The climb is short but steep",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining a hillside village and a great cliff.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:acantilados-de-la-galea",
+      "tagline": "Molino, fuerte y faro sobre el Abra.",
+      "municipality": "Getxo",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/acantilados-de-la-galea-1.jpg",
+      "whyGo": "El fuerte de La Galea, del siglo XVIII, guarda la entrada de la ría del Nervión y es una de las construcciones militares de su época mejor conservadas del País Vasco (Wikipedia). El paseo sale del molino de Aixerrota.",
+      "best": "Un acantilado al que se llega casi en metro.",
+      "whatYouFind": [
+        "El molino de Aixerrota (OpenStreetMap)",
+        "El fuerte de La Galea (Wikipedia)",
+        "El faro de Punta Galea (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Ve por el camino: el borde es inestable",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser costa brava a un paso de Bilbao.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/acantilados-de-la-galea-1.jpg",
+          "author": "alaitz (Tagzania user ID: 18597)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aixerrota_-_Molino_de_Aixerrota_-_Tagzania_-_1773942855444.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/acantilados-de-la-galea-2.jpg",
+          "author": "Enrique Ayesta Perojo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aixerrota_Galean.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Windmill, fort and lighthouse above the Abra.",
+          "zoneName": "Bizkaia",
+          "whyGo": "The 18th-century La Galea fort guards the entrance to the Nervión estuary and is one of the best-preserved military buildings of its time in the Basque Country (Wikipedia). The walk starts at the Aixerrota windmill.",
+          "best": "A cliff you can almost reach by metro.",
+          "whatYouFind": [
+            "The Aixerrota windmill (OpenStreetMap)",
+            "The La Galea fort (Wikipedia)",
+            "The Punta Galea lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Stay on the path: the edge is unstable",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being wild coast a step from Bilbao.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:anboto-desde-urkiola",
+      "tagline": "La morada de Mari.",
+      "municipality": "Abadiño",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/anboto-desde-urkiola-1.jpg",
+      "whyGo": "El Anboto, de 1.331 metros, es la cumbre principal de los montes del Duranguesado y la morada de la diosa Mari en la mitología vasca (Wikipedia). Se sube desde el puerto de Urkiola.",
+      "best": "Pisar una cumbre de leyenda.",
+      "whatYouFind": [
+        "El puerto de Urkiola (OpenStreetMap)",
+        "La cumbre del Anboto, en el parque natural de Urkiola (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El tramo final es roca, con caída: no es para principiantes",
+        "Con niebla o hielo, no subas",
+        "Unas 4 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña más mítica del país.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/anboto-desde-urkiola-1.jpg",
+          "author": "Samu",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anboto_IMG_37452.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/anboto-desde-urkiola-2.jpg",
+          "author": "Samu",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anboto_100_7112.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/anboto-desde-urkiola-3.jpg",
+          "author": "Asier Sarasua Aranberri",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anboto,_Alluitzetik.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The home of Mari.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Anboto, 1,331 metres, is the main summit of the Durangaldea mountains and the home of the goddess Mari in Basque mythology (Wikipedia). The climb starts at the Urkiola pass.",
+          "best": "Standing on a summit of legend.",
+          "whatYouFind": [
+            "The Urkiola pass (OpenStreetMap)",
+            "The summit of Anboto, in the Urkiola natural park (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The final stretch is rock, with a drop: not for beginners",
+            "In fog or ice, do not climb",
+            "About 4 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most mythical mountain in the country.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:cruz-del-gorbeia",
+      "tagline": "La gran cruz de los montes vascos.",
+      "municipality": "Zeanuri",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/cruz-del-gorbeia-1.jpg",
+      "whyGo": "El Gorbeia, de 1.482 metros, es la cumbre más alta de su macizo y tiene una cruz desde 1899; la actual mide 17,23 metros (Wikipedia). Se sube desde Pagomakurre.",
+      "best": "Ver la cruz a lo lejos y acabar bajo ella.",
+      "whatYouFind": [
+        "La cruz del Gorbeia (Wikipedia)",
+        "El área de Pagomakurre, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Arriba el viento y la niebla cambian la ruta en minutos",
+        "Unas 4 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la subida clásica del montañismo vasco.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/cruz-del-gorbeia-1.jpg",
+          "author": "Jenniferveramartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruz_del_Gorbea_y_caballos.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/cruz-del-gorbeia-2.jpg",
+          "author": "Jon Agüera",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cruz_del_Gorbea_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The great cross of the Basque mountains.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Gorbeia, 1,482 metres, is the highest summit of its massif and has had a cross since 1899; the current one is 17.23 metres tall (Wikipedia). The climb starts at Pagomakurre.",
+          "best": "Seeing the cross in the distance and ending up beneath it.",
+          "whatYouFind": [
+            "The Gorbeia cross (Wikipedia)",
+            "The Pagomakurre area, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At the top wind and fog can change the route in minutes",
+            "About 4 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the classic climb of Basque mountaineering.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:hayedo-de-otzarreta",
+      "tagline": "Hayas como candelabros.",
+      "municipality": "Zeanuri",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/hayedo-de-otzarreta-1.jpg",
+      "whyGo": "El hayedo de Otzarreta es un pequeño bosque junto a un arroyo, en la zona de Barazar (OpenStreetMap). El paseo sale del área recreativa de Saldropo y es casi llano.",
+      "best": "Ir en otoño, o con niebla.",
+      "whatYouFind": [
+        "El hayedo de Otzarreta (OpenStreetMap)",
+        "El área recreativa de Saldropo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es un bosque frágil: no pises las raíces ni salgas del camino",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el bosque más fotografiado de Euskadi.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/hayedo-de-otzarreta-1.jpg",
+          "author": "HACERCANDOME",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSCF9554_(1)_OTXARRETA.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/hayedo-de-otzarreta-2.jpg",
+          "author": "Mikipons",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hayedo_Otzarreta_Gorbeia_1.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/hayedo-de-otzarreta-3.jpg",
+          "author": "Jesús Ignacio Bravo Soler",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singular_(68800189).jpeg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Beeches like candelabras.",
+          "zoneName": "Bizkaia",
+          "whyGo": "The Otzarreta beech wood is a small forest beside a stream, in the Barazar area (OpenStreetMap). The walk starts at the Saldropo picnic area and is almost flat.",
+          "best": "Going in autumn, or in fog.",
+          "whatYouFind": [
+            "The Otzarreta beech wood (OpenStreetMap)",
+            "The Saldropo picnic area (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is a fragile forest: do not step on the roots or leave the path",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most photographed forest in the Basque Country.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:monte-serantes",
+      "tagline": "La atalaya del puerto de Bilbao.",
+      "municipality": "Santurtzi",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/monte-serantes-1.jpg",
+      "whyGo": "El Serantes tiene 452 metros y domina la bocana de la ría y todo el puerto (Wikipedia). Arriba quedan una torre y restos de un fuerte (OpenStreetMap).",
+      "best": "El contraste entre los barcos y el monte.",
+      "whatYouFind": [
+        "La torre y el fuerte del Serantes (OpenStreetMap)",
+        "El puerto de Bilbao a los pies (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La subida es continua desde el centro de Santurtzi",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por empezar en la ciudad y acabar en una cima.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/monte-serantes-1.jpg",
+          "author": "Rafuki 33",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre%C3%B3n_del_Serantes_restaurado.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-serantes-2.jpg",
+          "author": "Gorka Salces",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abra_eta_Bilboaldea_Seranteseko_tontorretik_(Santurtzi).jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-serantes-3.jpg",
+          "author": "Gorka Salces",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Fuerte_Seranteseko_tontorretik_(Santurtzi).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The lookout over the port of Bilbao.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Serantes is 452 metres high and overlooks the mouth of the estuary and the whole port (Wikipedia). At the top there is a tower and the remains of a fort (OpenStreetMap).",
+          "best": "The contrast between the ships and the mountain.",
+          "whatYouFind": [
+            "The tower and fort of Serantes (OpenStreetMap)",
+            "The port of Bilbao at your feet (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The climb is steady from the centre of Santurtzi",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for starting in the city and ending on a summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:pagasarri-desde-bilbao",
+      "tagline": "El monte de los bilbaínos.",
+      "municipality": "Bilbao",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/pagasarri-desde-bilbao-1.jpg",
+      "whyGo": "El Pagasarri, de 671 metros, es la montaña más popular junto a Bilbao. Cerca de la cumbre hay un refugio de 1914 (Wikipedia).",
+      "best": "Salir de la ciudad andando, sin coger el coche.",
+      "whatYouFind": [
+        "El refugio y el área recreativa (Wikipedia)",
+        "Vistas de Bilbao durante la subida"
+      ],
+      "beforeYouGo": [
+        "Los fines de semana hay mucha gente",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque es una costumbre, no solo una ruta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/pagasarri-desde-bilbao-1.jpg",
+          "author": "Iñaki Lopez de Luzuriaga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagasarri_-_Bizkaia_(2024)_5.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/pagasarri-desde-bilbao-2.jpg",
+          "author": "EGIZU Getxo Euskaldun Elkartea",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elurtegia.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/pagasarri-desde-bilbao-3.jpg",
+          "author": "Iñaki Lopez de Luzuriaga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagasarri_-_Bizkaia_(2024)_3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The mountain of the people of Bilbao.",
+          "zoneName": "Bizkaia",
+          "whyGo": "Pagasarri, 671 metres, is the most popular mountain next to Bilbao. Near the summit there is a refuge from 1914 (Wikipedia).",
+          "best": "Leaving the city on foot, without taking the car.",
+          "whatYouFind": [
+            "The refuge and picnic area (Wikipedia)",
+            "Views of Bilbao on the way up"
+          ],
+          "beforeYouGo": [
+            "At weekends there are a lot of people",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because it is a custom, not just a route.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:dolmen-de-katillotxu",
+      "tagline": "Tumbas de hace miles de años sobre Mundaka.",
+      "municipality": "Mundaka",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/dolmen-de-katillotxu-1.jpg",
+      "whyGo": "En la cima del Katillotxu, de 337 metros, hay varios monumentos del Neolítico (Wikipedia). El PR-BI 176 los visita en circuito desde Mundaka.",
+      "best": "Pensar quién eligió estas vistas.",
+      "whatYouFind": [
+        "Los túmulos de Katillotxu (OpenStreetMap)",
+        "La ría de Urdaibai al otro lado (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "No subas a los túmulos",
+        "Unas 2 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir prehistoria y costa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/dolmen-de-katillotxu-1.jpg",
+          "author": "MiguelAlanCS",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sendero_PR-BI_176_-_foto_13.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/dolmen-de-katillotxu-2.jpg",
+          "author": "Telle",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katillotxu_mendia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Tombs thousands of years old above Mundaka.",
+          "zoneName": "Bizkaia",
+          "whyGo": "On the summit of Katillotxu, 337 metres, there are several Neolithic monuments (Wikipedia). The PR-BI 176 visits them in a loop from Mundaka.",
+          "best": "Wondering who chose these views.",
+          "whatYouFind": [
+            "The Katillotxu burial mounds (OpenStreetMap)",
+            "The Urdaibai estuary on the other side (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Do not climb on the burial mounds",
+            "About 2 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking prehistory and coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:flysch-de-zumaia-a-deba",
+      "tagline": "El libro de piedra de la costa.",
+      "municipality": "Zumaia",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/flysch-de-zumaia-a-deba-1.jpg",
+      "whyGo": "El flysch alterna capas duras y blandas que el mar desgasta a distinto ritmo (Wikipedia). Entre Zumaia y Deba, la etapa 5 del GR 121 camina sobre los acantilados que lo muestran (OpenStreetMap).",
+      "best": "Ver las capas asomar en marea baja.",
+      "whatYouFind": [
+        "La ermita de San Telmo, en Zumaia (OpenStreetMap)",
+        "Los acantilados de flysch hasta Deba"
+      ],
+      "beforeYouGo": [
+        "Es solo ida, con muchas subidas y bajadas",
+        "La vuelta se puede hacer en tren: hay estación en Deba (OpenStreetMap)",
+        "Unas 4 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ruta más singular de la costa vasca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/flysch-de-zumaia-a-deba-1.jpg",
+          "author": "Jörg Braukmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flysch_coast_between_Deba_and_Zumaia.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/flysch-de-zumaia-a-deba-2.jpg",
+          "author": "Jörg Braukmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/flysch-de-zumaia-a-deba-3.jpg",
+          "author": "Vilanchelo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flysch-Zumaia@vilanchelo.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The coast's book of stone.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Flysch alternates hard and soft layers that the sea wears away at different rates (Wikipedia). Between Zumaia and Deba, stage 5 of the GR 121 walks along the cliffs that show it (OpenStreetMap).",
+          "best": "Seeing the layers emerge at low tide.",
+          "whatYouFind": [
+            "The San Telmo hermitage, in Zumaia (OpenStreetMap)",
+            "The flysch cliffs to Deba"
+          ],
+          "beforeYouGo": [
+            "It is one way only, with a lot of ups and downs",
+            "You can come back by train: there is a station in Deba (OpenStreetMap)",
+            "About 4 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most unusual route on the Basque coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:pasaia-a-donostia-por-ulia",
+      "tagline": "De una bocana a una playa de ciudad.",
+      "municipality": "Pasaia",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/pasaia-a-donostia-por-ulia-1.jpg",
+      "whyGo": "Ulia se extiende desde la playa de Zurriola hasta el puerto de Pasaia. Desde la Edad Media hubo allí vigías que avisaban de las ballenas (Wikipedia).",
+      "best": "Salir de un puerto encajado y acabar en la playa.",
+      "whatYouFind": [
+        "El faro de La Plata (OpenStreetMap)",
+        "El monte Ulia y sus acantilados (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Es solo ida: se vuelve en transporte público",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la mejor entrada andando a Donostia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/pasaia-a-donostia-por-ulia-1.jpg",
+          "author": "Ander.gd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donostia_Uliatik.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/pasaia-a-donostia-por-ulia-2.jpg",
+          "author": "Christian Fenske (Gozatu! Donostia-San Sebastián)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturbelassener_Wanderweg_auf_dem_Monte_Ulia_zwischen_Donostia-San_Sebasti%C3%A1n_und_Pasaia.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/pasaia-a-donostia-por-ulia-3.jpg",
+          "author": "Ainhize Mesanza",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Ul%C3%ADa,_Donostia,_San_Sebasti%C3%A1n.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From a harbour mouth to a city beach.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Ulia stretches from Zurriola beach to the port of Pasaia. From the Middle Ages there were lookouts there who warned of whales (Wikipedia).",
+          "best": "Leaving a tucked-away harbour and ending on the beach.",
+          "whatYouFind": [
+            "The La Plata lighthouse (OpenStreetMap)",
+            "Monte Ulia and its cliffs (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is one way only: you come back by public transport",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best way into Donostia on foot.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:monte-jaizkibel",
+      "tagline": "La montaña que cae al mar.",
+      "municipality": "Hondarribia",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/monte-jaizkibel-1.jpg",
+      "whyGo": "Desde la ermita de Guadalupe se sube por el cordal del Jaizkibel, jalonado de torres antiguas y dólmenes, hasta el mirador (OpenStreetMap).",
+      "best": "Tener el mar a un lado y los montes al otro.",
+      "whatYouFind": [
+        "La ermita y el fuerte de Guadalupe (OpenStreetMap)",
+        "Dólmenes y crómlechs de Jaizkibel (OpenStreetMap)",
+        "El mirador de Jaizkibel (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El cordal está muy expuesto al viento",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser monte y mar en el mismo paso.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/monte-jaizkibel-1.jpg",
+          "author": "Iñaki Lopez de Luzuriaga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaizkibel_eta_ingurumaria_(2025)_1.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-jaizkibel-2.jpg",
+          "author": "Iñaki Lopez de Luzuriaga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaizkibel_eta_ingurumaria_(2025)_3.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-jaizkibel-3.jpg",
+          "author": "Ondare Lagunak",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaizkibel_-_Erentzin_kala_001.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The mountain that drops into the sea.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "From the Guadalupe hermitage you climb the Jaizkibel ridge, dotted with old towers and dolmens, to the viewpoint (OpenStreetMap).",
+          "best": "Having the sea on one side and the mountains on the other.",
+          "whatYouFind": [
+            "The Guadalupe hermitage and fort (OpenStreetMap)",
+            "Dolmens and stone circles of Jaizkibel (OpenStreetMap)",
+            "The Jaizkibel viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The ridge is very exposed to the wind",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being mountain and sea in the same step.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:penas-de-aia",
+      "tagline": "Granito en un país de caliza.",
+      "municipality": "Oiartzun",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/penas-de-aia-1.jpg",
+      "whyGo": "Las Peñas de Aia no nacieron como las demás montañas de la zona, sino por una intrusión de granito. Dan nombre al parque natural y forman tres cumbres (Wikipedia).",
+      "best": "Trepar entre bloques con el mar a la vista.",
+      "whatYouFind": [
+        "La cumbre de Irumugarrieta (OpenStreetMap)",
+        "Vistas de la costa y de Navarra (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Cerca de la cima hay pasos de roca: hay que usar las manos",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña más distinta de Gipuzkoa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/penas-de-aia-1.jpg",
+          "author": "Jörg Braukmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aiako_Harria_(West_face).jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/penas-de-aia-2.jpg",
+          "author": "Euskaldunaa",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aiako_Harria_2,_Euskal_Herria.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Granite in a land of limestone.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "The Peñas de Aia were not formed like the other mountains in the area, but by an intrusion of granite. They give the natural park its name and form three summits (Wikipedia).",
+          "best": "Scrambling among boulders with the sea in view.",
+          "whatYouFind": [
+            "The summit of Irumugarrieta (OpenStreetMap)",
+            "Views of the coast and of Navarre (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Near the top there are rocky sections: you need your hands",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most different mountain in Gipuzkoa.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:txindoki",
+      "tagline": "El pico que se reconoce desde todas partes.",
+      "municipality": "Abaltzisketa",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/txindoki-1.jpg",
+      "whyGo": "El Txindoki, de 1.346 metros, es uno de los montes más emblemáticos de Gipuzkoa. La leyenda pone en su cumbre una de las casas de Mari (Wikipedia). Se sube desde Larraitz.",
+      "best": "La silueta afilada, cada vez más cerca.",
+      "whatYouFind": [
+        "La ermita de Larraitz, al pie (Wikipedia)",
+        "La cumbre, en el parque natural de Aralar (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Son más de mil metros de subida",
+        "El final es empinado y rocoso",
+        "Unas 5 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cumbre que todo montañero guipuzcoano ha subido.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/txindoki-1.jpg",
+          "author": "Euskaldunaa",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Txindoki_Zaldibitik,_Euskal_Herria.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/txindoki-2.jpg",
+          "author": "Anartz Mugika",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Txindoki_Gailurra.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/txindoki-3.jpg",
+          "author": "Xabier Eskisabel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larrunarri_edo_Txindoki_Gaintzatik,_Euskal_Herria.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The peak you recognise from everywhere.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Txindoki, 1,346 metres, is one of the most emblematic mountains in Gipuzkoa. Legend places one of Mari's houses on its summit (Wikipedia). The climb starts at Larraitz.",
+          "best": "The sharp silhouette, closer and closer.",
+          "whatYouFind": [
+            "The Larraitz hermitage, at the foot (Wikipedia)",
+            "The summit, in the Aralar natural park (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is more than a thousand metres of climbing",
+            "The end is steep and rocky",
+            "About 5 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the summit every Gipuzkoa mountaineer has climbed.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:aizkorri-desde-arantzazu",
+      "tagline": "Del santuario a la cresta, por las campas de Urbia.",
+      "municipality": "Oñati",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/aizkorri-desde-arantzazu-1.jpg",
+      "whyGo": "El Aizkorri, de 1.528 metros, tiene una ermita en la cima y a sus pies las campas de Urbia, donde pasta el ganado (Wikipedia). La ruta sale de Arantzazu.",
+      "best": "El cambio del hayedo a la pradera abierta.",
+      "whatYouFind": [
+        "El santuario de Arantzazu, en la salida (OpenStreetMap)",
+        "Las campas de Urbia (Wikipedia)",
+        "La ermita de la cumbre (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Es una jornada larga",
+        "La cresta final es rocosa",
+        "Unas 8 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por reunir santuario, pastos y gran cumbre.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/aizkorri-desde-arantzazu-1.jpg",
+          "author": "Mikel (Tagzania user ID: 16)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aizkorri_-_Aizkorri_-_Tagzania_-_1766994413175.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/aizkorri-desde-arantzazu-2.jpg",
+          "author": "Mikel (Tagzania user ID: 16)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aizkorri_-_Aizkorri_-_Tagzania_-_1766994412779.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/aizkorri-desde-arantzazu-3.jpg",
+          "author": "Kent Wang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aizkorri_hike_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the sanctuary to the ridge, across the Urbia meadows.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Aizkorri, 1,528 metres, has a hermitage on the summit and at its foot the Urbia meadows, where livestock graze (Wikipedia). The route starts at Arantzazu.",
+          "best": "The change from beech wood to open pasture.",
+          "whatYouFind": [
+            "The Arantzazu sanctuary, at the start (OpenStreetMap)",
+            "The Urbia meadows (Wikipedia)",
+            "The summit hermitage (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is a long day",
+            "The final ridge is rocky",
+            "About 8 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for bringing together sanctuary, pastures and a great summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:tunel-de-san-adrian",
+      "tagline": "El camino que cruza la montaña por dentro.",
+      "municipality": "Asparrena",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/tunel-de-san-adrian-1.jpg",
+      "whyGo": "El túnel de San Adrián es una cueva natural de 55 metros, a 1.000 metros de altitud, que permite pasar de un lado a otro de la sierra (Wikipedia). El PR-A 12 sube hasta allí desde el lado alavés.",
+      "best": "Entrar por Álava y asomarse a Gipuzkoa.",
+      "whatYouFind": [
+        "El túnel natural de San Adrián (Wikipedia)",
+        "Hayedo en la subida"
+      ],
+      "beforeYouGo": [
+        "Dentro el suelo es irregular y puede estar mojado",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paso usado durante siglos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/tunel-de-san-adrian-1.jpg",
+          "author": "Uranzu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Adrian_tunela.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/tunel-de-san-adrian-2.jpg",
+          "author": "Xabier Eskisabel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Adrian,_Aizkorri,_Euskal_Herria.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The path that goes through the mountain.",
+          "zoneName": "Álava",
+          "whyGo": "The San Adrián tunnel is a 55-metre natural cave, at 1,000 metres, that lets you pass from one side of the range to the other (Wikipedia). The PR-A 12 climbs to it from the Álava side.",
+          "best": "Going in from Álava and looking out into Gipuzkoa.",
+          "whatYouFind": [
+            "The San Adrián natural tunnel (Wikipedia)",
+            "Beech wood on the way up"
+          ],
+          "beforeYouGo": [
+            "Inside, the ground is uneven and may be wet",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a passage used for centuries.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:monte-urgull",
+      "tagline": "La vieja fortaleza de Donostia.",
+      "municipality": "Donostia / San Sebastián",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/monte-urgull-1.jpg",
+      "whyGo": "Urgull separa la Parte Vieja del mar. Conserva las fortificaciones de la ciudad y fue el último bastión francés en el asedio de 1813 (Wikipedia).",
+      "best": "Salir del bullicio y estar solo en diez minutos.",
+      "whatYouFind": [
+        "El castillo de la Mota (Wikipedia)",
+        "Vistas de las playas de la ciudad (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Consulta el horario de cierre del parque",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser historia y mirador en una hora.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/monte-urgull-1.jpg",
+          "author": "Mariordo (Mario Roberto Durán Ortiz)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Monte_Urgull_06_2012_2504.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-urgull-2.jpg",
+          "author": "Javi Guerra Hernando",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_(Guip%C3%BAzcoa)-Monte_Urgull-2-Ca%C3%B1ones.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The old fortress of Donostia.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Urgull separates the Old Town from the sea. It keeps the city's fortifications and was the last French stronghold in the siege of 1813 (Wikipedia).",
+          "best": "Leaving the bustle and being alone in ten minutes.",
+          "whatYouFind": [
+            "The Mota castle (Wikipedia)",
+            "Views of the city's beaches (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Check the park's closing time",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being history and viewpoint in one hour.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:getaria-a-zarautz",
+      "tagline": "El paseo entre la carretera y las olas.",
+      "municipality": "Getaria",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/getaria-a-zarautz-1.jpg",
+      "whyGo": "De la villa de Getaria a la playa de Zarautz, siguiendo la costa todo el rato.",
+      "best": "Con temporal, ver romper las olas desde lejos.",
+      "whatYouFind": [
+        "El casco de Getaria",
+        "La playa de Zarautz"
+      ],
+      "beforeYouGo": [
+        "Va junto a la carretera: usa siempre el paseo",
+        "Con temporal el paseo puede cerrarse",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paseo fácil entre dos villas marineras.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/getaria-a-zarautz-1.jpg",
+          "author": "Cosal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Getaria,_Harbour_and_Mount_San_Anton.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/getaria-a-zarautz-2.jpg",
+          "author": "Zarateman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Getaria_-_Rat%C3%B3n_2.JPG"
+        },
+        {
+          "asset": "pack:es-pv/photos/getaria-a-zarautz-3.jpg",
+          "author": "Genghis Khan Domenek",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAT%C3%93N_DE_GETARIA,_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The walk between the road and the waves.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "From the town of Getaria to the beach of Zarautz, following the coast the whole way.",
+          "best": "In a storm, watching the waves break from a distance.",
+          "whatYouFind": [
+            "The old town of Getaria",
+            "Zarautz beach"
+          ],
+          "beforeYouGo": [
+            "It runs next to the road: always use the promenade",
+            "In a storm the promenade may close",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an easy walk between two fishing towns.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:parque-de-pagoeta",
+      "tagline": "Hayedos, molinos y una cruz sobre la costa.",
+      "municipality": "Aia",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/parque-de-pagoeta-1.jpg",
+      "whyGo": "Pagoeta significa lugar donde abundan las hayas. Es parque natural desde 1998 y queda entre la costa y los valles del interior (Wikipedia). El PR-GI 4002 sube desde Aia hasta la cruz.",
+      "best": "Ver el mar desde un monte de hayas.",
+      "whatYouFind": [
+        "La cruz de Pagoeta, al final de la subida (OpenStreetMap)",
+        "Bosque del parque natural (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La subida es constante",
+        "Unas 4 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser bosque con vistas al mar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/parque-de-pagoeta-1.jpg",
+          "author": "Ibai1984",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agorregi_Burdinola_-_Pagoeta_-_Aia.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/parque-de-pagoeta-2.jpg",
+          "author": "Theklan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altxerri_erreka_-_Agorregi_-_Pagoeta.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/parque-de-pagoeta-3.jpg",
+          "author": "Varebal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_11Pagoeta(21).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Beech woods, mills and a cross above the coast.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Pagoeta means place where beeches abound. It has been a natural park since 1998 and lies between the coast and the inland valleys (Wikipedia). The PR-GI 4002 climbs from Aia to the cross.",
+          "best": "Seeing the sea from a mountain of beeches.",
+          "whatYouFind": [
+            "The Pagoeta cross, at the end of the climb (OpenStreetMap)",
+            "Forest of the natural park (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The climb is steady",
+            "About 4 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being forest with views of the sea.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:via-verde-del-leitzaran",
+      "tagline": "El valle del viejo tren.",
+      "municipality": "Andoain",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/via-verde-del-leitzaran-1.jpg",
+      "whyGo": "El Leitzaran nace en Navarra y baja 42 kilómetros hasta Andoain. Es zona especial de conservación (Wikipedia). El camino remonta el valle hasta el puente de Inturia.",
+      "best": "Andar junto al río sin ver una carretera.",
+      "whatYouFind": [
+        "El puente de Inturia (OpenStreetMap)",
+        "El río Leitzaran y su bosque"
+      ],
+      "beforeYouGo": [
+        "Es también camino de bicicletas",
+        "Lleva linterna por si hay túneles",
+        "Unas 3 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el valle más solitario cerca de Donostia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/via-verde-del-leitzaran-1.jpg",
+          "author": "Cherubino",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_la_V%C3%ADa_Verde_del_Plazaola_10.JPG"
+        },
+        {
+          "asset": "pack:es-pv/photos/via-verde-del-leitzaran-2.jpg",
+          "author": "Alberto Pecharroman Ferrer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZEC_ES2120013_Rio_Leitzaran_Ibaia_Basque_Country_._Andoain._People.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/via-verde-del-leitzaran-3.jpg",
+          "author": "Alberto Pecharroman Ferrer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZEC_ES2120013_Rio_Leitzaran_Ibaia_Basque_Country_Andoain._._Gipuzkoa.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The valley of the old train.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "The Leitzaran rises in Navarre and flows 42 kilometres down to Andoain. It is a special area of conservation (Wikipedia). The path goes up the valley to the Inturia bridge.",
+          "best": "Walking beside the river without seeing a road.",
+          "whatYouFind": [
+            "The Inturia bridge (OpenStreetMap)",
+            "The Leitzaran river and its forest"
+          ],
+          "beforeYouGo": [
+            "It is also a cycle path",
+            "Bring a torch in case there are tunnels",
+            "About 3 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the loneliest valley near Donostia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:monte-ernio",
+      "tagline": "La cumbre de las cruces.",
+      "municipality": "Aia",
+      "zoneName": "Gipuzkoa",
+      "image": "pack:es-pv/photos/monte-ernio-1.jpg",
+      "whyGo": "El Hernio, o Ernio, de 1.078 metros, es un macizo calizo en el centro de Gipuzkoa, coronado por una gran cruz (Wikipedia). Se sube desde el barrio de Iturriotz por el collado de Zelatun.",
+      "best": "Las vistas de la costa desde la cruz.",
+      "whatYouFind": [
+        "El collado de Zelatun (OpenStreetMap)",
+        "La cruz de la cumbre (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El último tramo es empinado y pedregoso",
+        "Unas 3 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el mirador central de Gipuzkoa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/monte-ernio-1.jpg",
+          "author": "Desconocido",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernio_eta_Zelatun_(94-357).jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-ernio-2.jpg",
+          "author": "Josuloidi23",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hernio_mendia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The summit of the crosses.",
+          "zoneName": "Gipuzkoa",
+          "whyGo": "Hernio, or Ernio, 1,078 metres, is a limestone massif in the centre of Gipuzkoa, crowned by a large cross (Wikipedia). The climb starts in the Iturriotz neighbourhood by the Zelatun pass.",
+          "best": "The views of the coast from the cross.",
+          "whatYouFind": [
+            "The Zelatun pass (OpenStreetMap)",
+            "The summit cross (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The last stretch is steep and stony",
+            "About 3 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the central viewpoint of Gipuzkoa.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:salto-del-nervion",
+      "tagline": "222 metros de caída.",
+      "municipality": "Amurrio",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/salto-del-nervion-1.jpg",
+      "whyGo": "El salto del Nervión cae 222 metros y es uno de los más altos de la península (Wikipedia). La senda del Cortado va desde el puerto de Orduña hasta el mirador, siempre cerca del borde (OpenStreetMap).",
+      "best": "Asomarse al cañón aunque no caiga agua.",
+      "whatYouFind": [
+        "El mirador del Salto del Nervión (OpenStreetMap)",
+        "El cañón de Delika (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Solo lleva agua tras lluvias o deshielo",
+        "El camino va cerca de un gran cortado",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cascada más alta del norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/salto-del-nervion-1.jpg",
+          "author": "Dieglop",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salto_del_Nervion_0001.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/salto-del-nervion-2.jpg",
+          "author": "Jausin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Santiago.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/salto-del-nervion-3.jpg",
+          "author": "Hibiscus7",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salto_del_R%C3%ADo_Nervi%C3%B3n.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A 222-metre drop.",
+          "zoneName": "Álava",
+          "whyGo": "The Nervión waterfall drops 222 metres and is one of the highest in the peninsula (Wikipedia). The Cortado path goes from the Orduña pass to the viewpoint, always close to the edge (OpenStreetMap).",
+          "best": "Looking into the canyon even when no water is falling.",
+          "whatYouFind": [
+            "The Salto del Nervión viewpoint (OpenStreetMap)",
+            "The Delika canyon (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It only has water after rain or snowmelt",
+            "The path runs close to a big drop",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the highest waterfall in the north.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:desfiladero-del-rio-puron",
+      "tagline": "El cañón del Parque de Valderejo.",
+      "municipality": "Valdegovía",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/desfiladero-del-rio-puron-1.jpg",
+      "whyGo": "Desde Lalastra, en el parque natural de Valderejo, el camino baja junto al río Purón hasta su desfiladero (OpenStreetMap).",
+      "best": "Ver cómo el valle se cierra de golpe.",
+      "whatYouFind": [
+        "El pueblo abandonado de Ribera (OpenStreetMap)",
+        "El desfiladero del Purón (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "A la vuelta se sube lo bajado",
+        "Unas 2 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el rincón más tranquilo de Álava.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/desfiladero-del-rio-puron-1.jpg",
+          "author": "Telle",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valderejo_parkea_2.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/desfiladero-del-rio-puron-2.jpg",
+          "author": "Telle",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valderejo_parkea.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The canyon of the Valderejo park.",
+          "zoneName": "Álava",
+          "whyGo": "From Lalastra, in the Valderejo natural park, the path goes down beside the Purón river to its gorge (OpenStreetMap).",
+          "best": "Watching the valley suddenly close in.",
+          "whatYouFind": [
+            "The abandoned village of Ribera (OpenStreetMap)",
+            "The Purón gorge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "On the way back you climb what you went down",
+            "About 2 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the quietest corner of Álava.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:laguardia-y-sus-lagunas",
+      "tagline": "Viñas, muralla y agua.",
+      "municipality": "Laguardia",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/laguardia-y-sus-lagunas-1.jpg",
+      "whyGo": "Junto a Laguardia hay cuatro humedales. Carralogroño, Carravalseca y Musco son lagunas temporales; el Prao de la Paul es un pequeño embalse (Wikipedia). El recorrido enlaza varias entre viñedos.",
+      "best": "El pueblo amurallado sobre las viñas.",
+      "whatYouFind": [
+        "El Prao de la Paul (Wikipedia)",
+        "La laguna de Carralogroño (Wikipedia)",
+        "El casco de Laguardia"
+      ],
+      "beforeYouGo": [
+        "En verano las lagunas suelen estar secas",
+        "Hay poca sombra y algún tramo de carretera",
+        "Unas 2 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por enseñar la Rioja Alavesa más allá del vino.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/laguardia-y-sus-lagunas-1.jpg",
+          "author": "Ondare Lagunak",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguardia_-_Carralogro%C3%B1o_aintzira.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/laguardia-y-sus-lagunas-2.jpg",
+          "author": "Pabernosmatao",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguardia,_%C3%81lava..jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/laguardia-y-sus-lagunas-3.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguardia_-_Vi%C3%B1edo_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Vineyards, walls and water.",
+          "zoneName": "Álava",
+          "whyGo": "Next to Laguardia there are four wetlands. Carralogroño, Carravalseca and Musco are seasonal lagoons; the Prao de la Paul is a small reservoir (Wikipedia). The route links several of them among vineyards.",
+          "best": "The walled town above the vineyards.",
+          "whatYouFind": [
+            "The Prao de la Paul (Wikipedia)",
+            "The Carralogroño lagoon (Wikipedia)",
+            "The old town of Laguardia"
+          ],
+          "beforeYouGo": [
+            "In summer the lagoons are usually dry",
+            "There is little shade and a stretch of road",
+            "About 2 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for showing the Rioja Alavesa beyond the wine.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:humedales-de-salburua",
+      "tagline": "La laguna que volvió a Vitoria.",
+      "municipality": "Vitoria-Gasteiz",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/humedales-de-salburua-1.jpg",
+      "whyGo": "Salburua es un conjunto de lagunas en el este de Vitoria y la joya de su Anillo Verde (Wikipedia). El circuito sale del centro de interpretación Ataria (OpenStreetMap) y es llano.",
+      "best": "Ver fauna a un paso de la ciudad.",
+      "whatYouFind": [
+        "El centro Ataria (OpenStreetMap)",
+        "Las lagunas de Betoño y Arkaute (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Consulta el horario de Ataria",
+        "Lleva prismáticos",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser perfecta con niños pequeños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/humedales-de-salburua-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salburua_01.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/humedales-de-salburua-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salburua_10.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/humedales-de-salburua-3.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salburua_Caja_Vital_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The lagoon that came back to Vitoria.",
+          "zoneName": "Álava",
+          "whyGo": "Salburua is a set of lagoons in the east of Vitoria and the jewel of its Green Belt (Wikipedia). The loop starts at the Ataria interpretation centre (OpenStreetMap) and is flat.",
+          "best": "Seeing wildlife a step from the city.",
+          "whatYouFind": [
+            "The Ataria centre (OpenStreetMap)",
+            "The Betoño and Arkaute lagoons (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Check Ataria's opening hours",
+            "Bring binoculars",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being perfect with small children.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:cascada-de-gujuli",
+      "tagline": "Cien metros de agua en vertical.",
+      "municipality": "Urkabustaiz",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/cascada-de-gujuli-1.jpg",
+      "whyGo": "El arroyo Oiardo cae más de 100 metros junto al pueblo de Gujuli, o Goiuri. Un mirador permite verla de frente (Wikipedia).",
+      "best": "Llegar al mirador después de llover.",
+      "whatYouFind": [
+        "El mirador de Goiuri (OpenStreetMap)",
+        "El pueblo de Goiuri, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano puede no llevar agua",
+        "No te asomes fuera del mirador",
+        "Unos 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por dar una gran cascada en un paseo corto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/cascada-de-gujuli-1.jpg",
+          "author": "Uraren Euskal Agentzia. Agencia Vasca del Agua.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goiuriko_ur-jauzia._Cascada_de_Goiuri._-_14409168070.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/cascada-de-gujuli-2.jpg",
+          "author": "Uraren Euskal Agentzia. Agencia Vasca del Agua.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goiuriko_ur-jauzia._Cascada_de_Goiuri._-_14409199238.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A hundred metres of vertical water.",
+          "zoneName": "Álava",
+          "whyGo": "The Oiardo stream drops more than 100 metres next to the village of Gujuli, or Goiuri. A viewpoint lets you see it face on (Wikipedia).",
+          "best": "Reaching the viewpoint after rain.",
+          "whatYouFind": [
+            "The Goiuri viewpoint (OpenStreetMap)",
+            "The village of Goiuri, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer it may have no water",
+            "Do not lean out beyond the viewpoint",
+            "About 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for giving a great waterfall on a short walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:monte-tolono",
+      "tagline": "La muralla que separa la Llanada del vino.",
+      "municipality": "Peñacerrada-Urizaharra",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/monte-tolono-1.jpg",
+      "whyGo": "La sierra de Toloño es el último límite natural antes de las viñas de la Rioja Alavesa (Wikipedia). Cerca de la cima quedan las ruinas de un monasterio (OpenStreetMap).",
+      "best": "Ver el Ebro a un lado y la Llanada al otro.",
+      "whatYouFind": [
+        "Las ruinas del monasterio de Toloño (OpenStreetMap)",
+        "La cumbre de Toloño (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es seria y arriba no hay sombra",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el gran balcón sobre la Rioja Alavesa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/monte-tolono-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tolo%C3%B1o_02.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/monte-tolono-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tolo%C3%B1o_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The wall that separates the Llanada from the wine.",
+          "zoneName": "Álava",
+          "whyGo": "The Sierra de Toloño is the last natural boundary before the vineyards of the Rioja Alavesa (Wikipedia). Near the top are the ruins of a monastery (OpenStreetMap).",
+          "best": "Seeing the Ebro on one side and the Llanada on the other.",
+          "whatYouFind": [
+            "The ruins of the Toloño monastery (OpenStreetMap)",
+            "The summit of Toloño (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is serious and there is no shade at the top",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great balcony over the Rioja Alavesa.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:parque-de-izki",
+      "tagline": "Un mar de robles melojos.",
+      "municipality": "Bernedo",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/parque-de-izki-1.jpg",
+      "whyGo": "Izki es parque natural desde 1998. Casi todo gira en torno a su gran melojar, el bosque de roble pirenaico (Wikipedia). La senda familiar SL-A 80 da una vuelta corta y suave.",
+      "best": "El suelo cubierto de hojas en otoño.",
+      "whatYouFind": [
+        "El melojar de Izki (Wikipedia)",
+        "Pequeños humedales junto al camino (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Tras la lluvia hay barro",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser bosque de verdad sin esfuerzo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/parque-de-izki-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Izki_-_Pe%C3%B1a_del_Castillo_01.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/parque-de-izki-2.jpg",
+          "author": "Rahernaiz 91",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Izki_4.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A sea of Pyrenean oaks.",
+          "zoneName": "Álava",
+          "whyGo": "Izki has been a natural park since 1998. Almost everything revolves around its great forest of Pyrenean oak (Wikipedia). The SL-A 80 family trail makes a short, gentle loop.",
+          "best": "The ground covered in leaves in autumn.",
+          "whatYouFind": [
+            "The Izki oak forest (Wikipedia)",
+            "Small wetlands next to the path (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "After rain there is mud",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being real forest without effort.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:salinas-de-anana",
+      "tagline": "De la sal a un lago escondido.",
+      "municipality": "Añana",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/salinas-de-anana-1.jpg",
+      "whyGo": "La ruta sale de las salinas de Añana, en el Valle Salado, y sigue el sendero SL-A 35 por el monte hacia el lago de Arreo (OpenStreetMap).",
+      "best": "El blanco de la sal entre montes verdes.",
+      "whatYouFind": [
+        "Las salinas de Añana (OpenStreetMap)",
+        "El entorno del lago de Arreo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La visita a las salinas tiene horario y entrada propios",
+        "Unas 2 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque no hay otro paisaje así en el norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/salinas-de-anana-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_de_A%C3%B1ana_--_Valle_Salado_01.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/salinas-de-anana-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_de_A%C3%B1ana_--_Valle_Salado_11.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/salinas-de-anana-3.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_de_A%C3%B1ana_--_Valle_Salado_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the salt to a hidden lake.",
+          "zoneName": "Álava",
+          "whyGo": "The route leaves the Añana salt flats, in the Salt Valley, and follows the SL-A 35 trail over the hill towards the Arreo lake (OpenStreetMap).",
+          "best": "The white of the salt among green hills.",
+          "whatYouFind": [
+            "The Añana salt flats (OpenStreetMap)",
+            "The surroundings of the Arreo lake (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The salt flats visit has its own opening hours and ticket",
+            "About 2 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because there is no other landscape like it in the north.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:garaio-y-ullibarri-gamboa",
+      "tagline": "Un pueblo que se quedó en la orilla.",
+      "municipality": "Barrundia",
+      "zoneName": "Álava",
+      "image": "pack:es-pv/photos/garaio-y-ullibarri-gamboa-1.jpg",
+      "whyGo": "Garaio es una península del embalse de Ullíbarri-Gamboa, el más grande del País Vasco, con 146 hectómetros cúbicos (Wikipedia). El paseo da una vuelta por la orilla y su mirador.",
+      "best": "Acabar con los pies en el agua.",
+      "whatYouFind": [
+        "El mirador de Garaio (OpenStreetMap)",
+        "La orilla del embalse"
+      ],
+      "beforeYouGo": [
+        "En verano hay mucha gente",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el paseo de agua de Álava.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/garaio-y-ullibarri-gamboa-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garaio_-_Embalse_de_Ull%C3%ADbarri-Gamboa_-_Escultura_03.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/garaio-y-ullibarri-gamboa-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garaio_-_Embalse_de_Ull%C3%ADbarri-Gamboa_-_Escultura_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A village that stayed on the shore.",
+          "zoneName": "Álava",
+          "whyGo": "Garaio is a peninsula in the Ullíbarri-Gamboa reservoir, the largest in the Basque Country, with 146 cubic hectometres (Wikipedia). The walk goes around the shore and its viewpoint.",
+          "best": "Ending with your feet in the water.",
+          "whatYouFind": [
+            "The Garaio viewpoint (OpenStreetMap)",
+            "The reservoir shore"
+          ],
+          "beforeYouGo": [
+            "It gets crowded in summer",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the waterside walk of Álava.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-pv:itsaslur-de-pobena-a-kobaron",
+      "tagline": "El camino del mineral, sobre el mar.",
+      "municipality": "Muskiz",
+      "zoneName": "Bizkaia",
+      "image": "pack:es-pv/photos/itsaslur-de-pobena-a-kobaron-1.jpg",
+      "whyGo": "Desde Pobeña, en Muskiz, el camino de Itsaslur sigue por el acantilado el trazado del antiguo ferrocarril minero hasta Kobaron (OpenStreetMap).",
+      "best": "Caminar casi llano con el mar debajo.",
+      "whatYouFind": [
+        "Restos del ferrocarril minero en Kobaron (OpenStreetMap)",
+        "La marisma y la playa de Pobeña (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Al principio hay una subida por escaleras",
+        "Con viento, cuidado en los tramos abiertos",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por contar la historia minera desde la costa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-pv/photos/itsaslur-de-pobena-a-kobaron-1.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muskiz_-_Pobe%C3%B1a_11.jpg"
+        },
+        {
+          "asset": "pack:es-pv/photos/itsaslur-de-pobena-a-kobaron-2.jpg",
+          "author": "Zarateman",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muskiz_-_Pobe%C3%B1a_14.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The ore path, above the sea.",
+          "zoneName": "Bizkaia",
+          "whyGo": "From Pobeña, in Muskiz, the Itsaslur path follows the route of the old mining railway along the cliff to Kobaron (OpenStreetMap).",
+          "best": "Walking almost on the flat with the sea below.",
+          "whatYouFind": [
+            "Remains of the mining railway at Kobaron (OpenStreetMap)",
+            "The marsh and beach of Pobeña (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At the start there is a climb up steps",
+            "In wind, take care on the open stretches",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for telling the mining story from the coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-pv:descubre",
+      "name": "Descubre País Vasco",
+      "tagline": "Del flysch a los hayedos, sello a sello",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-PV"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-pv:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-pv:primera"
+        },
+        {
+          "id": "ms:es-pv:todas",
+          "threshold": 25,
+          "title": "País Vasco, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-pv:todas",
+          "rewardPayload": {
+            "emblem": "pv-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Basque Country",
+          "tagline": "From the flysch to the beech woods, stamp by stamp",
+          "milestones": {
+            "ms:es-pv:primera": "First stamp",
+            "ms:es-pv:todas": "The Basque Country, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:zonas",
+      "name": "Las zonas de País Vasco",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-PV"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 3,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Basque Country",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:costa",
+      "name": "La costa vasca",
+      "tagline": "Ermitas, cabos y flysch",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The Basque coast",
+          "tagline": "Hermitages, capes and flysch",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:cumbres",
+      "name": "Cumbres vascas",
+      "tagline": "Las montañas de la tierra",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Basque summits",
+          "tagline": "The mountains of the land",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:bosques",
+      "name": "Bosques y agua",
+      "tagline": "Hayedos, robledales y saltos",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "nature"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Forests and water",
+          "tagline": "Beech woods, oak woods and waterfalls",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:miradores",
+      "name": "Miradores vascos",
+      "tagline": "Asomarse desde lo alto",
+      "icon": "🏞",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Basque viewpoints",
+          "tagline": "Looking out from on high",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-pv:historia",
+      "name": "Huellas en el camino",
+      "tagline": "Castillos, sal y piedra vieja",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-PV",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Traces on the path",
+          "tagline": "Castles, salt and old stone",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

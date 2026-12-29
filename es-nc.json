@@ -1,0 +1,3871 @@
+{
+  "contentVersion": 23,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-NC",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Navarra",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-NC-pirineo",
+      "parentId": "ES-NC",
+      "level": "zone",
+      "name": "Pirineo",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-NC-baztan-bidasoa",
+      "parentId": "ES-NC",
+      "level": "zone",
+      "name": "Baztan-Bidasoa",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-NC-oeste-y-centro",
+      "parentId": "ES-NC",
+      "level": "zone",
+      "name": "Oeste y centro",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    },
+    {
+      "id": "ES-NC-zona-media-y-ribera",
+      "parentId": "ES-NC",
+      "level": "zone",
+      "name": "Zona media y Ribera",
+      "shortName": null,
+      "sortOrder": 3,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-nc:selva-de-irati",
+      "slug": "selva-de-irati",
+      "name": "Selva de Irati",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7897,
+        "elevationGainMeters": 286,
+        "elevationLossMeters": 283,
+        "durationMinutes": 140,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8522375 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.989474,
+          "lon": -1.13796,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.98922,
+        "lon": -1.10636,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:roncesvalles-e-ibaneta",
+      "slug": "roncesvalles-e-ibaneta",
+      "name": "Roncesvalles e Ibañeta",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3155,
+        "elevationGainMeters": 109,
+        "elevationLossMeters": 108,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "history",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.020083,
+          "lon": -1.323981,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.01972,
+        "lon": -1.324,
+        "source": "OpenStreetMap n783422615 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:ochagavia-y-muskilda",
+      "slug": "ochagavia-y-muskilda",
+      "name": "Ochagavía y Muskilda",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5919,
+        "elevationGainMeters": 281,
+        "elevationLossMeters": 278,
+        "durationMinutes": 120,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "village",
+        "history",
+        "hiking",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 11863407 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.928744,
+          "lon": -1.078865,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.91905,
+        "lon": -1.08224,
+        "source": "OpenStreetMap n1304117249 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:mesa-de-los-tres-reyes",
+      "slug": "mesa-de-los-tres-reyes",
+      "name": "Mesa de los Tres Reyes",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 16672,
+        "elevationGainMeters": 1276,
+        "elevationLossMeters": 1275,
+        "durationMinutes": 445,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 340
+          },
+          {
+            "kind": "altitude",
+            "value": 2439
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.919241,
+          "lon": -0.727117,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.91939,
+        "lon": -0.72749,
+        "source": "OpenStreetMap n1142984775 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:larra-belagua",
+      "slug": "larra-belagua",
+      "name": "Larra-Belagua",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11596,
+        "elevationGainMeters": 683,
+        "elevationLossMeters": 681,
+        "durationMinutes": 255,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 1140
+          },
+          {
+            "kind": "altitude",
+            "value": 1647
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 15077037 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.928232,
+          "lon": -0.789204,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.92743,
+        "lon": -0.79341,
+        "source": "OpenStreetMap n478741280 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:barranco-de-belabarze",
+      "slug": "barranco-de-belabarze",
+      "name": "Cascada de Belabarze",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7925,
+        "elevationGainMeters": 235,
+        "elevationLossMeters": 238,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "waterfall",
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.871733,
+          "lon": -0.886663,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.87171,
+        "lon": -0.88651,
+        "source": "OpenStreetMap n6103774625 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:roncal-y-garde",
+      "slug": "roncal-y-garde",
+      "name": "De Roncal a Garde",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4896,
+        "elevationGainMeters": 230,
+        "elevationLossMeters": 202,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-pirineo"
+      ],
+      "primaryTerritoryId": "ES-NC-pirineo",
+      "tags": [
+        "village",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 200
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 19065694 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.789445,
+          "lon": -0.925974,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.80745,
+        "lon": -0.95558,
+        "source": "OpenStreetMap n32447062 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:infernuko-errota",
+      "slug": "infernuko-errota",
+      "name": "Infernuko Errota",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2542,
+        "elevationGainMeters": 200,
+        "elevationLossMeters": 205,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-baztan-bidasoa"
+      ],
+      "primaryTerritoryId": "ES-NC-baztan-bidasoa",
+      "tags": [
+        "forest",
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.208048,
+          "lon": -1.571269,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.20799,
+        "lon": -1.57127,
+        "source": "OpenStreetMap n9890859698 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:cascada-de-xorroxin",
+      "slug": "cascada-de-xorroxin",
+      "name": "Cascada de Xorroxin",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6332,
+        "elevationGainMeters": 128,
+        "elevationLossMeters": 124,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-baztan-bidasoa"
+      ],
+      "primaryTerritoryId": "ES-NC-baztan-bidasoa",
+      "tags": [
+        "waterfall",
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.158396,
+          "lon": -1.453767,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.1583,
+        "lon": -1.4538,
+        "source": "OpenStreetMap n3091560254 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:cuevas-de-zugarramurdi",
+      "slug": "cuevas-de-zugarramurdi",
+      "name": "Cuevas de Zugarramurdi",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4197,
+        "elevationGainMeters": 118,
+        "elevationLossMeters": 123,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-baztan-bidasoa"
+      ],
+      "primaryTerritoryId": "ES-NC-baztan-bidasoa",
+      "tags": [
+        "history",
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.268272,
+          "lon": -1.548155,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.26841,
+        "lon": -1.54806,
+        "source": "OpenStreetMap n493597568 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:senorio-de-bertiz",
+      "slug": "senorio-de-bertiz",
+      "name": "Señorío de Bertiz",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6336,
+        "elevationGainMeters": 159,
+        "elevationLossMeters": 154,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-baztan-bidasoa"
+      ],
+      "primaryTerritoryId": "ES-NC-baztan-bidasoa",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 12179977 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.15876,
+          "lon": -1.6218,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.14327,
+        "lon": -1.60917,
+        "source": "OpenStreetMap n10296591635 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:monte-larrun",
+      "slug": "monte-larrun",
+      "name": "Monte Larrun",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 10067,
+        "elevationGainMeters": 753,
+        "elevationLossMeters": 748,
+        "durationMinutes": 260,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-baztan-bidasoa"
+      ],
+      "primaryTerritoryId": "ES-NC-baztan-bidasoa",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 450
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.30937,
+          "lon": -1.636333,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.30904,
+        "lon": -1.63551,
+        "source": "OpenStreetMap n255036483 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:nacedero-del-urederra",
+      "slug": "nacedero-del-urederra",
+      "name": "Nacedero del Urederra",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5594,
+        "elevationGainMeters": 120,
+        "elevationLossMeters": 117,
+        "durationMinutes": 85,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "waterfall",
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8593874 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.801695,
+          "lon": -2.131746,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.79971,
+        "lon": -2.13221,
+        "source": "OpenStreetMap n281440997 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:balcon-de-pilatos",
+      "slug": "balcon-de-pilatos",
+      "name": "Balcón de Pilatos, en Urbasa",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3285,
+        "elevationGainMeters": 133,
+        "elevationLossMeters": 131,
+        "durationMinutes": 65,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "viewpoint",
+        "nature",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.806355,
+          "lon": -2.130935,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.80642,
+        "lon": -2.13069,
+        "source": "OpenStreetMap n4861791625 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:san-miguel-de-aralar",
+      "slug": "san-miguel-de-aralar",
+      "name": "San Miguel de Aralar",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 19011,
+        "elevationGainMeters": 691,
+        "elevationLossMeters": 691,
+        "durationMinutes": 355,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "history",
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 780
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8657756 · 1 hueco unido por la red de caminos · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.951222,
+          "lon": -1.977205,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.94692,
+        "lon": -1.96655,
+        "source": "OpenStreetMap w76086280 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:robledal-de-orgi",
+      "slug": "robledal-de-orgi",
+      "name": "Robledal de Orgi",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3803,
+        "elevationGainMeters": 21,
+        "elevationLossMeters": 22,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 200
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 11961581 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.95568,
+          "lon": -1.68183,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.96446,
+        "lon": -1.67823,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:via-verde-del-plazaola",
+      "slug": "via-verde-del-plazaola",
+      "name": "Vía verde del Plazaola",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13406,
+        "elevationGainMeters": 207,
+        "elevationLossMeters": 205,
+        "durationMinutes": 195,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "forest",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 1600
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (antiguo ferrocarril) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.039479,
+          "lon": -1.915643,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.03959,
+        "lon": -1.91587,
+        "source": "OpenStreetMap n474736121 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:monte-ezkaba",
+      "slug": "monte-ezkaba",
+      "name": "Monte Ezkaba",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7222,
+        "elevationGainMeters": 255,
+        "elevationLossMeters": 259,
+        "durationMinutes": 120,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18055903 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.860851,
+          "lon": -1.671349,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.85674,
+        "lon": -1.66563,
+        "source": "OpenStreetMap w93052097 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:montejurra",
+      "slug": "montejurra",
+      "name": "Montejurra",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 6192,
+        "elevationGainMeters": 506,
+        "elevationLossMeters": 504,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.630477,
+          "lon": -2.044523,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.63062,
+        "lon": -2.04479,
+        "source": "OpenStreetMap n4147593991 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:sierra-de-codes",
+      "slug": "sierra-de-codes",
+      "name": "Sierra de Codés",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 4500,
+        "elevationGainMeters": 629,
+        "elevationLossMeters": 624,
+        "durationMinutes": 190,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.634684,
+          "lon": -2.34883,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.63468,
+        "lon": -2.34883,
+        "source": "OpenStreetMap n26862721 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:pena-izaga",
+      "slug": "pena-izaga",
+      "name": "Peña Izaga",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9078,
+        "elevationGainMeters": 709,
+        "elevationLossMeters": 707,
+        "durationMinutes": 245,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-oeste-y-centro"
+      ],
+      "primaryTerritoryId": "ES-NC-oeste-y-centro",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.712249,
+          "lon": -1.429898,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.71226,
+        "lon": -1.42991,
+        "source": "OpenStreetMap n26864202 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:foz-de-lumbier",
+      "slug": "foz-de-lumbier",
+      "name": "Foz de Lumbier",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6204,
+        "elevationGainMeters": 230,
+        "elevationLossMeters": 230,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "nature",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8555286 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.622256,
+          "lon": -1.288102,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.6322,
+        "lon": -1.3018,
+        "source": "OpenStreetMap n251315385 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:foz-de-arbaiun",
+      "slug": "foz-de-arbaiun",
+      "name": "Foz de Arbaiun desde Usún",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3255,
+        "elevationGainMeters": 84,
+        "elevationLossMeters": 84,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "nature",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.660633,
+          "lon": -1.210325,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.65922,
+        "lon": -1.21466,
+        "source": "OpenStreetMap w365883877 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:monasterio-de-leyre",
+      "slug": "monasterio-de-leyre",
+      "name": "De Leyre a Arangoiti",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8352,
+        "elevationGainMeters": 658,
+        "elevationLossMeters": 657,
+        "durationMinutes": 230,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "history",
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 150
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.644571,
+          "lon": -1.195588,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.64459,
+        "lon": -1.19561,
+        "source": "OpenStreetMap n948494760 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:ujue",
+      "slug": "ujue",
+      "name": "Ujué y la Cruz del Saludo",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3032,
+        "elevationGainMeters": 39,
+        "elevationLossMeters": 41,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "village",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 1920
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.514607,
+          "lon": -1.510104,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.51355,
+        "lon": -1.51057,
+        "source": "OpenStreetMap n4073995190 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:gallipienzo",
+      "slug": "gallipienzo",
+      "name": "Los dos Gallipienzos",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5622,
+        "elevationGainMeters": 236,
+        "elevationLossMeters": 239,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "village",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.52462,
+          "lon": -1.412028,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.52473,
+        "lon": -1.41202,
+        "source": "OpenStreetMap w316775775 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:laguna-de-pitillas",
+      "slug": "laguna-de-pitillas",
+      "name": "Laguna de Pitillas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 7577,
+        "elevationGainMeters": 24,
+        "elevationLossMeters": 22,
+        "durationMinutes": 90,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.408078,
+          "lon": -1.593448,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.40816,
+        "lon": -1.59338,
+        "source": "OpenStreetMap n4325995312 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-nc:castildetierra",
+      "slug": "castildetierra",
+      "name": "Castildetierra, en las Bardenas Reales",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9734,
+        "elevationGainMeters": 65,
+        "elevationLossMeters": 61,
+        "durationMinutes": 125,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-NC",
+        "ES-NC-zona-media-y-ribera"
+      ],
+      "primaryTerritoryId": "ES-NC-zona-media-y-ribera",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.21058,
+          "lon": -1.516326,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.2102,
+        "lon": -1.5158,
+        "source": "OpenStreetMap w473941300 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-nc:selva-de-irati",
+      "tagline": "Un bosque que no se acaba.",
+      "municipality": "Ochagavía / Otsagabia",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/selva-de-irati-1.jpg",
+      "whyGo": "La selva de Irati se reparte entre el norte de Navarra y Francia (Wikipedia). El sendero SL-NA 63A entra en el bosque de Zabaleta y vuelve al punto de salida (OpenStreetMap).",
+      "best": "Los colores del hayedo en otoño.",
+      "whatYouFind": [
+        "El bosque de Zabaleta (OpenStreetMap)",
+        "La ermita de la Virgen de las Nieves, en la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El aparcamiento es de pago en temporada y en otoño se llena: madruga",
+        "Se accede por Ochagavía",
+        "Unas 2 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el gran bosque de Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/selva-de-irati-1.jpg",
+          "author": "Quique",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selva_de_Irati_(Navarra).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/selva-de-irati-2.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selva_de_Irati_015.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A forest that never ends.",
+          "zoneName": "Pyrenees",
+          "whyGo": "The Irati forest is shared between northern Navarre and France (Wikipedia). The SL-NA 63A trail enters the Zabaleta wood and returns to the start (OpenStreetMap).",
+          "best": "The colours of the beech wood in autumn.",
+          "whatYouFind": [
+            "The Zabaleta wood (OpenStreetMap)",
+            "The Virgen de las Nieves hermitage, at the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Parking is paid in season and fills up in autumn: start early",
+            "Access is via Ochagavía",
+            "About 2 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great forest of Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:roncesvalles-e-ibaneta",
+      "tagline": "Por donde entra el Camino.",
+      "municipality": "Roncesvalles / Orreaga",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/roncesvalles-e-ibaneta-1.jpg",
+      "whyGo": "El puerto de Ibañeta, a 1.057 metros, es el paso de Roncesvalles (Wikipedia). Desde la colegiata se sube por el bosque hasta el collado (OpenStreetMap).",
+      "best": "Asomarse al otro lado de los Pirineos.",
+      "whatYouFind": [
+        "La colegiata de Roncesvalles (OpenStreetMap)",
+        "El puerto de Ibañeta (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La niebla entra rápido en el puerto",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el peso de su historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/roncesvalles-e-ibaneta-1.jpg",
+          "author": "Jialxv",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_conjunto_(Roncesvalles).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/roncesvalles-e-ibaneta-2.jpg",
+          "author": "Hayden Soloviev",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Mar%C3%ADa_de_Roncesvalles_(Collegiate_Church_of_Roncesvalles),_Navarre,_Spain.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where the Camino comes in.",
+          "zoneName": "Pyrenees",
+          "whyGo": "The Ibañeta pass, at 1,057 metres, is the Roncesvalles crossing (Wikipedia). From the collegiate church you climb through the forest to the pass (OpenStreetMap).",
+          "best": "Looking out to the other side of the Pyrenees.",
+          "whatYouFind": [
+            "The collegiate church of Roncesvalles (OpenStreetMap)",
+            "The Ibañeta pass (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Fog rolls into the pass quickly",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the weight of its history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:ochagavia-y-muskilda",
+      "tagline": "El pueblo, el puente y el santuario.",
+      "municipality": "Ochagavía / Otsagabia",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/ochagavia-y-muskilda-1.jpg",
+      "whyGo": "Ochagavía está en el valle de Salazar (Wikipedia). El SL-NA 65 sube por el camino viejo hasta la ermita de Muskilda y vuelve en circuito (OpenStreetMap).",
+      "best": "El tejado de la ermita, entre los robles.",
+      "whatYouFind": [
+        "El casco de Ochagavía (Wikipedia)",
+        "El alto de Muskilda (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es por camino empedrado y resbala con lluvia",
+        "Unas 2 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir pueblo, bosque y santuario.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/ochagavia-y-muskilda-1.jpg",
+          "author": "Cherubino",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ochagav%C3%ADa-Otsagabia_02.JPG"
+        },
+        {
+          "asset": "pack:es-nc/photos/ochagavia-y-muskilda-2.jpg",
+          "author": "Josu Goñi Etxabe",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otsagabia_Iribarren_2007.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The village, the bridge and the sanctuary.",
+          "zoneName": "Pyrenees",
+          "whyGo": "Ochagavía lies in the Salazar valley (Wikipedia). The SL-NA 65 climbs the old path to the Muskilda hermitage and returns in a loop (OpenStreetMap).",
+          "best": "The roof of the hermitage among the oaks.",
+          "whatYouFind": [
+            "The old town of Ochagavía (Wikipedia)",
+            "The Muskilda heights (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is on a cobbled path that is slippery in the rain",
+            "About 2 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking village, forest and sanctuary.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:mesa-de-los-tres-reyes",
+      "tagline": "El techo de Navarra.",
+      "municipality": "Isaba / Izaba",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/mesa-de-los-tres-reyes-1.jpg",
+      "whyGo": "La cumbre, a 2.446 metros, es frontera con Francia y límite entre Navarra y Huesca (Wikipedia). La ruta sale del refugio de Linza, en Ansó (OpenStreetMap).",
+      "best": "Estar en tres tierras a la vez.",
+      "whatYouFind": [
+        "La cima de la Mesa de los Tres Reyes (Wikipedia)",
+        "El collado de Linza (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es alta montaña y una jornada larga",
+        "El karst engaña con niebla o nieve: no salgas con mal tiempo",
+        "Unas 7 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cima más alta de Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/mesa-de-los-tres-reyes-1.jpg",
+          "author": "Sea-Empress",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pic_and_table_de_trois_rois.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/mesa-de-los-tres-reyes-2.jpg",
+          "author": "Jvelillagil",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesa_tres_reyes.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of Navarre.",
+          "zoneName": "Pyrenees",
+          "whyGo": "The summit, at 2,446 metres, is on the border with France and the boundary between Navarre and Huesca (Wikipedia). The route starts at the Linza refuge, in Ansó (OpenStreetMap).",
+          "best": "Standing in three lands at once.",
+          "whatYouFind": [
+            "The summit of the Mesa de los Tres Reyes (Wikipedia)",
+            "The Linza pass (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is high mountain terrain and a long day",
+            "The karst is deceptive in fog or snow: do not set off in bad weather",
+            "About 7 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the highest summit in Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:larra-belagua",
+      "tagline": "Pinos negros sobre un mar de piedra.",
+      "municipality": "Isaba / Izaba",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/larra-belagua-1.jpg",
+      "whyGo": "El PR-NA 203 recorre en circuito la Mata de Haya, el collado de Larreria y Zemeto, en el valle de Belagua (OpenStreetMap).",
+      "best": "El collado, con el karst de Larra delante.",
+      "whatYouFind": [
+        "El collado de Larreria (OpenStreetMap)",
+        "El valle de Belagua"
+      ],
+      "beforeYouGo": [
+        "No te salgas del camino: en Larra hay simas",
+        "Un tramo va por carretera",
+        "Unas 4 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por asomarse a Larra sin entrar en lo más difícil.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/larra-belagua-1.jpg",
+          "author": "Joxemai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larra_004.JPG"
+        },
+        {
+          "asset": "pack:es-nc/photos/larra-belagua-2.jpg",
+          "author": "Riparga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larra-Belagua,_Navarra.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Black pines on a sea of stone.",
+          "zoneName": "Pyrenees",
+          "whyGo": "The PR-NA 203 makes a loop through the Mata de Haya, the Larreria pass and Zemeto, in the Belagua valley (OpenStreetMap).",
+          "best": "The pass, with the Larra karst in front.",
+          "whatYouFind": [
+            "The Larreria pass (OpenStreetMap)",
+            "The Belagua valley"
+          ],
+          "beforeYouGo": [
+            "Do not leave the path: there are sinkholes in Larra",
+            "One stretch runs on the road",
+            "About 4 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for looking out over Larra without entering the hardest part.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:barranco-de-belabarze",
+      "tagline": "La cascada escondida de Isaba.",
+      "municipality": "Isaba / Izaba",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/barranco-de-belabarze-1.jpg",
+      "whyGo": "El camino sale de Isaba, sigue el barranco de Belabarze y llega a su cascada (OpenStreetMap).",
+      "best": "El frescor del barranco al final del camino.",
+      "whatYouFind": [
+        "La cascada de Belabarze (OpenStreetMap)",
+        "El puente románico de Isaba (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La roca junto a la cascada resbala",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una cascada tranquila en pleno valle de Roncal.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/barranco-de-belabarze-1.jpg",
+          "author": "edeee",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belen_isaba_02.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/barranco-de-belabarze-2.jpg",
+          "author": "McBodes",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaba_,_Navarra_,_Espa%C3%B1a._-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Isaba's hidden waterfall.",
+          "zoneName": "Pyrenees",
+          "whyGo": "The path leaves Isaba, follows the Belabarze ravine and reaches its waterfall (OpenStreetMap).",
+          "best": "The coolness of the ravine at the end of the path.",
+          "whatYouFind": [
+            "The Belabarze waterfall (OpenStreetMap)",
+            "Isaba's Romanesque bridge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The rock next to the waterfall is slippery",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a quiet waterfall in the heart of the Roncal valley.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:roncal-y-garde",
+      "tagline": "El camino viejo entre dos pueblos.",
+      "municipality": "Roncal / Erronkari",
+      "zoneName": "Pirineo",
+      "image": "pack:es-nc/photos/roncal-y-garde-1.jpg",
+      "whyGo": "Roncal da nombre a su valle (Wikipedia). El camino real, hoy GR 321, lo une con Garde entre bosque y prados (OpenStreetMap).",
+      "best": "Entrar en Garde andando, como se hizo siempre.",
+      "whatYouFind": [
+        "El casco de Roncal (Wikipedia)",
+        "El pueblo de Garde, al final (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Empieza y acaba en pueblos distintos: organiza la vuelta",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir dos pueblos del valle a pie.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/roncal-y-garde-1.jpg",
+          "author": "Jl FilpoC",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Roncal,_Navarra.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/roncal-y-garde-2.jpg",
+          "author": "McBodes",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roncal_y_rio_Esca_,_Navarra._-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The old road between two villages.",
+          "zoneName": "Pyrenees",
+          "whyGo": "Roncal gives its name to the valley (Wikipedia). The royal road, now the GR 321, links it with Garde through forest and meadows (OpenStreetMap).",
+          "best": "Walking into Garde, as people always did.",
+          "whatYouFind": [
+            "The old town of Roncal (Wikipedia)",
+            "The village of Garde, at the end (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It starts and ends in different villages: plan your return",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking two villages of the valley on foot.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:infernuko-errota",
+      "tagline": "El molino del infierno.",
+      "municipality": "Baztan",
+      "zoneName": "Baztan-Bidasoa",
+      "image": "pack:es-nc/photos/infernuko-errota-1.jpg",
+      "whyGo": "Infernuko Errota es un viejo molino metido en lo hondo de un barranco del Baztan. Se baja desde el collado de Domiku (OpenStreetMap).",
+      "best": "Encontrarlo de golpe, sobre el arroyo.",
+      "whatYouFind": [
+        "El molino de Infernuko Errota (OpenStreetMap)",
+        "El bosque del barranco"
+      ],
+      "beforeYouGo": [
+        "A la ida se baja: guarda fuerzas para volver",
+        "El suelo está casi siempre húmedo",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su rincón de cuento.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/infernuko-errota-1.jpg",
+          "author": "Uranzu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infernuko_errota.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/infernuko-errota-2.jpg",
+          "author": "Xirkan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infernuko_errota_(2).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The mill from hell.",
+          "zoneName": "Baztan-Bidasoa",
+          "whyGo": "Infernuko Errota is an old mill tucked deep in a Baztan ravine. You go down from the Domiku pass (OpenStreetMap).",
+          "best": "Coming upon it suddenly, above the stream.",
+          "whatYouFind": [
+            "The Infernuko Errota mill (OpenStreetMap)",
+            "The forest of the ravine"
+          ],
+          "beforeYouGo": [
+            "On the way there you go down: save energy for the way back",
+            "The ground is almost always damp",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its fairy-tale corner.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:cascada-de-xorroxin",
+      "tagline": "Un salto pequeño en un sitio perfecto.",
+      "municipality": "Baztan",
+      "zoneName": "Baztan-Bidasoa",
+      "image": "pack:es-nc/photos/cascada-de-xorroxin-1.jpg",
+      "whyGo": "La cascada de Xorroxin es un salto de unos 4 metros del arroyo Iñarbegi, cerca del barrio de Gorostapolo (Wikipedia). Se llega andando desde Erratzu (OpenStreetMap).",
+      "best": "La poza rodeada de verde.",
+      "whatYouFind": [
+        "La cascada de Xorroxin (Wikipedia)",
+        "El pueblo de Erratzu (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El camino tiene barro casi todo el año",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cascada más querida del Baztan.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/cascada-de-xorroxin-1.jpg",
+          "author": "Diego Aranguren Roldán",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xorroxin_Waterfall_(213518297).jpeg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A small waterfall in a perfect spot.",
+          "zoneName": "Baztan-Bidasoa",
+          "whyGo": "The Xorroxin waterfall is a fall of about 4 metres on the Iñarbegi stream, near the Gorostapolo neighbourhood (Wikipedia). You walk there from Erratzu (OpenStreetMap).",
+          "best": "The pool surrounded by green.",
+          "whatYouFind": [
+            "The Xorroxin waterfall (Wikipedia)",
+            "The village of Erratzu (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The path is muddy almost all year",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best-loved waterfall in the Baztan.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:cuevas-de-zugarramurdi",
+      "tagline": "El pueblo de las brujas.",
+      "municipality": "Zugarramurdi",
+      "zoneName": "Baztan-Bidasoa",
+      "image": "pack:es-nc/photos/cuevas-de-zugarramurdi-1.jpg",
+      "whyGo": "El camino pasa por Zugarramurdi y llega a la cueva de las Brujas, Sorginen Leizea (OpenStreetMap).",
+      "best": "Entrar en la boca de la cueva, abierta de lado a lado.",
+      "whatYouFind": [
+        "La cueva de las Brujas (OpenStreetMap)",
+        "El museo de las Brujas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La cueva se visita con entrada y horario",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la historia que todo el mundo quiere oír allí mismo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/cuevas-de-zugarramurdi-1.jpg",
+          "author": "Alberto-g-rovi",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Zugarramurdi_(3).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/cuevas-de-zugarramurdi-2.jpg",
+          "author": "Alberto-g-rovi",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Zugarramurdi_(7).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The village of the witches.",
+          "zoneName": "Baztan-Bidasoa",
+          "whyGo": "The path passes through Zugarramurdi and reaches the Witches' Cave, Sorginen Leizea (OpenStreetMap).",
+          "best": "Entering the mouth of the cave, open from side to side.",
+          "whatYouFind": [
+            "The Witches' Cave (OpenStreetMap)",
+            "The Witches' Museum (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The cave is visited with a ticket and set hours",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the story everyone wants to hear right there.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:senorio-de-bertiz",
+      "tagline": "Un bosque con verja de palacio.",
+      "municipality": "Bertizarana",
+      "zoneName": "Baztan-Bidasoa",
+      "image": "pack:es-nc/photos/senorio-de-bertiz-1.jpg",
+      "whyGo": "El Señorío de Bertiz, de 2.040 hectáreas, es parque natural desde 1984 (Wikipedia). La ruta de Iturburua lo recorre en circuito (OpenStreetMap).",
+      "best": "Pasar del jardín al bosque en unos pasos.",
+      "whatYouFind": [
+        "La calera y los hornos de cal (OpenStreetMap)",
+        "Las carboneras señalizadas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El jardín es de pago y el horario cambia con la época: consúltalo",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser bosque atlántico con caminos cómodos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/senorio-de-bertiz-1.jpg",
+          "author": "Alberto-g-rovi",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jardines_del_Se%C3%B1orio_de_Bertiz_(2).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/senorio-de-bertiz-2.jpg",
+          "author": "Alberto-g-rovi",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jardines_del_Se%C3%B1orio_de_Bertiz_(4).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A forest with palace gates.",
+          "zoneName": "Baztan-Bidasoa",
+          "whyGo": "The Señorío de Bertiz, 2,040 hectares, has been a natural park since 1984 (Wikipedia). The Iturburua route makes a loop through it (OpenStreetMap).",
+          "best": "Going from garden to forest in a few steps.",
+          "whatYouFind": [
+            "The lime pit and lime kilns (OpenStreetMap)",
+            "The signposted charcoal pits (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The garden is paid and opening hours change with the season: check",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Atlantic forest with easy paths.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:monte-larrun",
+      "tagline": "La montaña del tren, pero andando.",
+      "municipality": "Bera",
+      "zoneName": "Baztan-Bidasoa",
+      "image": "pack:es-nc/photos/monte-larrun-1.jpg",
+      "whyGo": "Larrun está en la frontera entre España y Francia (Wikipedia). Esta subida sale del puerto de Lizuniaga y llega a la cumbre (OpenStreetMap).",
+      "best": "La costa vasca entera desde arriba.",
+      "whatYouFind": [
+        "La cumbre de Larrun (Wikipedia)",
+        "El paso por Larrun Txiki (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hace mucho viento en la cumbre",
+        "La subida es larga: calcula la vuelta",
+        "Unas 4 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el mirador del Bidasoa al mar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/monte-larrun-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larrun_-BT-_01.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/monte-larrun-2.jpg",
+          "author": "No machine-readable author provided. Harrieta171 assumed (based on copyright claims).",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Rhune_Neige.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The train mountain, but on foot.",
+          "zoneName": "Baztan-Bidasoa",
+          "whyGo": "Larrun stands on the border between Spain and France (Wikipedia). This climb leaves the Lizuniaga pass and reaches the summit (OpenStreetMap).",
+          "best": "The whole Basque coast from above.",
+          "whatYouFind": [
+            "The summit of Larrun (Wikipedia)",
+            "The way past Larrun Txiki (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is very windy on the summit",
+            "The climb is long: allow for the way back",
+            "About 4 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the viewpoint from the Bidasoa to the sea.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:nacedero-del-urederra",
+      "tagline": "Agua turquesa al pie de Urbasa.",
+      "municipality": "Améscoa Baja",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/nacedero-del-urederra-1.jpg",
+      "whyGo": "El Urederra nace en el parque natural Urbasa-Andía, en Baquedano (Wikipedia). El sendero circular sube junto a las pozas (OpenStreetMap).",
+      "best": "El color del agua en las pozas.",
+      "whatYouFind": [
+        "Las pozas del Urederra",
+        "El hayedo del nacedero"
+      ],
+      "beforeYouGo": [
+        "El acceso tiene un cupo diario: reserva antes de ir",
+        "El aparcamiento es de pago",
+        "Respeta la señalización sobre el baño",
+        "Unas 1 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el agua más famosa de Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/nacedero-del-urederra-1.jpg",
+          "author": "Bea.miau",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nacedero_urederra.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/nacedero-del-urederra-2.jpg",
+          "author": "Mikipons",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nacedero_Urederra_3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Turquoise water at the foot of Urbasa.",
+          "zoneName": "West and centre",
+          "whyGo": "The Urederra rises in the Urbasa-Andía natural park, in Baquedano (Wikipedia). The circular trail climbs alongside the pools (OpenStreetMap).",
+          "best": "The colour of the water in the pools.",
+          "whatYouFind": [
+            "The Urederra pools",
+            "The beech wood at the source"
+          ],
+          "beforeYouGo": [
+            "Access has a daily limit: book before you go",
+            "Parking is paid",
+            "Respect the signs about swimming",
+            "About 1 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most famous water in Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:balcon-de-pilatos",
+      "tagline": "El borde de Urbasa.",
+      "municipality": "Améscoa Baja",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/balcon-de-pilatos-1.jpg",
+      "whyGo": "La sierra de Urbasa es una meseta de unos 1.000 metros de altitud media (Wikipedia). El paseo sigue el borde hasta el balcón de Ubaba, sobre el nacedero del Urederra (OpenStreetMap).",
+      "best": "Ver volar a los buitres por debajo de ti.",
+      "whatYouFind": [
+        "El balcón de Ubaba (OpenStreetMap)",
+        "El anfiteatro de roca sobre el Urederra"
+      ],
+      "beforeYouGo": [
+        "No te acerques al borde: no hay barandilla en todo el cortado",
+        "Con niebla, mejor otro día",
+        "Unas 1 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el mayor vacío de Navarra a un paseo llano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/balcon-de-pilatos-1.jpg",
+          "author": "Theklan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ubaba-_Balcon_de_Pilatos_-_Urbasa_-_13.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/balcon-de-pilatos-2.jpg",
+          "author": "Theklan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ubaba-_Balcon_de_Pilatos_-_Urbasa_-_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The edge of Urbasa.",
+          "zoneName": "West and centre",
+          "whyGo": "The Sierra de Urbasa is a plateau with an average altitude of about 1,000 metres (Wikipedia). The walk follows the edge to the Ubaba balcony, above the source of the Urederra (OpenStreetMap).",
+          "best": "Watching the vultures fly below you.",
+          "whatYouFind": [
+            "The Ubaba balcony (OpenStreetMap)",
+            "The rock amphitheatre above the Urederra"
+          ],
+          "beforeYouGo": [
+            "Keep away from the edge: there is no railing along the whole drop",
+            "In fog, better another day",
+            "About 1 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the biggest drop in Navarre on a flat walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:san-miguel-de-aralar",
+      "tagline": "El santuario de la sierra.",
+      "municipality": "Uharte-Arakil",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/san-miguel-de-aralar-1.jpg",
+      "whyGo": "El PR-NA 82 recorre en circuito la sierra de Aralar y pasa junto al santuario de San Miguel (OpenStreetMap).",
+      "best": "Llegar al santuario por el monte.",
+      "whatYouFind": [
+        "El santuario de San Miguel de Aralar (OpenStreetMap)",
+        "El hayedo de Aralar"
+      ],
+      "beforeYouGo": [
+        "Son 19 kilómetros: es una jornada entera",
+        "La niebla es habitual en la sierra",
+        "Unas 5 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir hayedo, dólmenes y santuario.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/san-miguel-de-aralar-1.jpg",
+          "author": "Mikipons",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Miguel_de_Aralar_2.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/san-miguel-de-aralar-2.jpg",
+          "author": "Mikipons",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Miguel_de_Aralar_3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The sanctuary of the range.",
+          "zoneName": "West and centre",
+          "whyGo": "The PR-NA 82 makes a loop through the Sierra de Aralar and passes the San Miguel sanctuary (OpenStreetMap).",
+          "best": "Reaching the sanctuary over the hills.",
+          "whatYouFind": [
+            "The San Miguel de Aralar sanctuary (OpenStreetMap)",
+            "The Aralar beech wood"
+          ],
+          "beforeYouGo": [
+            "It is 19 kilometres: a full day",
+            "Fog is common in the range",
+            "About 5 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking beech wood, dolmens and sanctuary.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:robledal-de-orgi",
+      "tagline": "Robles viejos en un valle llano.",
+      "municipality": "Ultzama",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/robledal-de-orgi-1.jpg",
+      "whyGo": "El bosque de Orgi está en el valle de Ultzama. Su recorrido señalizado pasa entre los robles en circuito (OpenStreetMap).",
+      "best": "Caminar despacio entre los troncos.",
+      "whatYouFind": [
+        "El robledal de Orgi (OpenStreetMap)",
+        "El valle de Ultzama (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Cuando llueve hay zonas encharcadas",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un bosque para cualquiera.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/robledal-de-orgi-1.jpg",
+          "author": "Suna no onna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orgi-lizaso.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/robledal-de-orgi-2.jpg",
+          "author": "Sinforosa2000",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manantial.DSC01341.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Old oaks in a flat valley.",
+          "zoneName": "West and centre",
+          "whyGo": "The Orgi forest lies in the Ultzama valley. Its waymarked route loops among the oaks (OpenStreetMap).",
+          "best": "Walking slowly among the trunks.",
+          "whatYouFind": [
+            "The Orgi oak wood (OpenStreetMap)",
+            "The Ultzama valley (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "When it rains some areas flood",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a forest for anyone.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:via-verde-del-plazaola",
+      "tagline": "Por donde pasaba el tren txiki.",
+      "municipality": "Lekunberri",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/via-verde-del-plazaola-1.jpg",
+      "whyGo": "El Plazaola fue un tren de vía estrecha que nació como ferrocarril minero y unió Pamplona con San Sebastián (Wikipedia). El camino va de Lekunberri a Uitzi (OpenStreetMap).",
+      "best": "El ritmo tranquilo de un camino hecho para el tren.",
+      "whatYouFind": [
+        "El pueblo de Lekunberri (OpenStreetMap)",
+        "El pueblo de Uitzi, al final (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va por carretera local",
+        "Lleva luz por si pasas túneles",
+        "Unas 3 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la vía verde más conocida de Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/via-verde-del-plazaola-1.jpg",
+          "author": "Cherubino",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_la_V%C3%ADa_Verde_del_Plazaola_06.JPG"
+        },
+        {
+          "asset": "pack:es-nc/photos/via-verde-del-plazaola-2.jpg",
+          "author": "Cherubino",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_la_V%C3%ADa_Verde_del_Plazaola_04.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where the little train used to run.",
+          "zoneName": "West and centre",
+          "whyGo": "The Plazaola was a narrow-gauge railway that began as a mining line and linked Pamplona with San Sebastián (Wikipedia). The path goes from Lekunberri to Uitzi (OpenStreetMap).",
+          "best": "The easy pace of a path built for a train.",
+          "whatYouFind": [
+            "The village of Lekunberri (OpenStreetMap)",
+            "The village of Uitzi, at the end (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs on a local road",
+            "Bring a light in case you go through tunnels",
+            "About 3 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the best-known greenway in Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:monte-ezkaba",
+      "tagline": "El fuerte que mira a Pamplona.",
+      "municipality": "Ansoáin / Antsoain",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/monte-ezkaba-1.jpg",
+      "whyGo": "En el monte Ezkaba o San Cristóbal está el fuerte de Alfonso XII (Wikipedia). El SL-NA 172 sube desde Ansoáin en circuito (OpenStreetMap).",
+      "best": "Ver toda la cuenca de Pamplona.",
+      "whatYouFind": [
+        "El fuerte de San Cristóbal (Wikipedia)",
+        "La cresta de Ezkaba (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El fuerte no se visita por libre",
+        "Unas 2 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el monte de Pamplona y por lo que recuerda.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/monte-ezkaba-1.jpg",
+          "author": "No machine-readable author provided. Jorab assumed (based on copyright claims).",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezkaba.JPG"
+        },
+        {
+          "asset": "pack:es-nc/photos/monte-ezkaba-2.jpg",
+          "author": "Iñaki LL",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezkabarte_Ezkaba_menditik.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The fort overlooking Pamplona.",
+          "zoneName": "West and centre",
+          "whyGo": "On Mount Ezkaba, or San Cristóbal, stands the Alfonso XII fort (Wikipedia). The SL-NA 172 climbs from Ansoáin in a loop (OpenStreetMap).",
+          "best": "Seeing the whole Pamplona basin.",
+          "whatYouFind": [
+            "The San Cristóbal fort (Wikipedia)",
+            "The Ezkaba ridge (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The fort cannot be visited on your own",
+            "About 2 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Pamplona's mountain and for what it remembers.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:montejurra",
+      "tagline": "Del monasterio a la cumbre.",
+      "municipality": "Ayegui / Aiegi",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/montejurra-1.jpg",
+      "whyGo": "La subida sale del monasterio de Irache, junto a la fuente del vino, y llega a la cumbre de Montejurra (OpenStreetMap).",
+      "best": "Tierra Estella entera a los pies.",
+      "whatYouFind": [
+        "La cumbre de Montejurra (OpenStreetMap)",
+        "El monasterio de Irache (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida tiene poca sombra",
+        "Unas 2 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña con más historia de Estella.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/montejurra-1.jpg",
+          "author": "Iñaki LL",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montejurra_-_Jurramendi_irudiak_(2021)_(20).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/montejurra-2.jpg",
+          "author": "Dd1495",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montejurra_summits.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the monastery to the summit.",
+          "zoneName": "West and centre",
+          "whyGo": "The climb leaves the Irache monastery, next to the wine fountain, and reaches the summit of Montejurra (OpenStreetMap).",
+          "best": "The whole of Tierra Estella at your feet.",
+          "whatYouFind": [
+            "The summit of Montejurra (OpenStreetMap)",
+            "The Irache monastery (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb has little shade",
+            "About 2 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the mountain with the most history in Estella.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:sierra-de-codes",
+      "tagline": "El santuario y la cresta.",
+      "municipality": "Torralba del Río",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/sierra-de-codes-1.jpg",
+      "whyGo": "El santuario de Codés está al pie de la sierra, entre Navarra, La Rioja y Álava (Wikipedia). Desde allí se sube al Ioar, la cumbre de la sierra (OpenStreetMap).",
+      "best": "Asomarse a tres tierras desde la cima.",
+      "whatYouFind": [
+        "El santuario de Codés (Wikipedia)",
+        "La cumbre del Ioar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es muy empinada",
+        "Hay cortados cerca de la cumbre",
+        "Unas 3 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su cresta, que se ve desde media Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/sierra-de-codes-1.jpg",
+          "author": "Derbeth",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_Cod%C3%A9s_view_towards_Dos_Hermanas.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/sierra-de-codes-2.jpg",
+          "author": "Casa rural Basaula",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_Codes_con_el_monte_Ioar_en_Navarra_03.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The sanctuary and the ridge.",
+          "zoneName": "West and centre",
+          "whyGo": "The Codés sanctuary lies at the foot of the range, between Navarre, La Rioja and Álava (Wikipedia). From there you climb Ioar, the summit of the range (OpenStreetMap).",
+          "best": "Looking out over three lands from the top.",
+          "whatYouFind": [
+            "The Codés sanctuary (Wikipedia)",
+            "The summit of Ioar (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is very steep",
+            "There are drops near the summit",
+            "About 3 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its ridge, visible from half of Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:pena-izaga",
+      "tagline": "La montaña sola.",
+      "municipality": "Izagaondoa",
+      "zoneName": "Oeste y centro",
+      "image": "pack:es-nc/photos/pena-izaga-1.jpg",
+      "whyGo": "Izaga tiene 1.361 metros y 800 de prominencia, por eso destaca tanto sobre su entorno (Wikipedia). El camino pasa por la ermita de San Miguel (OpenStreetMap).",
+      "best": "La ermita, poco antes de la cumbre.",
+      "whatYouFind": [
+        "La cumbre de Izaga (Wikipedia)",
+        "La ermita de San Miguel (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es larga y seguida",
+        "Unas 4 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida porque desde arriba no hay nada que tape.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/pena-izaga-1.jpg",
+          "author": "Adrar",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8_Itzaga.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/pena-izaga-2.jpg",
+          "author": "Iñaki Lopez de Luzuriaga",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itzaga_mendia_2024_(6).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The lone mountain.",
+          "zoneName": "West and centre",
+          "whyGo": "Izaga is 1,361 metres high with 800 metres of prominence, which is why it stands out so much above its surroundings (Wikipedia). The path passes the San Miguel hermitage (OpenStreetMap).",
+          "best": "The hermitage, shortly before the summit.",
+          "whatYouFind": [
+            "The summit of Izaga (Wikipedia)",
+            "The San Miguel hermitage (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is long and steady",
+            "About 4 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen because from the top nothing blocks the view.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:foz-de-lumbier",
+      "tagline": "El cañón de los buitres.",
+      "municipality": "Lumbier",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/foz-de-lumbier-1.jpg",
+      "whyGo": "La foz de Lumbier la excavó el río Irati en la roca caliza (Wikipedia). El SL-NA 113 la cruza y vuelve por arriba (OpenStreetMap).",
+      "best": "Cruzar el túnel y salir al cañón.",
+      "whatYouFind": [
+        "La foz de Lumbier (Wikipedia)",
+        "Los buitres en las paredes"
+      ],
+      "beforeYouGo": [
+        "El aparcamiento es de pago en temporada",
+        "Lleva linterna para los túneles",
+        "No te acerques al borde en la parte alta",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por enseñar el cañón desde dentro y desde arriba.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/foz-de-lumbier-1.jpg",
+          "author": "Sílvia Martín",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VV_Foz_de_Lumbier_(9422289749).jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/foz-de-lumbier-2.jpg",
+          "author": "Sílvia Martín",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foz_de_Lumbier_(9422291825).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The vultures' canyon.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "The Lumbier gorge was carved by the Irati river into the limestone (Wikipedia). The SL-NA 113 crosses it and comes back along the top (OpenStreetMap).",
+          "best": "Going through the tunnel and coming out into the canyon.",
+          "whatYouFind": [
+            "The Lumbier gorge (Wikipedia)",
+            "The vultures on the cliffs"
+          ],
+          "beforeYouGo": [
+            "Parking is paid in season",
+            "Bring a torch for the tunnels",
+            "Keep away from the edge on the upper part",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for showing the canyon from inside and from above.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:foz-de-arbaiun",
+      "tagline": "La boca del cañón más grande.",
+      "municipality": "Romanzado / Erromantzatua",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/foz-de-arbaiun-1.jpg",
+      "whyGo": "La foz de Arbaiun la recorre el río Salazar. Desde Usún un camino corto llega a la ermita de San Pedro, en la salida del cañón (OpenStreetMap).",
+      "best": "Las paredes que se cierran sobre el río.",
+      "whatYouFind": [
+        "La ermita de San Pedro (OpenStreetMap)",
+        "El pueblo de Usún (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es una reserva protegida: no salgas del camino",
+        "Hay cortados",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por entrar al cañón a pie, no solo mirarlo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/foz-de-arbaiun-1.jpg",
+          "author": "AnaisGoepner",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foz_de_Arbayun-Navarra-Spain.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/foz-de-arbaiun-2.jpg",
+          "author": "amaianos from Galicia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Foz_de_Arbay%C3%BAn_o_Arbaiun,_Leyre_Navarra_(4894662904).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The mouth of the largest canyon.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "The Salazar river runs through the Arbaiun gorge. From Usún a short path reaches the San Pedro hermitage, at the exit of the canyon (OpenStreetMap).",
+          "best": "The walls closing in over the river.",
+          "whatYouFind": [
+            "The San Pedro hermitage (OpenStreetMap)",
+            "The village of Usún (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is a protected reserve: do not leave the path",
+            "There are drops",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for entering the canyon on foot, not just looking at it.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:monasterio-de-leyre",
+      "tagline": "Del románico a la cresta.",
+      "municipality": "Yesa",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/monasterio-de-leyre-1.jpg",
+      "whyGo": "El monasterio de Leyre es uno de los conjuntos monásticos más importantes de España (Wikipedia). Desde él se sube a la sierra hasta el Arangoiti (OpenStreetMap).",
+      "best": "Ver el embalse de Yesa desde lo alto.",
+      "whatYouFind": [
+        "El monasterio de Leyre (Wikipedia)",
+        "La cumbre y mirador del Arangoiti (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida a la cresta es dura y tiene escalones",
+        "Hay cortados arriba",
+        "Unas 3 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sumar historia y montaña.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/monasterio-de-leyre-1.jpg",
+          "author": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leyre-06-Kloster-1996-gje.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/monasterio-de-leyre-2.jpg",
+          "author": "Kent Wang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_of_Leyre_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From Romanesque to the ridge.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "The Leyre monastery is one of the most important monastic complexes in Spain (Wikipedia). From it you climb the range to Arangoiti (OpenStreetMap).",
+          "best": "Seeing the Yesa reservoir from the top.",
+          "whatYouFind": [
+            "The Leyre monastery (Wikipedia)",
+            "The summit and viewpoint of Arangoiti (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb to the ridge is hard and has steps",
+            "There are drops at the top",
+            "About 3 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining history and mountain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:ujue",
+      "tagline": "El pueblo fortaleza.",
+      "municipality": "Ujué / Uxue",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/ujue-1.jpg",
+      "whyGo": "Ujué está en lo alto de su sierra (Wikipedia). El paseo sale de la iglesia de Santa María y llega a la cruz del Saludo, desde donde se ve el pueblo entero (OpenStreetMap).",
+      "best": "Darse la vuelta en la cruz y mirar atrás.",
+      "whatYouFind": [
+        "La iglesia de Santa María (OpenStreetMap)",
+        "La cruz del Saludo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Casi todo el paseo va por carretera local: camina atento",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser uno de los perfiles más bonitos de Navarra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/ujue-1.jpg",
+          "author": "Adbar",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uju%C3%A9.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/ujue-2.jpg",
+          "author": "Miguel Ángel García. from Ólvega., España",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ujue._Navarra._(26668719829).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The fortress village.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "Ujué sits at the top of its range (Wikipedia). The walk leaves the church of Santa María and reaches the Saludo cross, from where you can see the whole village (OpenStreetMap).",
+          "best": "Turning round at the cross and looking back.",
+          "whatYouFind": [
+            "The church of Santa María (OpenStreetMap)",
+            "The Saludo cross (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Almost all the walk runs on a local road: stay alert",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one of the most beautiful profiles in Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:gallipienzo",
+      "tagline": "El pueblo de arriba y el de abajo.",
+      "municipality": "Gallipienzo / Galipentzu",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/gallipienzo-1.jpg",
+      "whyGo": "A Gallipienzo lo baña el río Aragón (Wikipedia). El camino sale de Gallipienzo Nuevo y sube al pueblo viejo, hasta la iglesia de San Salvador (OpenStreetMap).",
+      "best": "Entrar en el pueblo viejo subiendo a pie.",
+      "whatYouFind": [
+        "La iglesia de San Salvador (OpenStreetMap)",
+        "El río Aragón entre los dos pueblos"
+      ],
+      "beforeYouGo": [
+        "La última cuesta es fuerte",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la historia de un pueblo que se mudó al llano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/gallipienzo-1.jpg",
+          "author": "Jrpvaldi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallipienzo_y_el_rio_Arag%C3%B3n.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The upper village and the lower one.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "Gallipienzo lies on the Aragón river (Wikipedia). The path leaves Gallipienzo Nuevo and climbs to the old village, up to the church of San Salvador (OpenStreetMap).",
+          "best": "Entering the old village by climbing on foot.",
+          "whatYouFind": [
+            "The church of San Salvador (OpenStreetMap)",
+            "The Aragón river between the two villages"
+          ],
+          "beforeYouGo": [
+            "The last slope is steep",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the story of a village that moved down to the plain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:laguna-de-pitillas",
+      "tagline": "Aves en medio del cereal.",
+      "municipality": "Pitillas",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/laguna-de-pitillas-1.jpg",
+      "whyGo": "El camino sale de Pitillas y llega al observatorio de la laguna, una zona protegida (OpenStreetMap).",
+      "best": "Quedarse en silencio en el observatorio.",
+      "whatYouFind": [
+        "El observatorio de la laguna (OpenStreetMap)",
+        "La laguna de Pitillas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No hay sombra",
+        "Lleva prismáticos",
+        "Unas 1 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran laguna de la Navarra media.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/laguna-de-pitillas-1.jpg",
+          "author": "Colsandsol",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagunas_de_Pitillas_02.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/laguna-de-pitillas-2.jpg",
+          "author": "Txapisotegi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_de_Pitillas.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Birds amid the cereal fields.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "The path leaves Pitillas and reaches the lagoon observatory, a protected area (OpenStreetMap).",
+          "best": "Staying silent in the observatory.",
+          "whatYouFind": [
+            "The lagoon observatory (OpenStreetMap)",
+            "The Pitillas lagoon (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is no shade",
+            "Bring binoculars",
+            "About 1 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great lagoon of middle Navarre.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-nc:castildetierra",
+      "tagline": "La chimenea del desierto.",
+      "municipality": "Bardenas Reales",
+      "zoneName": "Zona media y Ribera",
+      "image": "pack:es-nc/photos/castildetierra-1.jpg",
+      "whyGo": "Las Bardenas Reales son un paraje semidesértico de 41.845 hectáreas (Wikipedia). El camino va del centro de información a Castildetierra (OpenStreetMap).",
+      "best": "Verlo aparecer solo en la llanura.",
+      "whatYouFind": [
+        "Castildetierra (OpenStreetMap)",
+        "La Bardena Blanca"
+      ],
+      "beforeYouGo": [
+        "Sin sombra ni agua: evita las horas de calor",
+        "No te subas a la base, se deshace",
+        "Pasan coches por las pistas",
+        "Unas 2 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la imagen de las Bardenas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-nc/photos/castildetierra-1.jpg",
+          "author": "A1AA1A",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castildetierra_-_ravine.jpg"
+        },
+        {
+          "asset": "pack:es-nc/photos/castildetierra-2.jpg",
+          "author": "Ant°AM",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castildetierra_-_Summer_morning.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The chimney of the desert.",
+          "zoneName": "Middle Navarre and Ribera",
+          "whyGo": "The Bardenas Reales are a semi-desert area of 41,845 hectares (Wikipedia). The path goes from the information centre to Castildetierra (OpenStreetMap).",
+          "best": "Seeing it appear alone on the plain.",
+          "whatYouFind": [
+            "Castildetierra (OpenStreetMap)",
+            "The Bardena Blanca"
+          ],
+          "beforeYouGo": [
+            "No shade or water: avoid the hot hours",
+            "Do not climb on the base, it crumbles",
+            "Cars use the tracks",
+            "About 2 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the image of the Bardenas.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-nc:descubre",
+      "name": "Descubre Navarra",
+      "tagline": "Del hayedo de Irati al desierto de las Bardenas",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-NC"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-nc:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-nc:primera"
+        },
+        {
+          "id": "ms:es-nc:todas",
+          "threshold": 25,
+          "title": "Navarra, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-nc:todas",
+          "rewardPayload": {
+            "emblem": "nc-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover Navarre",
+          "tagline": "From the Irati beech wood to the Bardenas desert",
+          "milestones": {
+            "ms:es-nc:primera": "First stamp",
+            "ms:es-nc:todas": "Navarre, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:zonas",
+      "name": "Las zonas de Navarra",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-NC"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 4,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of Navarre",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:bosques",
+      "name": "Bosques de Navarra",
+      "tagline": "Hayas, robles y niebla",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Forests of Navarre",
+          "tagline": "Beeches, oaks and fog",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:cumbres",
+      "name": "Cumbres de Navarra",
+      "tagline": "Del Larrun a los Tres Reyes",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Summits of Navarre",
+          "tagline": "From Larrun to the Tres Reyes",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:agua",
+      "name": "Agua de Navarra",
+      "tagline": "Cascadas, nacederos y foces",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "waterfall"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Water of Navarre",
+          "tagline": "Waterfalls, springs and gorges",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:piedra",
+      "name": "Piedra y memoria",
+      "tagline": "Monasterios, fuertes y brujas",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 6,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Stone and memory",
+          "tagline": "Monasteries, forts and witches",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-nc:pueblos",
+      "name": "Pueblos con camino",
+      "tagline": "Del Roncal a la Ribera",
+      "icon": "🏘",
+      "scope": {
+        "territoryId": "ES-NC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "village"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Villages with a path",
+          "tagline": "From the Roncal to the Ribera",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

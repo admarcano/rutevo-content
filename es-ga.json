@@ -1,0 +1,4819 @@
+{
+  "contentVersion": 11,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-GA",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Galicia",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-GA-a-coruna",
+      "parentId": "ES-GA",
+      "level": "zone",
+      "name": "A Coruña",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-GA-lugo",
+      "parentId": "ES-GA",
+      "level": "zone",
+      "name": "Lugo",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-GA-ourense",
+      "parentId": "ES-GA",
+      "level": "zone",
+      "name": "Ourense",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    },
+    {
+      "id": "ES-GA-pontevedra",
+      "parentId": "ES-GA",
+      "level": "zone",
+      "name": "Pontevedra",
+      "shortName": null,
+      "sortOrder": 3,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-ga:fragas-do-eume",
+      "slug": "fragas-do-eume",
+      "name": "Fragas do Eume y Caaveiro",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13663,
+        "elevationGainMeters": 140,
+        "elevationLossMeters": 139,
+        "durationMinutes": 210,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "forest",
+        "nature",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2436454 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.418067,
+          "lon": -8.067329,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.41758,
+        "lon": -8.0681,
+        "source": "OpenStreetMap w25739729 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:cabo-fisterra",
+      "slug": "cabo-fisterra",
+      "name": "Cabo Fisterra",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6546,
+        "elevationGainMeters": 137,
+        "elevationLossMeters": 133,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          },
+          {
+            "kind": "road",
+            "value": 380
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.882465,
+          "lon": -9.272215,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.88241,
+        "lon": -9.27199,
+        "source": "OpenStreetMap w463985750 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:cabo-vilan",
+      "slug": "cabo-vilan",
+      "name": "Cabo Vilán",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9630,
+        "elevationGainMeters": 186,
+        "elevationLossMeters": 181,
+        "durationMinutes": 140,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.15999,
+          "lon": -9.211189,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.16036,
+        "lon": -9.21139,
+        "source": "OpenStreetMap w152247693 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:cabo-ortegal",
+      "slug": "cabo-ortegal",
+      "name": "Cabo Ortegal",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8752,
+        "elevationGainMeters": 421,
+        "elevationLossMeters": 417,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 470
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.771052,
+          "lon": -7.869695,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.77107,
+        "lon": -7.86971,
+        "source": "OpenStreetMap w255730937 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:san-andres-de-teixido-y-herbeira",
+      "slug": "san-andres-de-teixido-y-herbeira",
+      "name": "San Andrés de Teixido y Herbeira",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8923,
+        "elevationGainMeters": 490,
+        "elevationLossMeters": 486,
+        "durationMinutes": 180,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "history",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 4730
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.723421,
+          "lon": -7.945691,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.7234,
+        "lon": -7.94595,
+        "source": "OpenStreetMap n8007226114 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:estaca-de-bares",
+      "slug": "estaca-de-bares",
+      "name": "Estaca de Bares",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5903,
+        "elevationGainMeters": 235,
+        "elevationLossMeters": 235,
+        "durationMinutes": 100,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.786137,
+          "lon": -7.684451,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.78624,
+        "lon": -7.6843,
+        "source": "OpenStreetMap n714263765 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:torre-de-hercules",
+      "slug": "torre-de-hercules",
+      "name": "Torre de Hércules y su litoral",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1745,
+        "elevationGainMeters": 40,
+        "elevationLossMeters": 40,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 60
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.385985,
+          "lon": -8.400135,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.38595,
+        "lon": -8.40649,
+        "source": "OpenStreetMap n1572658221 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:monte-pindo",
+      "slug": "monte-pindo",
+      "name": "Monte Pindo: subida a A Moa",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8330,
+        "elevationGainMeters": 642,
+        "elevationLossMeters": 639,
+        "durationMinutes": 220,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 16216090 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.888443,
+          "lon": -9.112566,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.88867,
+        "lon": -9.1136,
+        "source": "OpenStreetMap n10086547186 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:dunas-de-corrubedo",
+      "slug": "dunas-de-corrubedo",
+      "name": "Dunas de Corrubedo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 4135,
+        "elevationGainMeters": 34,
+        "elevationLossMeters": 33,
+        "durationMinutes": 60,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 390
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 14675611 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.566806,
+          "lon": -9.033115,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.56449,
+        "lon": -9.02956,
+        "source": "OpenStreetMap w444445522 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:monte-louro",
+      "slug": "monte-louro",
+      "name": "Monte Louro",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3290,
+        "elevationGainMeters": 195,
+        "elevationLossMeters": 198,
+        "durationMinutes": 70,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-a-coruna"
+      ],
+      "primaryTerritoryId": "ES-GA-a-coruna",
+      "tags": [
+        "coast",
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.745289,
+          "lon": -9.082543,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.74528,
+        "lon": -9.08251,
+        "source": "OpenStreetMap n7328402692 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:praia-das-catedrais",
+      "slug": "praia-das-catedrais",
+      "name": "De Rinlo a la Praia das Catedrais",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 11408,
+        "elevationGainMeters": 121,
+        "elevationLossMeters": 122,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.552619,
+          "lon": -7.155486,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.55433,
+        "lon": -7.15629,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:fucino-do-porco",
+      "slug": "fucino-do-porco",
+      "name": "Fuciño do Porco",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2703,
+        "elevationGainMeters": 98,
+        "elevationLossMeters": 95,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.717851,
+          "lon": -7.607237,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.71795,
+        "lon": -7.60737,
+        "source": "OpenStreetMap n4713334291 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:devesa-da-rogueira",
+      "slug": "devesa-da-rogueira",
+      "name": "Devesa da Rogueira, en O Courel",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8546,
+        "elevationGainMeters": 647,
+        "elevationLossMeters": 644,
+        "durationMinutes": 225,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "forest",
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.603074,
+          "lon": -7.115421,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.60307,
+        "lon": -7.11542,
+        "source": "OpenStreetMap n1879010481 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:piornedo-y-os-ancares",
+      "slug": "piornedo-y-os-ancares",
+      "name": "Piornedo y Os Ancares",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 11105,
+        "elevationGainMeters": 743,
+        "elevationLossMeters": 743,
+        "durationMinutes": 255,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "mountain",
+        "village",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 1848
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.824233,
+          "lon": -6.842543,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.82414,
+        "lon": -6.84361,
+        "source": "OpenStreetMap n14191602714 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:o-cebreiro",
+      "slug": "o-cebreiro",
+      "name": "De Pedrafita a O Cebreiro",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9346,
+        "elevationGainMeters": 460,
+        "elevationLossMeters": 459,
+        "durationMinutes": 175,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "village",
+        "history",
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 300
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.707618,
+          "lon": -7.043414,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.70793,
+        "lon": -7.04329,
+        "source": "OpenStreetMap w42811766 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:muralla-de-lugo",
+      "slug": "muralla-de-lugo",
+      "name": "Muralla romana de Lugo",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2200,
+        "elevationGainMeters": 21,
+        "elevationLossMeters": 23,
+        "durationMinutes": 35,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, vías 27067688 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.014529,
+          "lon": -7.558511,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.00898,
+        "lon": -7.55502,
+        "source": "OpenStreetMap n1450213683 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:souto-da-retorta",
+      "slug": "souto-da-retorta",
+      "name": "Souto da Retorta",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1159,
+        "elevationGainMeters": 7,
+        "elevationLossMeters": 5,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 8145051 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 43.614044,
+          "lon": -7.594091,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 43.61374,
+        "lon": -7.59431,
+        "source": "OpenStreetMap w191704166 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:fervenza-de-augacaida",
+      "slug": "fervenza-de-augacaida",
+      "name": "Fervenza de Augacaída",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3503,
+        "elevationGainMeters": 196,
+        "elevationLossMeters": 196,
+        "durationMinutes": 75,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "waterfall",
+        "forest",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 330
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.517501,
+          "lon": -7.71249,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.51724,
+        "lon": -7.71275,
+        "source": "OpenStreetMap n1907552217 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:rio-rato",
+      "slug": "rio-rato",
+      "name": "Sendeiro do río Rato",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2404,
+        "elevationGainMeters": 74,
+        "elevationLossMeters": 72,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-lugo"
+      ],
+      "primaryTerritoryId": "ES-GA-lugo",
+      "tags": [
+        "nature",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.999075,
+          "lon": -7.538512,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.99937,
+        "lon": -7.53849,
+        "source": "OpenStreetMap r1128440 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:santo-estevo-y-canon-do-sil",
+      "slug": "santo-estevo-y-canon-do-sil",
+      "name": "Santo Estevo y el Cañón do Sil",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 14660,
+        "elevationGainMeters": 560,
+        "elevationLossMeters": 558,
+        "durationMinutes": 265,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "history",
+        "forest",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18595157 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.416787,
+          "lon": -7.685954,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.41619,
+        "lon": -7.68595,
+        "source": "OpenStreetMap n4738968661 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:pasarelas-do-rio-mao",
+      "slug": "pasarelas-do-rio-mao",
+      "name": "Cañón do río Mao",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 15917,
+        "elevationGainMeters": 668,
+        "elevationLossMeters": 666,
+        "durationMinutes": 305,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "nature",
+        "history",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 160
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "road",
+            "value": 780
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 18605875 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.348162,
+          "lon": -7.513604,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.38453,
+        "lon": -7.50099,
+        "source": "OpenStreetMap n4481607286 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:santa-cristina-de-ribas-de-sil",
+      "slug": "santa-cristina-de-ribas-de-sil",
+      "name": "Santa Cristina de Ribas de Sil",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 18422,
+        "elevationGainMeters": 809,
+        "elevationLossMeters": 806,
+        "durationMinutes": 345,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "history",
+        "forest",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 950
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 3599254 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.399493,
+          "lon": -7.581006,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.39589,
+        "lon": -7.58839,
+        "source": "OpenStreetMap w113191593 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:pena-trevinca",
+      "slug": "pena-trevinca",
+      "name": "Pena Trevinca",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 20954,
+        "elevationGainMeters": 1147,
+        "elevationLossMeters": 1144,
+        "durationMinutes": 450,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "altitude",
+            "value": 2121
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.2442,
+          "lon": -6.79546,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.24237,
+        "lon": -6.79607,
+        "source": "OpenStreetMap n26864595 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:mina-das-sombras",
+      "slug": "mina-das-sombras",
+      "name": "Mina das Sombras, en O Xurés",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 16177,
+        "elevationGainMeters": 809,
+        "elevationLossMeters": 807,
+        "durationMinutes": 340,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "history",
+        "mountain",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.823381,
+          "lon": -8.060167,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.82489,
+        "lon": -8.05857,
+        "source": "OpenStreetMap n1241996025 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:parque-do-invernadeiro",
+      "slug": "parque-do-invernadeiro",
+      "name": "Parque do Invernadeiro",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3428,
+        "elevationGainMeters": 39,
+        "elevationLossMeters": 38,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "nature",
+        "forest",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 17943788 · altitud MDT25 del IGN · acceso de ida y vuelta al bucle · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.13231,
+          "lon": -7.311934,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.12676,
+        "lon": -7.29728,
+        "source": "OpenStreetMap n1219371906 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:allariz-y-el-arnoia",
+      "slug": "allariz-y-el-arnoia",
+      "name": "Allariz y el Arnoia",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7026,
+        "elevationGainMeters": 82,
+        "elevationLossMeters": 78,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "village",
+        "history",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.192925,
+          "lon": -7.773905,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.19114,
+        "lon": -7.77841,
+        "source": "OpenStreetMap n1254653372 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:pena-corneira",
+      "slug": "pena-corneira",
+      "name": "Pena Corneira",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 16700,
+        "elevationGainMeters": 528,
+        "elevationLossMeters": 524,
+        "durationMinutes": 275,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-ourense"
+      ],
+      "primaryTerritoryId": "ES-GA-ourense",
+      "tags": [
+        "nature",
+        "history",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "road",
+            "value": 730
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 21050003 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.372385,
+          "lon": -8.180143,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.37207,
+        "lon": -8.17987,
+        "source": "OpenStreetMap w1181091487 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:illas-cies",
+      "slug": "illas-cies",
+      "name": "Illas Cíes: el faro",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8804,
+        "elevationGainMeters": 255,
+        "elevationLossMeters": 254,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 10978815 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.213578,
+          "lon": -8.914406,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.21412,
+        "lon": -8.91496,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:illa-de-ons",
+      "slug": "illa-de-ons",
+      "name": "Illa de Ons: ruta del faro",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3686,
+        "elevationGainMeters": 106,
+        "elevationLossMeters": 105,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 19608728 · altitud MDT25 del IGN · acceso de ida y vuelta al bucle · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.37354,
+          "lon": -8.939391,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.37399,
+        "lon": -8.93537,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:ruta-da-pedra-e-da-auga",
+      "slug": "ruta-da-pedra-e-da-auga",
+      "name": "Ruta da Pedra e da Auga",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13267,
+        "elevationGainMeters": 247,
+        "elevationLossMeters": 246,
+        "durationMinutes": 215,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "history",
+        "forest",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 5434597 · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.464224,
+          "lon": -8.742543,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.46422,
+        "lon": -8.74254,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:cabo-home",
+      "slug": "cabo-home",
+      "name": "Cabo Home",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2708,
+        "elevationGainMeters": 43,
+        "elevationLossMeters": 44,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.253242,
+          "lon": -8.873267,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.25324,
+        "lon": -8.87327,
+        "source": "OpenStreetMap n679182350 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:monte-santa-trega",
+      "slug": "monte-santa-trega",
+      "name": "Monte Santa Trega",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4551,
+        "elevationGainMeters": 347,
+        "elevationLossMeters": 348,
+        "durationMinutes": 115,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "history",
+        "viewpoint",
+        "coast",
+        "mountain"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 320
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 41.88809,
+          "lon": -8.871432,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 41.88806,
+        "lon": -8.87149,
+        "source": "OpenStreetMap n1390222048 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:parque-do-rio-barosa",
+      "slug": "parque-do-rio-barosa",
+      "name": "Muíños do río Barosa",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2055,
+        "elevationGainMeters": 59,
+        "elevationLossMeters": 62,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "waterfall",
+        "forest",
+        "history"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 90
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 3172832 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · acceso de ida y vuelta al bucle · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.560278,
+          "lon": -8.623847,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.55695,
+        "lon": -8.62942,
+        "source": "OpenStreetMap (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:fervenza-do-toxa",
+      "slug": "fervenza-do-toxa",
+      "name": "Fervenza do Toxa",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1314,
+        "elevationGainMeters": 45,
+        "elevationLossMeters": 48,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "waterfall",
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.757367,
+          "lon": -8.271901,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.75649,
+        "lon": -8.27207,
+        "source": "OpenStreetMap n1004155228 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:monte-aloia",
+      "slug": "monte-aloia",
+      "name": "Del Galiñeiro al Monte Aloia",
+      "routeType": "pointToPoint",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8807,
+        "elevationGainMeters": 365,
+        "elevationLossMeters": 274,
+        "durationMinutes": 150,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 2598849 · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.084288,
+          "lon": -8.679887,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.08187,
+        "lon": -8.68083,
+        "source": "OpenStreetMap n3170281798 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-ga:carreiron",
+      "slug": "carreiron",
+      "name": "O Carreirón, en A Illa de Arousa",
+      "routeType": "circular",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3678,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 55,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-GA",
+        "ES-GA-pontevedra"
+      ],
+      "primaryTerritoryId": "ES-GA-pontevedra",
+      "tags": [
+        "coast",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 42.529789,
+          "lon": -8.87833,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 42.52974,
+        "lon": -8.87836,
+        "source": "OpenStreetMap w154420310 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-ga:fragas-do-eume",
+      "tagline": "El bosque que guarda un monasterio.",
+      "municipality": "A Capela",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/fragas-do-eume-1.jpg",
+      "whyGo": "El parque natural de las Fragas del Eume protege más de 9.000 hectáreas en las riberas del río Eume (Wikipedia). El camino sigue el bosque hasta el monasterio de Caaveiro (OpenStreetMap).",
+      "best": "La aparición del monasterio entre los árboles.",
+      "whatYouFind": [
+        "El monasterio de San Juan de Caaveiro, del siglo XII (Wikipedia)",
+        "El bosque de ribera del Eume (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El acceso en coche puede estar regulado: consulta antes de ir",
+        "El suelo resbala con humedad",
+        "Unas 3 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir bosque atlántico e historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/fragas-do-eume-1.jpg",
+          "author": "Jose Luis Cernadas Iglesias",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rio_Eume._Fragas_do_Eume._Galicia_(Spain).jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/fragas-do-eume-2.jpg",
+          "author": "Miguel Branco",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PN_Fragas_do_Eume_06.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The forest that guards a monastery.",
+          "zoneName": "A Coruña",
+          "whyGo": "The Fragas do Eume natural park protects more than 9,000 hectares along the banks of the Eume river (Wikipedia). The path follows the forest to the Caaveiro monastery (OpenStreetMap).",
+          "best": "The monastery appearing among the trees.",
+          "whatYouFind": [
+            "The 12th-century monastery of San Juan de Caaveiro (Wikipedia)",
+            "The riverside forest of the Eume (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Car access may be regulated: check before you go",
+            "The ground is slippery when damp",
+            "About 3 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining Atlantic forest and history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:cabo-fisterra",
+      "tagline": "El fin del mundo, a pie.",
+      "municipality": "Fisterra",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/cabo-fisterra-1.jpg",
+      "whyGo": "En época romana se creía que el cabo Finisterre era el fin del mundo conocido (Wikipedia). Se llega andando desde el pueblo hasta el faro (OpenStreetMap).",
+      "best": "Ver caer el sol sobre el Atlántico.",
+      "whatYouFind": [
+        "La península rocosa de granito del cabo (Wikipedia)",
+        "El faro de Fisterra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte del trayecto va junto a la carretera",
+        "Si te quedas al atardecer, lleva luz para volver",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por lo que significa llegar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/cabo-fisterra-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_de_Fisterra_-_Faro_-BT-_01.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/cabo-fisterra-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_de_Fisterra_-_Bota_-BT-_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The end of the world, on foot.",
+          "zoneName": "A Coruña",
+          "whyGo": "In Roman times Cape Finisterre was believed to be the end of the known world (Wikipedia). You walk from the town to the lighthouse (OpenStreetMap).",
+          "best": "Watching the sun go down over the Atlantic.",
+          "whatYouFind": [
+            "The cape's rocky granite peninsula (Wikipedia)",
+            "The Fisterra lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the way runs next to the road",
+            "If you stay for sunset, bring a light for the way back",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for what it means to get there.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:cabo-vilan",
+      "tagline": "Roca, viento y un faro.",
+      "municipality": "Camariñas",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/cabo-vilan-1.jpg",
+      "whyGo": "El cabo Vilán fue declarado de interés nacional en 1933 por ser un lugar rocoso y escarpado (Wikipedia). La ruta llega hasta el faro por la Costa da Morte (OpenStreetMap).",
+      "best": "El faro sobre las rocas.",
+      "whatYouFind": [
+        "El cabo, monumento natural (Wikipedia)",
+        "El faro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Zona muy expuesta al viento",
+        "No te acerques al borde con temporal",
+        "Unas 2 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la fuerza del paisaje.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/cabo-vilan-1.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_Cabo_Vil%C3%A1n._Camari%C3%B1as._Galiza_CV02.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/cabo-vilan-2.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochas_no_faro_do_Cabo_Vil%C3%A1n._Camari%C3%B1as._Galiza_CV05.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Rock, wind and a lighthouse.",
+          "zoneName": "A Coruña",
+          "whyGo": "Cape Vilán was declared of national interest in 1933 for being a rocky, rugged place (Wikipedia). The route reaches the lighthouse along the Costa da Morte (OpenStreetMap).",
+          "best": "The lighthouse on the rocks.",
+          "whatYouFind": [
+            "The cape, a natural monument (Wikipedia)",
+            "The lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A very wind-exposed area",
+            "Keep away from the edge in a storm",
+            "About 2 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the power of the landscape.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:cabo-ortegal",
+      "tagline": "Donde se encuentran dos mares.",
+      "municipality": "Cariño",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/cabo-ortegal-1.jpg",
+      "whyGo": "Un faro en la punta de la sierra de A Capelada, mirando a los islotes de Os Aguillóns (OpenStreetMap).",
+      "best": "Los islotes frente al cabo.",
+      "whatYouFind": [
+        "El faro de cabo Ortegal (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Zona muy expuesta al viento",
+        "Parte del trayecto va por carretera",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser uno de los grandes cabos del norte.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/cabo-ortegal-1.jpg",
+          "author": "mib18",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kap_Ortegal1.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/cabo-ortegal-2.jpg",
+          "author": "Adbar",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Ortegal_(Spain).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Where two seas meet.",
+          "zoneName": "A Coruña",
+          "whyGo": "A lighthouse at the tip of the Serra da Capelada, facing the Os Aguillóns islets (OpenStreetMap).",
+          "best": "The islets off the cape.",
+          "whatYouFind": [
+            "The Cape Ortegal lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A very wind-exposed area",
+            "Part of the way runs on the road",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one of the great capes of the north.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:san-andres-de-teixido-y-herbeira",
+      "tagline": "Del santuario al gran acantilado.",
+      "municipality": "Cedeira",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/san-andres-de-teixido-y-herbeira-1.jpg",
+      "whyGo": "San Andrés de Teixido es una aldea con un santuario muy visitado cerca de los acantilados (Wikipedia). La ruta sube a la Vixía Herbeira, a 613 metros sobre el mar (Wikipedia).",
+      "best": "Asomarse al mar desde Herbeira.",
+      "whatYouFind": [
+        "El santuario de San Andrés de Teixido (Wikipedia)",
+        "Los acantilados de Vixía Herbeira (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Acantilado sin protección en algunos puntos",
+        "Con niebla o viento fuerte, mejor otro día",
+        "Unas 3 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la altura de sus acantilados.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/san-andres-de-teixido-y-herbeira-1.jpg",
+          "author": "CrisCoSe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Andr%C3%A9s_de_Teixido_fachada.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/san-andres-de-teixido-y-herbeira-2.jpg",
+          "author": "CrisCoSe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_desde_San_Andr%C3%A9s_de_Teixido.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From the sanctuary to the great cliff.",
+          "zoneName": "A Coruña",
+          "whyGo": "San Andrés de Teixido is a hamlet with a much-visited sanctuary near the cliffs (Wikipedia). The route climbs to Vixía Herbeira, 613 metres above the sea (Wikipedia).",
+          "best": "Looking out to sea from Herbeira.",
+          "whatYouFind": [
+            "The San Andrés de Teixido sanctuary (Wikipedia)",
+            "The Vixía Herbeira cliffs (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The cliff is unprotected in places",
+            "In fog or strong wind, better another day",
+            "About 3 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the height of its cliffs.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:estaca-de-bares",
+      "tagline": "El norte del norte.",
+      "municipality": "Mañón",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/estaca-de-bares-1.jpg",
+      "whyGo": "Estaca de Bares es el punto más al norte de la península. La ruta llega hasta el cabo y su faro (OpenStreetMap).",
+      "best": "Llegar a la última roca.",
+      "whatYouFind": [
+        "El faro de Estaca de Bares (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El tramo final es estrecho y expuesto",
+        "Evítalo con viento fuerte",
+        "Unas 1 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un extremo del mapa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/estaca-de-bares-1.jpg",
+          "author": "Xunta de Galicia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cap_de_la_Estaca_de_Bares_-_Vue_a%C3%A9rienne_2.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/estaca-de-bares-2.jpg",
+          "author": "D.Rovchak",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_da_Estaca_de_Bares_-_IMG_20260924_121024.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The north of the north.",
+          "zoneName": "A Coruña",
+          "whyGo": "Estaca de Bares is the northernmost point of the peninsula. The route goes to the cape and its lighthouse (OpenStreetMap).",
+          "best": "Reaching the last rock.",
+          "whatYouFind": [
+            "The Estaca de Bares lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The final stretch is narrow and exposed",
+            "Avoid it in strong wind",
+            "About 1 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an end of the map.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:torre-de-hercules",
+      "tagline": "Un faro romano que sigue encendido.",
+      "municipality": "A Coruña",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/torre-de-hercules-1.jpg",
+      "whyGo": "La Torre de Hércules es el único faro romano y el más antiguo en funcionamiento del mundo (Wikipedia). El paseo rodea su litoral (OpenStreetMap).",
+      "best": "La torre desde el mar.",
+      "whatYouFind": [
+        "La torre, de finales del siglo I y principios del II (Wikipedia)",
+        "El litoral que la rodea (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La entrada a la torre es aparte",
+        "Suele hacer viento",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser historia viva y fácil de andar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/torre-de-hercules-1.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_35-37_HDR.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/torre-de-hercules-2.jpg",
+          "author": "Luis Miguel Bugallo Sáchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules_-_DivesGallaecia2012-69.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A Roman lighthouse still shining.",
+          "zoneName": "A Coruña",
+          "whyGo": "The Tower of Hercules is the only Roman lighthouse and the oldest working lighthouse in the world (Wikipedia). The walk goes around its coastline (OpenStreetMap).",
+          "best": "The tower from the sea.",
+          "whatYouFind": [
+            "The tower, from the late 1st and early 2nd century (Wikipedia)",
+            "The surrounding coastline (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Entry to the tower is separate",
+            "It is usually windy",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being living history and easy to walk.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:monte-pindo",
+      "tagline": "La montaña de piedra sobre el mar.",
+      "municipality": "Carnota",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/monte-pindo-1.jpg",
+      "whyGo": "Un macizo de granito junto al Atlántico, con su cima en A Moa (OpenStreetMap). La subida es corta en el mapa y larga en las piernas.",
+      "best": "La vista del mar desde A Moa.",
+      "whatYouFind": [
+        "La cima de A Moa (OpenStreetMap)",
+        "El granito del monte Pindo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida dura y sin sombra",
+        "No la hagas con niebla",
+        "Unas 3 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su cumbre frente al océano.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/monte-pindo-1.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnota_-_Monte_Pindo_(A_Coru%C3%B1a,_Galicia,_Espa%C3%B1a)_06.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/monte-pindo-2.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnota_-_Monte_Pindo_(A_Coru%C3%B1a,_Galicia,_Espa%C3%B1a)_09.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The stone mountain above the sea.",
+          "zoneName": "A Coruña",
+          "whyGo": "A granite massif next to the Atlantic, with its summit at A Moa (OpenStreetMap). The climb is short on the map and long in the legs.",
+          "best": "The view of the sea from A Moa.",
+          "whatYouFind": [
+            "The summit of A Moa (OpenStreetMap)",
+            "The granite of Monte Pindo (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A hard climb with no shade",
+            "Do not do it in fog",
+            "About 3 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its summit facing the ocean.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:dunas-de-corrubedo",
+      "tagline": "Una duna que anda.",
+      "municipality": "Ribeira",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/dunas-de-corrubedo-1.jpg",
+      "whyGo": "El parque natural de Corrubedo reúne dunas, playas y lagunas en la punta de Ribeira (OpenStreetMap). El recorrido cierra el círculo en el punto de salida (OpenStreetMap).",
+      "best": "La gran duna desde la pasarela.",
+      "whatYouFind": [
+        "Las dunas de Corrubedo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No se puede pisar la duna",
+        "Camina siempre por las pasarelas",
+        "No se admiten perros en la duna, las lagunas ni la playa",
+        "Unas 1 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por un paisaje que no se espera en Galicia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/dunas-de-corrubedo-1.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corrubedo_Dunas_050eue.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/dunas-de-corrubedo-2.jpg",
+          "author": "JensKunstfreund",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aufnahmen_aus_dem_Naturpark_(Dunas_de_Corrubedo_and_Lagoas_de_Carregal_e_Vix%C3%A1n_Natural_Park)_15.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A dune that walks.",
+          "zoneName": "A Coruña",
+          "whyGo": "The Corrubedo natural park brings together dunes, beaches and lagoons at the tip of Ribeira (OpenStreetMap). The route closes the loop at the starting point (OpenStreetMap).",
+          "best": "The great dune from the boardwalk.",
+          "whatYouFind": [
+            "The Corrubedo dunes (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You may not walk on the dune",
+            "Always walk on the boardwalks",
+            "Dogs are not allowed on the dune, by the lagoons or on the beach",
+            "About 1 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for a landscape you do not expect in Galicia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:monte-louro",
+      "tagline": "El guardián de la ría.",
+      "municipality": "Muros",
+      "zoneName": "A Coruña",
+      "image": "pack:es-ga/photos/monte-louro-1.jpg",
+      "whyGo": "El monte Louro está en la orilla norte de la ría de Muros y Noia y se considera el inicio de la Costa da Morte (Wikipedia).",
+      "best": "La playa y la laguna desde arriba.",
+      "whatYouFind": [
+        "La cima del monte Louro (OpenStreetMap)",
+        "La ría de Muros y Noia (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El camino se estrecha entre matorral",
+        "Lleva pantalón largo",
+        "Unas 1 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la vista de un solo golpe.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/monte-louro-1.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muros_-_Faro_de_Monte_Louro_-BT-_02.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/monte-louro-2.jpg",
+          "author": "Basotxerri",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muros_-_Monte_Louro_-BT-_01.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The guardian of the estuary.",
+          "zoneName": "A Coruña",
+          "whyGo": "Monte Louro lies on the north shore of the Muros and Noia estuary and is considered the start of the Costa da Morte (Wikipedia).",
+          "best": "The beach and the lagoon from above.",
+          "whatYouFind": [
+            "The summit of Monte Louro (OpenStreetMap)",
+            "The Muros and Noia estuary (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The path narrows through scrub",
+            "Wear long trousers",
+            "About 1 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the view all at once.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:praia-das-catedrais",
+      "tagline": "Arcos que el mar enseña a ratos.",
+      "municipality": "Ribadeo",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/praia-das-catedrais-1.jpg",
+      "whyGo": "La playa de las Catedrales es el nombre turístico de la playa de Aguas Santas, en Ribadeo (Wikipedia). Se llega andando por la costa desde Rinlo (OpenStreetMap).",
+      "best": "Bajar a la arena con la marea baja.",
+      "whatYouFind": [
+        "El puerto de Rinlo (OpenStreetMap)",
+        "Los arcos de roca de la playa (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Mira la tabla de mareas antes de salir: solo se baja con marea baja",
+        "En Semana Santa y del 1 de julio al 30 de septiembre hay que reservar: es gratis",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por llegar a pie a un lugar al que casi todos van en coche.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/praia-das-catedrais-1.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_de_Augas_Santas_ou_das_Catedrais._Devesa._Ribadeo._Galiza-04.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/praia-das-catedrais-2.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xistos_na_praia_de_Augas_Santas_ou_das_Catedrais._Devesa._Ribadeo._Galiza-07.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Arches the sea shows now and then.",
+          "zoneName": "Lugo",
+          "whyGo": "Playa de las Catedrales is the tourist name for Aguas Santas beach, in Ribadeo (Wikipedia). You walk there along the coast from Rinlo (OpenStreetMap).",
+          "best": "Going down to the sand at low tide.",
+          "whatYouFind": [
+            "The Rinlo harbour (OpenStreetMap)",
+            "The beach's rock arches (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Check the tide table before setting off: you can only go down at low tide",
+            "At Easter and from 1 July to 30 September you must book: it is free",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for reaching on foot a place almost everyone drives to.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:fucino-do-porco",
+      "tagline": "Una pasarela hacia el mar.",
+      "municipality": "O Vicedo",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/fucino-do-porco-1.jpg",
+      "whyGo": "Una punta de roca en la costa de O Vicedo, recorrida por una pasarela (OpenStreetMap).",
+      "best": "El último tramo, con agua a los dos lados.",
+      "whatYouFind": [
+        "La pasarela sobre el acantilado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Evítala con viento o mar fuerte",
+        "En verano hay mucha gente",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su final.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/fucino-do-porco-1.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC06538_Fuci%C3%B1o_do_Porco_(Punta_Socastro)_en_O_Vicedo_(Lugo,_Galicia).jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/fucino-do-porco-2.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC06545_Fuci%C3%B1o_do_Porco_(Punta_Socastro)_en_O_Vicedo_(Lugo,_Galicia).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A walkway out to sea.",
+          "zoneName": "Lugo",
+          "whyGo": "A rocky point on the O Vicedo coast, crossed by a walkway (OpenStreetMap).",
+          "best": "The last stretch, with water on both sides.",
+          "whatYouFind": [
+            "The walkway above the cliff (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Avoid it in strong wind or heavy seas",
+            "It gets crowded in summer",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its ending.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:devesa-da-rogueira",
+      "tagline": "El bosque donde caben todos los árboles.",
+      "municipality": "Folgoso do Courel",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/devesa-da-rogueira-1.jpg",
+      "whyGo": "Un bosque en ladera en la sierra de O Courel (OpenStreetMap). La subida es larga y casi toda a la sombra.",
+      "best": "La luz del bosque a media subida.",
+      "whatYouFind": [
+        "La Devesa da Rogueira (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida larga y continua",
+        "El suelo resbala con humedad",
+        "Unas 3 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el bosque grande de O Courel.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/devesa-da-rogueira-1.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancares_%E2%80%93_Courel_Devesa_da_Rogueira03.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/devesa-da-rogueira-2.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancares_%E2%80%93_Courel_Devesa_da_Rogueira02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The forest where every tree fits.",
+          "zoneName": "Lugo",
+          "whyGo": "A hillside forest in the Serra do Courel (OpenStreetMap). The climb is long and almost all in the shade.",
+          "best": "The light in the forest halfway up.",
+          "whatYouFind": [
+            "The Devesa da Rogueira (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A long, steady climb",
+            "The ground is slippery when damp",
+            "About 3 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great forest of O Courel.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:piornedo-y-os-ancares",
+      "tagline": "Una aldea con techos de paja.",
+      "municipality": "Cervantes",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/piornedo-y-os-ancares-1.jpg",
+      "whyGo": "Piornedo es una aldea de origen prerromano declarada conjunto histórico artístico en 1931 (Wikipedia). Desde sus casas se entra en la montaña de Os Ancares (OpenStreetMap).",
+      "best": "Volver y ver las pallozas desde arriba.",
+      "whatYouFind": [
+        "Las pallozas de Piornedo (Wikipedia)",
+        "Las montañas de Os Ancares (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La nieve puede cerrar los accesos en invierno",
+        "No hay cobertura en todo el recorrido",
+        "Unas 4 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir aldea y montaña.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/piornedo-y-os-ancares-1.jpg",
+          "author": "David Perez",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piornedo_03_by-dpc.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/piornedo-y-os-ancares-2.jpg",
+          "author": "David Perez",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piornedo_02_by-dpc.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A hamlet with thatched roofs.",
+          "zoneName": "Lugo",
+          "whyGo": "Piornedo is a hamlet of pre-Roman origin declared a historic-artistic site in 1931 (Wikipedia). From its houses you head into the Os Ancares mountains (OpenStreetMap).",
+          "best": "Coming back and seeing the pallozas from above.",
+          "whatYouFind": [
+            "The pallozas of Piornedo (Wikipedia)",
+            "The Os Ancares mountains (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Snow can close the access roads in winter",
+            "There is no mobile signal along the whole route",
+            "About 4 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for linking hamlet and mountain.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:o-cebreiro",
+      "tagline": "La puerta gallega del Camino.",
+      "municipality": "Pedrafita do Cebreiro",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/o-cebreiro-1.jpg",
+      "whyGo": "Desde Pedrafita se sube a O Cebreiro, la aldea por la que el Camino Francés entra en Galicia (OpenStreetMap).",
+      "best": "Llegar a la aldea con niebla o con sol, da igual.",
+      "whatYouFind": [
+        "La aldea de O Cebreiro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Un tramo va junto a la carretera",
+        "El tiempo cambia rápido",
+        "Unas 2 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el peso del lugar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/o-cebreiro-1.jpg",
+          "author": "SanchoPanzaXXI",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palloza_en_O_Cebreiro_(Lugo).JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/o-cebreiro-2.jpg",
+          "author": "Bjørn Christian Tørrissen",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedrafita-do-Cebreiro-2010.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Galician gateway of the Camino.",
+          "zoneName": "Lugo",
+          "whyGo": "From Pedrafita you climb to O Cebreiro, the hamlet through which the French Way enters Galicia (OpenStreetMap).",
+          "best": "Reaching the hamlet in fog or sun, it does not matter.",
+          "whatYouFind": [
+            "The hamlet of O Cebreiro (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "One stretch runs next to the road",
+            "The weather changes quickly",
+            "About 2 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the weight of the place.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:muralla-de-lugo",
+      "tagline": "La vuelta entera a una ciudad romana.",
+      "municipality": "Lugo",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/muralla-de-lugo-1.jpg",
+      "whyGo": "La muralla romana de Lugo rodea el casco histórico de la ciudad, la antigua Lucus Augusti (Wikipedia). Se camina por arriba hasta volver al mismo punto (OpenStreetMap).",
+      "best": "Ver la ciudad por encima de los tejados.",
+      "whatYouFind": [
+        "El adarve de la muralla (OpenStreetMap)",
+        "Las puertas de la ciudad vieja (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Apenas hay sombra",
+        "Hay zonas sin barandilla alta",
+        "Unos 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un círculo perfecto para coleccionar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/muralla-de-lugo-1.jpg",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muralla_romana_de_Lugo_34.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/muralla-de-lugo-2.jpg",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muralla_romana_de_Lugo_18.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "All the way around a Roman city.",
+          "zoneName": "Lugo",
+          "whyGo": "The Roman walls of Lugo surround the city's historic centre, the ancient Lucus Augusti (Wikipedia). You walk along the top until you are back at the same point (OpenStreetMap).",
+          "best": "Seeing the city above the rooftops.",
+          "whatYouFind": [
+            "The wall walk (OpenStreetMap)",
+            "The gates of the old city (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is hardly any shade",
+            "There are sections without a high railing",
+            "About 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a perfect circle to collect.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:souto-da-retorta",
+      "tagline": "Eucaliptos gigantes junto al río.",
+      "municipality": "Viveiro",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/souto-da-retorta-1.jpg",
+      "whyGo": "El Souto da Retorta es un bosque de eucaliptos muy altos a la orilla del Landro, en Viveiro (OpenStreetMap).",
+      "best": "Mirar hacia arriba al pie de los más grandes.",
+      "whatYouFind": [
+        "El bosque del Souto da Retorta (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Evítalo con viento fuerte",
+        "Unos 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y para todos.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/souto-da-retorta-1.jpg",
+          "author": "RodrigoRega",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:O_Av%C3%B3_de_Souto_da_Retorta.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/souto-da-retorta-2.jpg",
+          "author": "Beatriz Otero Rivera",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rio_Souto_da_Retorta.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Giant eucalyptus trees by the river.",
+          "zoneName": "Lugo",
+          "whyGo": "The Souto da Retorta is a wood of very tall eucalyptus trees on the bank of the Landro, in Viveiro (OpenStreetMap).",
+          "best": "Looking up at the foot of the biggest ones.",
+          "whatYouFind": [
+            "The Souto da Retorta wood (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Avoid it in strong wind",
+            "About 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and for everyone.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:fervenza-de-augacaida",
+      "tagline": "La cascada escondida de la Ribeira Sacra.",
+      "municipality": "Pantón",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/fervenza-de-augacaida-1.jpg",
+      "whyGo": "Una cascada entre los montes de Pantón, a la que se baja a pie (OpenStreetMap).",
+      "best": "Oír el agua antes de verla.",
+      "whatYouFind": [
+        "La fervenza de Augacaída (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El tramo final resbala",
+        "En verano puede llevar poca agua",
+        "Unas 1 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el agua de la Ribeira Sacra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/fervenza-de-augacaida-1.jpg",
+          "author": "Gabriel Conde Arias-Camison",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fervenza_de_Augaca%C3%ADda_20211011_112529.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/fervenza-de-augacaida-2.jpg",
+          "author": "Andrelp9",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castro_de_Marce.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The hidden waterfall of the Ribeira Sacra.",
+          "zoneName": "Lugo",
+          "whyGo": "A waterfall among the hills of Pantón, which you walk down to (OpenStreetMap).",
+          "best": "Hearing the water before you see it.",
+          "whatYouFind": [
+            "The Augacaída waterfall (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The final stretch is slippery",
+            "In summer it may carry little water",
+            "About 1 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the water of the Ribeira Sacra.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:rio-rato",
+      "tagline": "El río que entra en la ciudad.",
+      "municipality": "Lugo",
+      "zoneName": "Lugo",
+      "image": "pack:es-ga/photos/rio-rato-1.jpg",
+      "whyGo": "Un paseo junto al río Rato, muy cerca de Lugo (OpenStreetMap).",
+      "best": "La sombra de la orilla en verano.",
+      "whatYouFind": [
+        "El río Rato y su arbolado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay barro después de llover",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una salida fácil desde Lugo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/rio-rato-1.jpg",
+          "author": "Iago Casabiell González",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Rato_6IV2016_01.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/rio-rato-2.jpg",
+          "author": "Iago Casabiell González",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponte_do_tren_sobre_o_r%C3%ADo_Rato_6IV2016_02.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The river that runs into the city.",
+          "zoneName": "Lugo",
+          "whyGo": "A walk along the Rato river, very close to Lugo (OpenStreetMap).",
+          "best": "The shade of the riverbank in summer.",
+          "whatYouFind": [
+            "The Rato river and its trees (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is mud after rain",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an easy outing from Lugo.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:santo-estevo-y-canon-do-sil",
+      "tagline": "El monasterio sobre el cañón.",
+      "municipality": "Nogueira de Ramuín",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/santo-estevo-y-canon-do-sil-1.jpg",
+      "whyGo": "El monasterio de Santo Estevo está en Nogueira de Ramuín, en la Ribeira Sacra (Wikipedia). El cañón del Sil separa las provincias de Ourense y Lugo (Wikipedia).",
+      "best": "El cañón entre los castaños.",
+      "whatYouFind": [
+        "El monasterio de Santo Estevo (Wikipedia)",
+        "El cañón del Sil (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La subida de vuelta se nota",
+        "El suelo resbala con hojas mojadas",
+        "Unas 4 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por juntar las dos caras de la Ribeira Sacra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/santo-estevo-y-canon-do-sil-1.jpg",
+          "author": "José Antonio Gil Martínez from Vigo, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santo_Estevo_de_Ribas_de_Sil_(5958276225).jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/santo-estevo-y-canon-do-sil-2.jpg",
+          "author": "Ibai1984",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Santo_Estevo_de_Ribas_de_Sil_con_choiva.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The monastery above the canyon.",
+          "zoneName": "Ourense",
+          "whyGo": "The Santo Estevo monastery is in Nogueira de Ramuín, in the Ribeira Sacra (Wikipedia). The Sil canyon separates the provinces of Ourense and Lugo (Wikipedia).",
+          "best": "The canyon among the chestnut trees.",
+          "whatYouFind": [
+            "The Santo Estevo monastery (Wikipedia)",
+            "The Sil canyon (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "You feel the climb on the way back",
+            "The ground is slippery with wet leaves",
+            "About 4 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining the two faces of the Ribeira Sacra.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:pasarelas-do-rio-mao",
+      "tagline": "Andar por encima del río.",
+      "municipality": "Parada de Sil",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/pasarelas-do-rio-mao-1.jpg",
+      "whyGo": "El río Mao baja hacia el Sil por un cañón que se recorre en parte sobre pasarelas (OpenStreetMap).",
+      "best": "El tramo de madera colgado del barranco.",
+      "whatYouFind": [
+        "Las pasarelas del río Mao (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La madera resbala cuando llueve",
+        "Consulta si las pasarelas están abiertas",
+        "Unas 5 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la manera de recorrer el cañón.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/pasarelas-do-rio-mao-1.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_del_Sil_003.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/pasarelas-do-rio-mao-2.jpg",
+          "author": "MarcosEire",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barxacova,_Parada_de_Sil.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Walking above the river.",
+          "zoneName": "Ourense",
+          "whyGo": "The Mao river flows down to the Sil through a canyon that is partly walked on boardwalks (OpenStreetMap).",
+          "best": "The wooden stretch hanging from the ravine.",
+          "whatYouFind": [
+            "The Mao river boardwalks (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The wood is slippery when it rains",
+            "Check whether the boardwalks are open",
+            "About 5 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the way it takes you through the canyon.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:santa-cristina-de-ribas-de-sil",
+      "tagline": "Un monasterio en un castañar.",
+      "municipality": "Parada de Sil",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/santa-cristina-de-ribas-de-sil-1.jpg",
+      "whyGo": "Santa Cristina está a la orilla del Sil, en el castañar de Merilán (Wikipedia). Se llega andando entre castaños (OpenStreetMap).",
+      "best": "El castañar en otoño.",
+      "whatYouFind": [
+        "El monasterio de Santa Cristina (Wikipedia)",
+        "El castañar de Merilán (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La bajada se paga a la vuelta",
+        "Consulta el horario si quieres entrar",
+        "Unas 5 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por lo escondido del lugar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/santa-cristina-de-ribas-de-sil-1.jpg",
+          "author": "José Antonio Gil Martínez",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Cristina_de_Ribas_do_Sil.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/santa-cristina-de-ribas-de-sil-2.jpg",
+          "author": "José Antonio Gil Martínez",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Santa_Cristina_de_Ribas_de_Sil,_Parada_de_Sil,_Galiza_5.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A monastery in a chestnut wood.",
+          "zoneName": "Ourense",
+          "whyGo": "Santa Cristina stands on the bank of the Sil, in the Merilán chestnut wood (Wikipedia). You walk there among chestnut trees (OpenStreetMap).",
+          "best": "The chestnut wood in autumn.",
+          "whatYouFind": [
+            "The Santa Cristina monastery (Wikipedia)",
+            "The Merilán chestnut wood (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "You pay for the way down on the way back",
+            "Check the opening hours if you want to go in",
+            "About 5 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for how hidden the place is.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:pena-trevinca",
+      "tagline": "La montaña más alta de Galicia.",
+      "municipality": "A Veiga",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/pena-trevinca-1.jpg",
+      "whyGo": "Pena Trevinca es el techo de Galicia. La subida recorre la alta montaña de A Veiga (OpenStreetMap).",
+      "best": "La cima, con Galicia a un lado y Castilla al otro.",
+      "whatYouFind": [
+        "La cumbre de Pena Trevinca (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El incendio de 2025 quemó la zona: pregunta antes cómo está el camino",
+        "Jornada larga de alta montaña",
+        "Con nieve o niebla, mejor no salir",
+        "Unas 7 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cumbre que hay que tener.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/pena-trevinca-1.jpg",
+          "author": "O Breixo",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pena_Trevinca.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/pena-trevinca-2.jpg",
+          "author": "isol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_Trevinca.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The highest mountain in Galicia.",
+          "zoneName": "Ourense",
+          "whyGo": "Pena Trevinca is the roof of Galicia. The climb crosses the high mountains of A Veiga (OpenStreetMap).",
+          "best": "The summit, with Galicia on one side and Castile on the other.",
+          "whatYouFind": [
+            "The summit of Pena Trevinca (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The 2025 wildfire burned this area: ask beforehand about the state of the path",
+            "A long day in the high mountains",
+            "In snow or fog, better not to set off",
+            "About 7 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the summit you have to have.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:mina-das-sombras",
+      "tagline": "Una mina en la raya.",
+      "municipality": "Lobios",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/mina-das-sombras-1.jpg",
+      "whyGo": "En el parque natural de la Baixa Limia y Serra do Xurés, protegido desde 1993 (Wikipedia), quedan los restos de una mina de montaña (OpenStreetMap).",
+      "best": "Las ruinas en medio de la nada.",
+      "whatYouFind": [
+        "La mina das Sombras (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No entres en las galerías",
+        "Poca sombra en la parte alta",
+        "Unas 5 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la historia que esconde la sierra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/mina-das-sombras-1.jpg",
+          "author": "Tanja Freibott",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_do_Xur%C3%A9s_(Ourense,_Galicia,_Espa%C3%B1a)_05.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/mina-das-sombras-2.jpg",
+          "author": "Dario Alvarez",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_Baixa-Limia,_Serra_do_Xur%C3%A9s_02.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A mine on the border.",
+          "zoneName": "Ourense",
+          "whyGo": "In the Baixa Limia - Serra do Xurés natural park, protected since 1993 (Wikipedia), lie the remains of a mountain mine (OpenStreetMap).",
+          "best": "The ruins in the middle of nowhere.",
+          "whatYouFind": [
+            "The Mina das Sombras (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Do not enter the tunnels",
+            "Little shade on the upper part",
+            "About 5 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the history the mountains hide.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:parque-do-invernadeiro",
+      "tagline": "El parque al que se entra con permiso.",
+      "municipality": "Vilariño de Conso",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/parque-do-invernadeiro-1.jpg",
+      "whyGo": "El parque natural de O Invernadeiro ocupa 5.722 hectáreas en Vilariño de Conso (Wikipedia). El recorrido vuelve al punto de salida (OpenStreetMap).",
+      "best": "El silencio.",
+      "whatYouFind": [
+        "Los montes de O Invernadeiro (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "El acceso necesita autorización y las plazas por día son pocas: pídela con tiempo",
+        "No hay servicios dentro",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el rincón más solitario de Galicia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/parque-do-invernadeiro-1.jpg",
+          "author": "dorfun",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_O_Invernadeiro_by_Dorfun_09.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/parque-do-invernadeiro-2.jpg",
+          "author": "dorfun",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Natural_O_Invernadeiro_by_Dorfun_13.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The park you enter with a permit.",
+          "zoneName": "Ourense",
+          "whyGo": "The O Invernadeiro natural park covers 5,722 hectares in Vilariño de Conso (Wikipedia). The route returns to the starting point (OpenStreetMap).",
+          "best": "The silence.",
+          "whatYouFind": [
+            "The O Invernadeiro mountains (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "Access needs a permit and there are few places per day: request it well ahead",
+            "There are no services inside",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the loneliest corner of Galicia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:allariz-y-el-arnoia",
+      "tagline": "Una villa y su río.",
+      "municipality": "Allariz",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/allariz-y-el-arnoia-1.jpg",
+      "whyGo": "Allariz es conjunto histórico artístico desde 1971 (Wikipedia). El paseo sigue la orilla del Arnoia (OpenStreetMap).",
+      "best": "El puente y el río al salir de la villa.",
+      "whatYouFind": [
+        "El casco histórico de Allariz (Wikipedia)",
+        "La orilla del Arnoia (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La orilla puede inundarse en invierno",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una villa para volver.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/allariz-y-el-arnoia-1.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allariz._Galiza._A18.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/allariz-y-el-arnoia-2.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campanario_-_Allariz_A29.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A town and its river.",
+          "zoneName": "Ourense",
+          "whyGo": "Allariz has been a historic-artistic site since 1971 (Wikipedia). The walk follows the bank of the Arnoia (OpenStreetMap).",
+          "best": "The bridge and the river as you leave the town.",
+          "whatYouFind": [
+            "The historic centre of Allariz (Wikipedia)",
+            "The bank of the Arnoia (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The bank can flood in winter",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a town to come back to.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:pena-corneira",
+      "tagline": "Piedras sobre el Ribeiro.",
+      "municipality": "Leiro",
+      "zoneName": "Ourense",
+      "image": "pack:es-ga/photos/pena-corneira-1.jpg",
+      "whyGo": "Un monte de granito sobre las tierras del Ribeiro, en Leiro (OpenStreetMap).",
+      "best": "La roca de la cima.",
+      "whatYouFind": [
+        "La Pena Corneira (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Bebe antes de subir: no hay agua arriba",
+        "Unas 4 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la vista del Ribeiro.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/pena-corneira-1.jpg",
+          "author": "Elisardojm",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pena_Corneira,_Carballeda_de_Avia_26.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/pena-corneira-2.jpg",
+          "author": "w:gl:user:Alma",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pena_Corneira.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Stones above the Ribeiro.",
+          "zoneName": "Ourense",
+          "whyGo": "A granite hill above the lands of the Ribeiro, in Leiro (OpenStreetMap).",
+          "best": "The rock at the summit.",
+          "whatYouFind": [
+            "The Pena Corneira (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Drink before climbing: there is no water at the top",
+            "About 4 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the view of the Ribeiro.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:illas-cies",
+      "tagline": "Una isla, una playa y un faro.",
+      "municipality": "Vigo",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/illas-cies-1.jpg",
+      "whyGo": "Las Cíes son tres islas en la ría de Vigo (Wikipedia). La ruta sube al faro en zigzag (OpenStreetMap).",
+      "best": "La última curva antes del faro.",
+      "whatYouFind": [
+        "El faro de Cíes (OpenStreetMap)",
+        "El arenal que une dos islas (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Se llega solo en barco y con plaza limitada",
+        "En temporada alta pide la autorización de la Xunta antes de comprar el billete",
+        "Unas 2 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la subida más deseada de Galicia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/illas-cies-1.jpg",
+          "author": "Iria González Sierra",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illa_do_Faro.002_-_Illas_C%C3%ADes.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/illas-cies-2.jpg",
+          "author": "Fernando Losada Rodríguez",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illa_do_Faro.001_-_Illas_C%C3%ADes.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An island, a beach and a lighthouse.",
+          "zoneName": "Pontevedra",
+          "whyGo": "The Cíes are three islands in the Vigo estuary (Wikipedia). The route zigzags up to the lighthouse (OpenStreetMap).",
+          "best": "The last bend before the lighthouse.",
+          "whatYouFind": [
+            "The Cíes lighthouse (OpenStreetMap)",
+            "The sandbar joining two islands (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "You can only get there by boat and places are limited",
+            "In high season get the Xunta permit before buying the boat ticket",
+            "About 2 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the most longed-for climb in Galicia.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:illa-de-ons",
+      "tagline": "La isla habitada.",
+      "municipality": "Bueu",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/illa-de-ons-1.jpg",
+      "whyGo": "Ons está a la entrada de la ría de Pontevedra y pertenece a Bueu (Wikipedia). El camino da la vuelta pasando por la zona del faro (OpenStreetMap).",
+      "best": "El lado del mar abierto.",
+      "whatYouFind": [
+        "El faro de Ons (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se llega solo en barco",
+        "En temporada alta pide la autorización de la Xunta antes de comprar el billete",
+        "Comprueba la hora del último regreso",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una isla con vida.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/illa-de-ons-1.jpg",
+          "author": "Joseolgon",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illa_de_Ons_(16).jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/illa-de-ons-2.jpg",
+          "author": "Joseolgon",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illa_de_Ons_(6).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The inhabited island.",
+          "zoneName": "Pontevedra",
+          "whyGo": "Ons lies at the entrance to the Pontevedra estuary and belongs to Bueu (Wikipedia). The path goes around it, passing the lighthouse area (OpenStreetMap).",
+          "best": "The open-sea side.",
+          "whatYouFind": [
+            "The Ons lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You can only get there by boat",
+            "In high season get the Xunta permit before buying the boat ticket",
+            "Check the time of the last return",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an island with life.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:ruta-da-pedra-e-da-auga",
+      "tagline": "Molinos hasta el monasterio.",
+      "municipality": "Ribadumia",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/ruta-da-pedra-e-da-auga-1.jpg",
+      "whyGo": "La Ruta da Pedra e da Auga sube junto al río Armenteira (OpenStreetMap) hasta el monasterio de Armenteira, antigua abadía cisterciense (Wikipedia).",
+      "best": "Los molinos seguidos junto al agua.",
+      "whatYouFind": [
+        "Los molinos del río (OpenStreetMap)",
+        "El monasterio de Armenteira (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Las piedras resbalan con humedad",
+        "Los fines de semana hay mucha gente",
+        "Unas 3 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por llevar el agua de la mano hasta el final.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/ruta-da-pedra-e-da-auga-1.jpg",
+          "author": "José Antonio Gil Martínez from Vigo, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruta_da_Pedra_e_da_Auga_(6685423127).jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/ruta-da-pedra-e-da-auga-2.jpg",
+          "author": "José Antonio Gil Martínez from Vigo, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruta_da_Pedra_e_da_Auga_(6685425921).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Mills all the way to the monastery.",
+          "zoneName": "Pontevedra",
+          "whyGo": "The Ruta da Pedra e da Auga climbs beside the Armenteira river (OpenStreetMap) to the Armenteira monastery, a former Cistercian abbey (Wikipedia).",
+          "best": "The mills one after another by the water.",
+          "whatYouFind": [
+            "The river mills (OpenStreetMap)",
+            "The Armenteira monastery (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The stones are slippery when damp",
+            "At weekends there are a lot of people",
+            "About 3 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having the water at your side right to the end.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:cabo-home",
+      "tagline": "Enfrente de las Cíes.",
+      "municipality": "Cangas",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/cabo-home-1.jpg",
+      "whyGo": "Una punta de roca en la península de O Morrazo, con faros y las islas Cíes delante (OpenStreetMap).",
+      "best": "Las Cíes al otro lado del agua.",
+      "whatYouFind": [
+        "El cabo Home y su faro (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Zona expuesta al viento",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la mejor vista de las Cíes desde tierra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/cabo-home-1.jpg",
+          "author": "Txo (discusión) Mi discusión en castellano 21:15, 5 September 2007 (UTC)",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cangas_do_Morrazo_cabo_Home.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/cabo-home-2.jpg",
+          "author": "Furafolhas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_Cabo_Home,_O_Hio,_Cangas.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Opposite the Cíes.",
+          "zoneName": "Pontevedra",
+          "whyGo": "A rocky point on the O Morrazo peninsula, with lighthouses and the Cíes islands in front (OpenStreetMap).",
+          "best": "The Cíes across the water.",
+          "whatYouFind": [
+            "Cabo Home and its lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A wind-exposed area",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the best view of the Cíes from land.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:monte-santa-trega",
+      "tagline": "Un castro sobre el Miño.",
+      "municipality": "A Guarda",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/monte-santa-trega-1.jpg",
+      "whyGo": "El monte de Santa Trega, de 341 metros, domina la desembocadura del Miño (Wikipedia). La subida pasa por el castro (OpenStreetMap).",
+      "best": "El Miño llegando al mar.",
+      "whatYouFind": [
+        "El castro de Santa Trega (OpenStreetMap)",
+        "La desembocadura del Miño (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Subida corta pero empinada",
+        "El acceso al castro puede tener horario",
+        "Unas 1 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la historia y por la vista.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/monte-santa-trega-1.jpg",
+          "author": "Quahadi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castro_de_Santa_Trega_125608.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/monte-santa-trega-2.jpg",
+          "author": "Marcos Boente",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_de_Santa_Trega_dende_Portugal.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A hill fort above the Miño.",
+          "zoneName": "Pontevedra",
+          "whyGo": "Monte Santa Trega, 341 metres, overlooks the mouth of the Miño (Wikipedia). The climb passes the hill fort (OpenStreetMap).",
+          "best": "The Miño reaching the sea.",
+          "whatYouFind": [
+            "The Santa Trega hill fort (OpenStreetMap)",
+            "The mouth of the Miño (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "A short but steep climb",
+            "Access to the hill fort may have opening hours",
+            "About 1 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the history and for the view.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:parque-do-rio-barosa",
+      "tagline": "Molinos y agua que baja.",
+      "municipality": "Barro",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/parque-do-rio-barosa-1.jpg",
+      "whyGo": "El río Barosa cae por la roca entre antiguos molinos, en Barro (OpenStreetMap).",
+      "best": "El pie de la cascada.",
+      "whatYouFind": [
+        "Los molinos del Barosa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La roca mojada resbala mucho",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y perfecta para una tarde.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/parque-do-rio-barosa-1.jpg",
+          "author": "Bene Riobó",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mu%C3%AD%C3%B1os_R%C3%ADo_Barosa.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/parque-do-rio-barosa-2.jpg",
+          "author": "Iomon",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mui%C3%B1os_e_fervenza_do_rio_barosa_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Mills and falling water.",
+          "zoneName": "Pontevedra",
+          "whyGo": "The Barosa river tumbles over the rock among old mills, in Barro (OpenStreetMap).",
+          "best": "The foot of the waterfall.",
+          "whatYouFind": [
+            "The Barosa mills (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Wet rock is very slippery",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and perfect for an afternoon.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:fervenza-do-toxa",
+      "tagline": "La caída más alta de Galicia.",
+      "municipality": "Silleda",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/fervenza-do-toxa-1.jpg",
+      "whyGo": "Las cascadas del Toxa, en Silleda, son las más altas de Galicia en caída libre (Wikipedia).",
+      "best": "El mirador frente a la cascada.",
+      "whatYouFind": [
+        "La fervenza do Toxa (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "En verano puede llevar poca agua",
+        "El tramo final resbala",
+        "Unos 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su salto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/fervenza-do-toxa-1.jpg",
+          "author": "Original uploader was P. Lameiro at gl.wikipedia",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fervenzas_do_Toxa_Silleda.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/fervenza-do-toxa-2.jpg",
+          "author": "José Antonio Gil Martínez from Vigo, Spain",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fervenza_do_Toxa_(2396539564).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The highest fall in Galicia.",
+          "zoneName": "Pontevedra",
+          "whyGo": "The Toxa waterfalls, in Silleda, are the highest free-falling waterfalls in Galicia (Wikipedia).",
+          "best": "The viewpoint facing the waterfall.",
+          "whatYouFind": [
+            "The Fervenza do Toxa (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "In summer it may carry little water",
+            "The final stretch is slippery",
+            "About 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its drop.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:monte-aloia",
+      "tagline": "De sierra a sierra.",
+      "municipality": "Tui",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/monte-aloia-1.jpg",
+      "whyGo": "El monte Aloia es una cumbre de la sierra del Galiñeiro, en Tui (Wikipedia). La ruta une las dos cimas andando por la sierra (OpenStreetMap).",
+      "best": "Las vistas del valle del Miño.",
+      "whatYouFind": [
+        "El monte Galiñeiro (OpenStreetMap)",
+        "El monte Aloia (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Es lineal: organiza la vuelta antes de salir",
+        "Unas 2 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por recorrer la sierra entera.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/monte-aloia-1.jpg",
+          "author": "Albert galiza",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vistas_Aloia_2.JPG"
+        },
+        {
+          "asset": "pack:es-ga/photos/monte-aloia-2.jpg",
+          "author": "Lucas Martínez F",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Refugio_Monte_Aloia.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From range to range.",
+          "zoneName": "Pontevedra",
+          "whyGo": "Monte Aloia is a summit of the Serra do Galiñeiro, in Tui (Wikipedia). The route links the two summits walking along the range (OpenStreetMap).",
+          "best": "The views of the Miño valley.",
+          "whatYouFind": [
+            "Monte Galiñeiro (OpenStreetMap)",
+            "Monte Aloia (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "It is linear: plan your return before setting off",
+            "About 2 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for walking the whole range.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-ga:carreiron",
+      "tagline": "Una isla dentro de una ría.",
+      "municipality": "A Illa de Arousa",
+      "zoneName": "Pontevedra",
+      "image": "pack:es-ga/photos/carreiron-1.jpg",
+      "whyGo": "A Illa de Arousa está en el interior de la ría de Arousa (Wikipedia). O Carreirón ocupa su punta sur y se recorre en círculo (OpenStreetMap).",
+      "best": "Las playas pequeñas a cada paso.",
+      "whatYouFind": [
+        "Las playas y pinares de O Carreirón (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Casi no hay agua potable en el recorrido",
+        "Unos 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un paseo fácil junto al mar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-ga/photos/carreiron-1.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_A_costa_no_Carreir%C3%B3n._Illa_de_Arousa._Galiza-5.jpg"
+        },
+        {
+          "asset": "pack:es-ga/photos/carreiron-2.jpg",
+          "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_A_costa_no_Carreir%C3%B3n._Illa_de_Arousa._Galiza-4.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An island inside an estuary.",
+          "zoneName": "Pontevedra",
+          "whyGo": "A Illa de Arousa lies inside the Arousa estuary (Wikipedia). O Carreirón takes up its southern tip and is walked in a loop (OpenStreetMap).",
+          "best": "The little beaches at every step.",
+          "whatYouFind": [
+            "The beaches and pine woods of O Carreirón (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is almost no drinking water on the route",
+            "About 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an easy walk by the sea.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-ga:descubre",
+      "name": "Descubre Galicia",
+      "tagline": "Cabos, fragas y cañones de río",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-GA"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-ga:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-ga:primera"
+        },
+        {
+          "id": "ms:es-ga:todas",
+          "threshold": 25,
+          "title": "Galicia, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-ga:todas",
+          "rewardPayload": {
+            "emblem": "ga-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover Galicia",
+          "tagline": "Capes, fragas and river canyons",
+          "milestones": {
+            "ms:es-ga:primera": "First stamp",
+            "ms:es-ga:todas": "Galicia, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:zonas",
+      "name": "Las zonas de Galicia",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-GA"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 4,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of Galicia",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:costa",
+      "name": "Costa de Galicia",
+      "tagline": "De Ribadeo a A Guarda",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 8,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The coast of Galicia",
+          "tagline": "From Ribadeo to A Guarda",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:bosques",
+      "name": "Fragas y devesas",
+      "tagline": "El bosque atlántico gallego",
+      "icon": "🌲",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "forest"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Fragas and devesas",
+          "tagline": "The Galician Atlantic forest",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:agua",
+      "name": "Fervenzas y ríos",
+      "tagline": "Cascadas, molinos y cañones",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "waterfall"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 3,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Waterfalls and rivers",
+          "tagline": "Waterfalls, mills and canyons",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:piedra",
+      "name": "Piedra y memoria",
+      "tagline": "Murallas, monasterios y faros",
+      "icon": "🏛",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Stone and memory",
+          "tagline": "Walls, monasteries and lighthouses",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-ga:cumbres",
+      "name": "Montes de Galicia",
+      "tagline": "Del Pindo a Pena Trevinca",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-GA",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 5,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Mountains of Galicia",
+          "tagline": "From the Pindo to Pena Trevinca",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}

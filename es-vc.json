@@ -1,0 +1,4747 @@
+{
+  "contentVersion": 9,
+  "levels": [
+    {
+      "id": "country",
+      "depth": 0,
+      "labelKey": "País",
+      "labelPluralKey": "países",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Country",
+          "labelPluralKey": "countries"
+        }
+      }
+    },
+    {
+      "id": "region",
+      "depth": 1,
+      "labelKey": "Comunidad",
+      "labelPluralKey": "comunidades",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Region",
+          "labelPluralKey": "regions"
+        }
+      }
+    },
+    {
+      "id": "zone",
+      "depth": 2,
+      "labelKey": "Zona",
+      "labelPluralKey": "zonas",
+      "hasPassport": true,
+      "countsAsDiscovery": true,
+      "translations": {
+        "en": {
+          "labelKey": "Zone",
+          "labelPluralKey": "zones"
+        }
+      }
+    }
+  ],
+  "territories": [
+    {
+      "id": "ES",
+      "parentId": null,
+      "level": "country",
+      "name": "España",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-VC",
+      "parentId": "ES",
+      "level": "region",
+      "name": "Comunitat Valenciana",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-VC-castellon",
+      "parentId": "ES-VC",
+      "level": "zone",
+      "name": "Castellón",
+      "shortName": null,
+      "sortOrder": 0,
+      "published": true
+    },
+    {
+      "id": "ES-VC-valencia",
+      "parentId": "ES-VC",
+      "level": "zone",
+      "name": "Valencia",
+      "shortName": null,
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "id": "ES-VC-alicante",
+      "parentId": "ES-VC",
+      "level": "zone",
+      "name": "Alicante",
+      "shortName": null,
+      "sortOrder": 2,
+      "published": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "route:es-vc:penyagolosa",
+      "slug": "penyagolosa",
+      "name": "Cim del Penyagolosa",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8061,
+        "elevationGainMeters": 548,
+        "elevationLossMeters": 548,
+        "durationMinutes": 200,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 60
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 380
+          },
+          {
+            "kind": "altitude",
+            "value": 1807
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.222758,
+          "lon": -0.349658,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.22276,
+        "lon": -0.34974,
+        "source": "OpenStreetMap n276913145 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:pico-espadan",
+      "slug": "pico-espadan",
+      "name": "Pico Espadán",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 8339,
+        "elevationGainMeters": 689,
+        "elevationLossMeters": 686,
+        "durationMinutes": 235,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.901102,
+          "lon": -0.376326,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.9011,
+        "lon": -0.37633,
+        "source": "OpenStreetMap n1243272039 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:desert-de-les-palmes",
+      "slug": "desert-de-les-palmes",
+      "name": "El Bartolo, en el Desert de les Palmes",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4612,
+        "elevationGainMeters": 306,
+        "elevationLossMeters": 306,
+        "durationMinutes": 105,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.085548,
+          "lon": 0.030721,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.08551,
+        "lon": 0.0311,
+        "source": "OpenStreetMap n262949964 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:salt-de-robert",
+      "slug": "salt-de-robert",
+      "name": "Salt de Robert, desde Fredes",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 4079,
+        "elevationGainMeters": 329,
+        "elevationLossMeters": 330,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "waterfall",
+        "nature",
+        "forest",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.708761,
+          "lon": 0.187483,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.70874,
+        "lon": 0.18746,
+        "source": "OpenStreetMap n3816862838 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:serra-d-irta",
+      "slug": "serra-d-irta",
+      "name": "Serra d'Irta",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13005,
+        "elevationGainMeters": 178,
+        "elevationLossMeters": 177,
+        "durationMinutes": 185,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 280
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.322011,
+          "lon": 0.363077,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.32198,
+        "lon": 0.36309,
+        "source": "OpenStreetMap n778158404 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:morella-y-sus-murallas",
+      "slug": "morella-y-sus-murallas",
+      "name": "Morella y sus murallas",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2331,
+        "elevationGainMeters": 126,
+        "elevationLossMeters": 124,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "history",
+        "village",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 930
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.620714,
+          "lon": -0.101666,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.62013,
+        "lon": -0.10214,
+        "source": "OpenStreetMap n2095539557 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:fuente-de-los-banos",
+      "slug": "fuente-de-los-banos",
+      "name": "Fuente de los Baños",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3675,
+        "elevationGainMeters": 27,
+        "elevationLossMeters": 30,
+        "durationMinutes": 50,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "nature",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.074108,
+          "lon": -0.533849,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.07412,
+        "lon": -0.53394,
+        "source": "OpenStreetMap n1594971559 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:barranc-dels-horts",
+      "slug": "barranc-dels-horts",
+      "name": "Barranc dels Horts",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6514,
+        "elevationGainMeters": 267,
+        "elevationLossMeters": 267,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "forest",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.40604,
+          "lon": -0.085539,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.40602,
+        "lon": -0.08521,
+        "source": "OpenStreetMap w1419685747 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:salto-de-la-novia",
+      "slug": "salto-de-la-novia",
+      "name": "Salto de la Novia",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2014,
+        "elevationGainMeters": 40,
+        "elevationLossMeters": 44,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "waterfall",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 100
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.874222,
+          "lon": -0.500207,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.87389,
+        "lon": -0.50011,
+        "source": "OpenStreetMap n356645575 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:vilafames",
+      "slug": "vilafames",
+      "name": "Vilafamés",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1098,
+        "elevationGainMeters": 70,
+        "elevationLossMeters": 66,
+        "durationMinutes": 25,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-castellon"
+      ],
+      "primaryTerritoryId": "ES-VC-castellon",
+      "tags": [
+        "village",
+        "history",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 490
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.112193,
+          "lon": -0.055271,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.11222,
+        "lon": -0.05517,
+        "source": "OpenStreetMap n1126107177 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:puentes-de-chulilla",
+      "slug": "puentes-de-chulilla",
+      "name": "Puentes colgantes de Chulilla",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6001,
+        "elevationGainMeters": 173,
+        "elevationLossMeters": 173,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 220
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 20595088 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.663793,
+          "lon": -0.909598,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.66379,
+        "lon": -0.9096,
+        "source": "OpenStreetMap r20595088 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:devesa-de-l-albufera",
+      "slug": "devesa-de-l-albufera",
+      "name": "La Devesa de l'Albufera",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 9121,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "nature",
+        "coast",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.349287,
+          "lon": -0.323475,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.34922,
+        "lon": -0.3236,
+        "source": "OpenStreetMap n2327421284 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:el-garbi",
+      "slug": "el-garbi",
+      "name": "El Garbí",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6148,
+        "elevationGainMeters": 399,
+        "elevationLossMeters": 394,
+        "durationMinutes": 145,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "viewpoint",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 13526080 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.696229,
+          "lon": -0.37186,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.69629,
+        "lon": -0.36997,
+        "source": "OpenStreetMap n1243384273 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:la-murta",
+      "slug": "la-murta",
+      "name": "La Murta",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2187,
+        "elevationGainMeters": 45,
+        "elevationLossMeters": 41,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "forest",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 10206459 · altitud MDT25 del IGN · ida y vuelta hasta el lugar · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.128562,
+          "lon": -0.36138,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.12888,
+        "lon": -0.36106,
+        "source": "OpenStreetMap w185482997 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:monduver",
+      "slug": "monduver",
+      "name": "Mondúver",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7013,
+        "elevationGainMeters": 454,
+        "elevationLossMeters": 450,
+        "durationMinutes": 160,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.009169,
+          "lon": -0.266546,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.00909,
+        "lon": -0.26658,
+        "source": "OpenStreetMap n1260549404 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:covetes-dels-moros",
+      "slug": "covetes-dels-moros",
+      "name": "Covetes dels Moros",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1499,
+        "elevationGainMeters": 101,
+        "elevationLossMeters": 102,
+        "durationMinutes": 40,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "history",
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.770588,
+          "lon": -0.606723,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.77051,
+        "lon": -0.60686,
+        "source": "OpenStreetMap n4037791522 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:pou-clar",
+      "slug": "pou-clar",
+      "name": "Pou Clar",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 6748,
+        "elevationGainMeters": 93,
+        "elevationLossMeters": 94,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "nature",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.799025,
+          "lon": -0.612113,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.79909,
+        "lon": -0.61223,
+        "source": "OpenStreetMap w909363366 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:hoces-del-cabriel",
+      "slug": "hoces-del-cabriel",
+      "name": "Hoces del Cabriel",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8076,
+        "elevationGainMeters": 173,
+        "elevationLossMeters": 173,
+        "durationMinutes": 120,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "nature",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.479447,
+          "lon": -1.50069,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.47932,
+        "lon": -1.5009,
+        "source": "OpenStreetMap n5167042583 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:pico-caroche",
+      "slug": "pico-caroche",
+      "name": "Pico Caroche",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2463,
+        "elevationGainMeters": 105,
+        "elevationLossMeters": 106,
+        "durationMinutes": 45,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "pending",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 39.089541,
+          "lon": -0.913743,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 39.08963,
+        "lon": -0.91417,
+        "source": "OpenStreetMap n11970156115 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:cerro-calderon",
+      "slug": "cerro-calderon",
+      "name": "Cerro Calderón, o Alto de las Barracas",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 16792,
+        "elevationGainMeters": 838,
+        "elevationLossMeters": 842,
+        "durationMinutes": 335,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "forest"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "altitude",
+            "value": 1835
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 40.077345,
+          "lon": -1.090677,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 40.07735,
+        "lon": -1.09068,
+        "source": "OpenStreetMap n3056896514 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:castillo-de-xativa",
+      "slug": "castillo-de-xativa",
+      "name": "Castillo de Xàtiva",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 3400,
+        "elevationGainMeters": 216,
+        "elevationLossMeters": 213,
+        "durationMinutes": 80,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-valencia"
+      ],
+      "primaryTerritoryId": "ES-VC-valencia",
+      "tags": [
+        "history",
+        "viewpoint",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 240
+          },
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.982846,
+          "lon": -0.517613,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.98257,
+        "lon": -0.5207,
+        "source": "OpenStreetMap n11329758268 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:penon-de-ifach",
+      "slug": "penon-de-ifach",
+      "name": "Peñón de Ifach",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 5596,
+        "elevationGainMeters": 320,
+        "elevationLossMeters": 316,
+        "durationMinutes": 130,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "coast",
+        "viewpoint",
+        "mountain",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 110
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 1940
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.633728,
+          "lon": 0.078362,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.63496,
+        "lon": 0.07446,
+        "source": "OpenStreetMap n409151051 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:puig-campana",
+      "slug": "puig-campana",
+      "name": "Puig Campana",
+      "routeType": "outAndBack",
+      "difficulty": "demanding",
+      "metrics": {
+        "distanceMeters": 7389,
+        "elevationGainMeters": 1061,
+        "elevationLossMeters": 1060,
+        "durationMinutes": 330,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "rough",
+            "value": 5370
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.597111,
+          "lon": -0.192799,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.59722,
+        "lon": -0.19307,
+        "source": "OpenStreetMap n1249813860 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:cova-tallada",
+      "slug": "cova-tallada",
+      "name": "Cova Tallada",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1294,
+        "elevationGainMeters": 33,
+        "elevationLossMeters": 33,
+        "durationMinutes": 25,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "coast",
+        "nature",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 80
+          },
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.817632,
+          "lon": 0.167,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.81764,
+        "lon": 0.16702,
+        "source": "OpenStreetMap n1242136903 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:el-montgo",
+      "slug": "el-montgo",
+      "name": "El Montgó",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 7628,
+        "elevationGainMeters": 528,
+        "elevationLossMeters": 528,
+        "durationMinutes": 195,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.803207,
+          "lon": 0.129387,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.80322,
+        "lon": 0.12938,
+        "source": "OpenStreetMap n8048465068 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:serra-de-bernia",
+      "slug": "serra-de-bernia",
+      "name": "Serra de Bèrnia",
+      "routeType": "circular",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8737,
+        "elevationGainMeters": 345,
+        "elevationLossMeters": 348,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "history",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "rough",
+            "value": 120
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 7069172 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · acceso de ida y vuelta al bucle · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.655364,
+          "lon": -0.032173,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.6611,
+        "lon": -0.06221,
+        "source": "OpenStreetMap w243696493 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:faro-de-l-albir",
+      "slug": "faro-de-l-albir",
+      "name": "Faro de l'Albir",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 5483,
+        "elevationGainMeters": 134,
+        "elevationLossMeters": 131,
+        "durationMinutes": 85,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "coast",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "cliff"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.563216,
+          "lon": -0.050041,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.56334,
+        "lon": -0.0497,
+        "source": "OpenStreetMap n2928416604 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:barranc-de-l-infern",
+      "slug": "barranc-de-l-infern",
+      "name": "Barranc de l'Infern",
+      "routeType": "circular",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 13731,
+        "elevationGainMeters": 773,
+        "elevationLossMeters": 775,
+        "durationMinutes": 290,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "nature",
+        "hiking",
+        "waterfall"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 280
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 16142150 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.789457,
+          "lon": -0.138562,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.7786,
+        "lon": -0.11489,
+        "source": "OpenStreetMap n3121655785 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:font-roja",
+      "slug": "font-roja",
+      "name": "Font Roja: el Menejador",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 3483,
+        "elevationGainMeters": 290,
+        "elevationLossMeters": 290,
+        "durationMinutes": 95,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "forest",
+        "mountain",
+        "viewpoint"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.658492,
+          "lon": -0.538478,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.65869,
+        "lon": -0.53775,
+        "source": "OpenStreetMap n948644997 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:montcabrer",
+      "slug": "montcabrer",
+      "name": "Montcabrer, en la Mariola",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 9352,
+        "elevationGainMeters": 831,
+        "elevationLossMeters": 830,
+        "durationMinutes": 280,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "ford"
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.757767,
+          "lon": -0.487889,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.75785,
+        "lon": -0.48784,
+        "source": "OpenStreetMap n1836094628 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:serra-d-aitana",
+      "slug": "serra-d-aitana",
+      "name": "Serra d'Aitana",
+      "routeType": "outAndBack",
+      "difficulty": "hard",
+      "metrics": {
+        "distanceMeters": 6778,
+        "elevationGainMeters": 523,
+        "elevationLossMeters": 519,
+        "durationMinutes": 190,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "mountain",
+        "viewpoint",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "rough",
+            "value": 4460
+          },
+          {
+            "kind": "altitude",
+            "value": 1547
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.649767,
+          "lon": -0.265973,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.64956,
+        "lon": -0.26613,
+        "source": "OpenStreetMap n948643721 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:cala-moraig",
+      "slug": "cala-moraig",
+      "name": "Cala Moraig por la Viuda",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 8115,
+        "elevationGainMeters": 361,
+        "elevationLossMeters": 362,
+        "durationMinutes": 165,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "coast",
+        "nature",
+        "hiking"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [
+          {
+            "kind": "steps",
+            "value": 50
+          },
+          {
+            "kind": "cliff"
+          },
+          {
+            "kind": "ford"
+          },
+          {
+            "kind": "road",
+            "value": 320
+          }
+        ],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, relación 4201721 · altitud MDT05 del IGN con mediana de 100 m (senda en pared) · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT05 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.712272,
+          "lon": 0.167309,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.70922,
+        "lon": 0.1662,
+        "source": "OpenStreetMap r4201721 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:illa-de-tabarca",
+      "slug": "illa-de-tabarca",
+      "name": "Isla de Tabarca",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 2065,
+        "elevationGainMeters": 6,
+        "elevationLossMeters": 7,
+        "durationMinutes": 30,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "coast",
+        "history",
+        "village"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.164335,
+          "lon": -0.471062,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.16409,
+        "lon": -0.47114,
+        "source": "OpenStreetMap w43376799 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:salines-de-santa-pola",
+      "slug": "salines-de-santa-pola",
+      "name": "Salinas de Santa Pola",
+      "routeType": "outAndBack",
+      "difficulty": "moderate",
+      "metrics": {
+        "distanceMeters": 7427,
+        "elevationGainMeters": 0,
+        "elevationLossMeters": 0,
+        "durationMinutes": 110,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "nature",
+        "coast"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.157103,
+          "lon": -0.627619,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.1571,
+        "lon": -0.62762,
+        "source": "OpenStreetMap n10544382496 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    },
+    {
+      "id": "route:es-vc:palmeral-de-elche",
+      "slug": "palmeral-de-elche",
+      "name": "El Palmeral de Elche",
+      "routeType": "outAndBack",
+      "difficulty": "easy",
+      "metrics": {
+        "distanceMeters": 1573,
+        "elevationGainMeters": 5,
+        "elevationLossMeters": 5,
+        "durationMinutes": 20,
+        "effortIndex": 0
+      },
+      "territoryIds": [
+        "ES",
+        "ES-VC",
+        "ES-VC-alicante"
+      ],
+      "primaryTerritoryId": "ES-VC-alicante",
+      "tags": [
+        "history",
+        "village",
+        "nature"
+      ],
+      "suitability": {
+        "dogFriendly": null,
+        "familyFriendly": null,
+        "strollerFriendly": null,
+        "publicTransportAccessible": null
+      },
+      "safety": {
+        "hazards": [],
+        "source": "OpenStreetMap (ODbL) y MDT25 del IGN (CC BY 4.0), medido el 2026-12-14"
+      },
+      "verification": {
+        "identity": "verified",
+        "taxonomy": "verified",
+        "geometry": "verified",
+        "metrics": "verified",
+        "safety": "verified",
+        "media": "verified",
+        "fieldCheck": "pending",
+        "lastFieldCheck": null,
+        "source": "track: OpenStreetMap, red de caminos y enlaces por carretera · altitud MDT25 del IGN · ida y vuelta por el mismo camino · horario MIDE (Montaña Segura) sin paradas (ODbL 1.0 (© colaboradores de OpenStreetMap) · MDT25 CC BY 4.0 scne.es); distancia calculada del track; desnivel: hoja de curacion; duracion: hoja de curacion"
+      },
+      "variants": [],
+      "stampSpots": [
+        {
+          "lat": 38.264034,
+          "lon": -0.691454,
+          "radiusMeters": 120,
+          "required": true,
+          "label": null
+        }
+      ],
+      "place": {
+        "lat": 38.26446,
+        "lon": -0.691,
+        "source": "OpenStreetMap w28520751 (ODbL)"
+      },
+      "editorialScore": 0.8,
+      "published": true,
+      "retired": false
+    }
+  ],
+  "editorials": [
+    {
+      "routeId": "route:es-vc:penyagolosa",
+      "tagline": "El gigante de piedra.",
+      "municipality": "Vistabella del Maestrat",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/penyagolosa-1.jpg",
+      "whyGo": "El Penyagolosa es el pico más alto de la provincia de Castellón, con 1.813 metros (Wikipedia). Se sube desde el santuario de Sant Joan (OpenStreetMap).",
+      "best": "La pared sur, cortada a pico bajo los pies.",
+      "whatYouFind": [
+        "La cumbre del Penyagolosa (Wikipedia)",
+        "El santuario de Sant Joan (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Cuidado con el borde de la cima",
+        "En invierno puede haber nieve",
+        "Unas 3 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cumbre que todo valenciano tiene pendiente.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/penyagolosa-1.jpg",
+          "author": "Juan Emilio Prades Bel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Pe%C3%B1agolosa_de_1813_metros_de_altura_s.n.m.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/penyagolosa-2.jpg",
+          "author": "No machine-readable author provided. Wakamai assumed (based on copyright claims).",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penyagolosa_pic1.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The stone giant.",
+          "zoneName": "Castellón",
+          "whyGo": "Penyagolosa is the highest peak in the province of Castellón, at 1,813 metres (Wikipedia). The climb starts at the Sant Joan sanctuary (OpenStreetMap).",
+          "best": "The south face, sheer beneath your feet.",
+          "whatYouFind": [
+            "The summit of Penyagolosa (Wikipedia)",
+            "The Sant Joan sanctuary (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Take care at the edge of the summit",
+            "In winter there may be snow",
+            "About 3 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the summit every Valencian has on their list.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:pico-espadan",
+      "tagline": "Alcornoques hasta la cima.",
+      "municipality": "Aín",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/pico-espadan-1.jpg",
+      "whyGo": "La sierra de Espadán es un parque natural de 31.180 hectáreas (Wikipedia). El camino sube desde Aín hasta el pico que le da nombre (OpenStreetMap).",
+      "best": "El mar a un lado y la sierra al otro.",
+      "whatYouFind": [
+        "El pico Espadán (OpenStreetMap)",
+        "El bosque de la sierra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida final es empinada",
+        "Poca sombra cerca de la cima",
+        "Unas 3 h 55 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por unir bosque y vistas.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/pico-espadan-1.jpg",
+          "author": "Cel i Terra",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desde_la_cima_del_Pico_Espad%C3%A1n_(1099m).jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/pico-espadan-2.jpg",
+          "author": "Cel i Terra",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desde_la_cima_del_Pico_Espad%C3%A1n_hacia_el_Este_(1099m).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Cork oaks up to the summit.",
+          "zoneName": "Castellón",
+          "whyGo": "The Sierra de Espadán is a natural park of 31,180 hectares (Wikipedia). The path climbs from Aín to the peak that gives it its name (OpenStreetMap).",
+          "best": "The sea on one side and the mountains on the other.",
+          "whatYouFind": [
+            "Pico Espadán (OpenStreetMap)",
+            "The forest of the range (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The final climb is steep",
+            "Little shade near the summit",
+            "About 3 h 55 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for combining forest and views.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:desert-de-les-palmes",
+      "tagline": "Un desierto sin arena.",
+      "municipality": "Benicàssim",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/desert-de-les-palmes-1.jpg",
+      "whyGo": "El Desert de les Palmes es un espacio protegido de 3.293 hectáreas (Wikipedia). La ruta sube al Bartolo (OpenStreetMap).",
+      "best": "La costa de Benicàssim desde arriba.",
+      "whatYouFind": [
+        "La cima del Bartolo (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra en la parte alta",
+        "Evítala en las horas de calor",
+        "Unas 1 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener el mar tan cerca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/desert-de-les-palmes-1.jpg",
+          "author": "Millars",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_de_les_Palmes_01.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/desert-de-les-palmes-2.jpg",
+          "author": "Millars",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_de_les_Palmes_03.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A desert without sand.",
+          "zoneName": "Castellón",
+          "whyGo": "The Desert de les Palmes is a protected area of 3,293 hectares (Wikipedia). The route climbs El Bartolo (OpenStreetMap).",
+          "best": "The Benicàssim coast from above.",
+          "whatYouFind": [
+            "The summit of El Bartolo (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade on the upper part",
+            "Avoid it in the hot hours",
+            "About 1 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having the sea so close.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:salt-de-robert",
+      "tagline": "La cascada de la Tinença.",
+      "municipality": "La Pobla de Benifassà",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/salt-de-robert-1.jpg",
+      "whyGo": "Desde Fredes, una aldea de la Tinença de Benifassà (Wikipedia), el sendero baja hasta el Salt de Robert (OpenStreetMap).",
+      "best": "Encontrar la caída al fondo del barranco.",
+      "whatYouFind": [
+        "El Salt de Robert (OpenStreetMap)",
+        "El pueblo de Fredes (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La subida es a la vuelta",
+        "En época seca puede no llevar agua",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por estar donde no llega casi nadie.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/salt-de-robert-1.jpg",
+          "author": "Lluís Serrano",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_d%27en_Robert.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The waterfall of the Tinença.",
+          "zoneName": "Castellón",
+          "whyGo": "From Fredes, a hamlet in the Tinença de Benifassà (Wikipedia), the trail goes down to the Salt de Robert (OpenStreetMap).",
+          "best": "Finding the fall at the bottom of the ravine.",
+          "whatYouFind": [
+            "The Salt de Robert (OpenStreetMap)",
+            "The village of Fredes (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The climb is on the way back",
+            "In dry seasons it may have no water",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being where hardly anyone gets to.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:serra-d-irta",
+      "tagline": "La costa sin edificios.",
+      "municipality": "Peníscola",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/serra-d-irta-1.jpg",
+      "whyGo": "La Serra d'Irta es parque natural en tierra y también en el mar (Wikipedia). Se camina desde Peníscola hasta la Torre Abadum (OpenStreetMap).",
+      "best": "La torre sobre el acantilado.",
+      "whatYouFind": [
+        "La Torre Abadum (OpenStreetMap)",
+        "Las calas de la sierra (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "No hay agua ni sombra",
+        "Buena parte va por pista de tierra",
+        "Unas 3 h 5 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser costa de verdad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/serra-d-irta-1.jpg",
+          "author": "Donarreiskoffer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_d%27Irta_02.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/serra-d-irta-2.jpg",
+          "author": "Donarreiskoffer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_d%27Irta_03.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The coast without buildings.",
+          "zoneName": "Castellón",
+          "whyGo": "The Serra d'Irta is a natural park on land and at sea (Wikipedia). You walk from Peníscola to the Torre Abadum (OpenStreetMap).",
+          "best": "The tower above the cliff.",
+          "whatYouFind": [
+            "The Torre Abadum (OpenStreetMap)",
+            "The coves of the range (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is no water or shade",
+            "A good part runs on a dirt track",
+            "About 3 h 5 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being real coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:morella-y-sus-murallas",
+      "tagline": "La ciudad encerrada.",
+      "municipality": "Morella",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/morella-y-sus-murallas-1.jpg",
+      "whyGo": "Un paseo corto por Morella, del portal de las murallas a la puerta del castillo (OpenStreetMap).",
+      "best": "Ver el pueblo entero desde la muralla.",
+      "whatYouFind": [
+        "El castillo de Morella (OpenStreetMap)",
+        "Las murallas (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Mucha cuesta",
+        "La entrada al castillo es aparte",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su silueta.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/morella-y-sus-murallas-1.jpg",
+          "author": "Kriegerkalle",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morella_Panorama_2.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/morella-y-sus-murallas-2.jpg",
+          "author": "Enfo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muralla_de_Morella,_portal_de_la_Nevera_i_castell.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The enclosed town.",
+          "zoneName": "Castellón",
+          "whyGo": "A short walk through Morella, from the gate in the walls to the castle gate (OpenStreetMap).",
+          "best": "Seeing the whole town from the walls.",
+          "whatYouFind": [
+            "Morella castle (OpenStreetMap)",
+            "The town walls (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Lots of slopes",
+            "Entry to the castle is separate",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its silhouette.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:fuente-de-los-banos",
+      "tagline": "Agua templada todo el año.",
+      "municipality": "Montanejos",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/fuente-de-los-banos-1.jpg",
+      "whyGo": "Montanejos está en el Alto Mijares (Wikipedia). Un paseo por el río lleva a la Fuente de los Baños, una surgencia de agua termal (OpenStreetMap).",
+      "best": "Bañarse entre paredes de roca.",
+      "whatYouFind": [
+        "La Fuente de los Baños (OpenStreetMap)",
+        "El río Mijares (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En Semana Santa y verano la entrada es de pago y con aforo: cómprala antes",
+        "Lleva calzado para el agua",
+        "Unos 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un baño que se recuerda.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/fuente-de-los-banos-1.jpg",
+          "author": "Juan Emilio Prades Bel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Fuente_de_los_Ba%C3%B1os_de_Montanejos.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/fuente-de-los-banos-2.jpg",
+          "author": "Enrique Íñiguez Rodríguez (Qoan)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montanejos._Fuente_de_los_Ba%C3%B1os_3.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Warm water all year round.",
+          "zoneName": "Castellón",
+          "whyGo": "Montanejos lies in the Alto Mijares (Wikipedia). A walk along the river leads to the Fuente de los Baños, a thermal spring (OpenStreetMap).",
+          "best": "Swimming between rock walls.",
+          "whatYouFind": [
+            "The Fuente de los Baños (OpenStreetMap)",
+            "The Mijares river (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At Easter and in summer entry is paid and limited: buy it beforehand",
+            "Bring water shoes",
+            "About 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a swim you remember.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:barranc-dels-horts",
+      "tagline": "Robles de varios siglos.",
+      "municipality": "Ares del Maestrat",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/barranc-dels-horts-1.jpg",
+      "whyGo": "Un bosque protegido cerca de Ares del Maestrat, con robles muy viejos (OpenStreetMap).",
+      "best": "El tamaño de los troncos.",
+      "whatYouFind": [
+        "La microrreserva del Barranc dels Horts (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Es una finca privada: hay que pedir permiso antes de ir",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sus árboles.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/barranc-dels-horts-1.jpg",
+          "author": "JavierMunozF",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ares_del_Maestrat_-_2022.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Oaks several centuries old.",
+          "zoneName": "Castellón",
+          "whyGo": "A protected forest near Ares del Maestrat, with very old oaks (OpenStreetMap).",
+          "best": "The size of the trunks.",
+          "whatYouFind": [
+            "The Barranc dels Horts micro-reserve (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It is a private estate: you must ask permission before going",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its trees.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:salto-de-la-novia",
+      "tagline": "Treinta metros de agua.",
+      "municipality": "Navajas",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/salto-de-la-novia-1.jpg",
+      "whyGo": "El Salto de la Novia es una cascada de 30 metros en Navajas (Wikipedia). Se llega dando un paseo desde el pueblo (OpenStreetMap).",
+      "best": "Ponerse enfrente de la cascada.",
+      "whatYouFind": [
+        "La cascada del Brazal (Wikipedia)",
+        "El mirador (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En verano hay acceso de pago",
+        "Cuida el suelo mojado",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser perfecta con niños.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/salto-de-la-novia-1.jpg",
+          "author": "Enrique Íñiguez Rodríguez (Qoan)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navajas._Cascada_del_Brazal_2.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/salto-de-la-novia-2.jpg",
+          "author": "Millars",
+          "license": "CC BY-SA 3.0 es",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salto_de_la_Novia,_Navajas_03.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Thirty metres of water.",
+          "zoneName": "Castellón",
+          "whyGo": "The Salto de la Novia is a 30-metre waterfall in Navajas (Wikipedia). You get there on a stroll from the village (OpenStreetMap).",
+          "best": "Standing in front of the waterfall.",
+          "whatYouFind": [
+            "The Brazal waterfall (Wikipedia)",
+            "The viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In summer access is paid",
+            "Mind the wet ground",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being perfect with children.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:vilafames",
+      "tagline": "El pueblo de la roca roja.",
+      "municipality": "Vilafamés",
+      "zoneName": "Castellón",
+      "image": "pack:es-vc/photos/vilafames-1.jpg",
+      "whyGo": "Un paseo muy corto por Vilafamés hasta su castillo, pasando por la Roca Grossa (OpenStreetMap).",
+      "best": "La gran piedra en medio de la calle.",
+      "whatYouFind": [
+        "El castillo de Vilafamés (OpenStreetMap)",
+        "La Roca Grossa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Calles empinadas y empedradas",
+        "Unos 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un pueblo que se colecciona en una hora.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/vilafames-1.jpg",
+          "author": "Alexander Baranov from Montpellier, France",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vilafam%C3%A9s_by_Alexander_Baranov_-_IMG_8069_(15542306714).jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/vilafames-2.jpg",
+          "author": "Alexander Baranov from Montpellier, France",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vilafam%C3%A9s_by_Alexander_Baranov_-_IMG_8083_(16164652825).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The village of the red rock.",
+          "zoneName": "Castellón",
+          "whyGo": "A very short walk through Vilafamés to its castle, passing the Roca Grossa (OpenStreetMap).",
+          "best": "The great stone in the middle of the street.",
+          "whatYouFind": [
+            "Vilafamés castle (OpenStreetMap)",
+            "The Roca Grossa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Steep, cobbled streets",
+            "About 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a village you collect in an hour.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:puentes-de-chulilla",
+      "tagline": "Dos puentes sobre el Turia.",
+      "municipality": "Chulilla",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/puentes-de-chulilla-1.jpg",
+      "whyGo": "El camino recorre las hoces del Turia en Chulilla y cruza el río por sus puentes colgantes (OpenStreetMap).",
+      "best": "El primer puente, moviéndose un poco.",
+      "whatYouFind": [
+        "Los puentes colgantes (OpenStreetMap)",
+        "Las hoces del Turia (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Puede haber control de acceso y tasa: consulta en la oficina de turismo",
+        "Los puentes se cruzan por turnos",
+        "No es para quien tiene mucho vértigo",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por cruzar un cañón por el aire.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/puentes-de-chulilla-1.jpg",
+          "author": "Punteador",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chulilla_%E2%80%93_Turia_river_and_wooden_walkway_in_the_gorge.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/puentes-de-chulilla-2.jpg",
+          "author": "Punteador",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chulilla_%E2%80%93_turquoise_pool_of_the_Turia_in_the_gorge.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Two bridges over the Turia.",
+          "zoneName": "Valencia",
+          "whyGo": "The path runs through the Turia gorges at Chulilla and crosses the river on its suspension bridges (OpenStreetMap).",
+          "best": "The first bridge, swaying slightly.",
+          "whatYouFind": [
+            "The suspension bridges (OpenStreetMap)",
+            "The Turia gorges (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There may be access control and a fee: check with the tourist office",
+            "The bridges are crossed in turns",
+            "Not for anyone with strong vertigo",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for crossing a canyon through the air.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:devesa-de-l-albufera",
+      "tagline": "Entre el lago y el mar.",
+      "municipality": "València",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/devesa-de-l-albufera-1.jpg",
+      "whyGo": "La Devesa es la franja de dunas y pinos entre l'Albufera y el mar. La ruta va desde El Saler hasta el mirador de la Gola de Pujol (OpenStreetMap).",
+      "best": "El atardecer en el lago.",
+      "whatYouFind": [
+        "El mirador de la Gola de Pujol (OpenStreetMap)",
+        "Los pinares de la Devesa (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Lleva repelente de mosquitos",
+        "Es llana: apta para casi todos",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por tener naturaleza junto a la ciudad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/devesa-de-l-albufera-1.jpg",
+          "author": "Tobias Maschler (Plochingen, Germany)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ES_Valencia_Albufera.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/devesa-de-l-albufera-2.jpg",
+          "author": "Vandebimbi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marjal_en_el_Casal_d%27Esplai.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Between the lake and the sea.",
+          "zoneName": "Valencia",
+          "whyGo": "La Devesa is the strip of dunes and pines between l'Albufera and the sea. The route goes from El Saler to the Gola de Pujol viewpoint (OpenStreetMap).",
+          "best": "Sunset on the lake.",
+          "whatYouFind": [
+            "The Gola de Pujol viewpoint (OpenStreetMap)",
+            "The pine woods of La Devesa (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Bring mosquito repellent",
+            "It is flat: suitable for almost everyone",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for having nature next to the city.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:el-garbi",
+      "tagline": "El balcón de la Calderona.",
+      "municipality": "Estivella",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/el-garbi-1.jpg",
+      "whyGo": "El Garbí es una montaña y mirador al sur de la sierra Calderona, a 601 metros (Wikipedia). Se sube por la senda vieja desde Estivella (OpenStreetMap).",
+      "best": "La costa valenciana de punta a punta.",
+      "whatYouFind": [
+        "El mirador del Garbí (OpenStreetMap)",
+        "La senda vieja (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida con sol",
+        "Unas 2 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la ventana de València.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/el-garbi-1.jpg",
+          "author": "Punteador",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_Calderona_%E2%80%93_Garb%C3%AD_viewpoint,_cliffs_and_coastal_plain.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/el-garbi-2.jpg",
+          "author": "Heber",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiradorDelGarb%C3%AD.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The balcony of the Calderona.",
+          "zoneName": "Valencia",
+          "whyGo": "Garbí is a mountain and viewpoint at the south of the Sierra Calderona, at 601 metres (Wikipedia). You climb it by the old path from Estivella (OpenStreetMap).",
+          "best": "The Valencian coast from end to end.",
+          "whatYouFind": [
+            "The Garbí viewpoint (OpenStreetMap)",
+            "The old path (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A climb in the sun",
+            "About 2 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being Valencia's window.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:la-murta",
+      "tagline": "El valle de los monjes.",
+      "municipality": "Alzira",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/la-murta-1.jpg",
+      "whyGo": "En el valle de la Murta quedan los restos de un monasterio jerónimo de los siglos XIV y XV (Wikipedia). Se llega andando por la senda histórica (OpenStreetMap).",
+      "best": "La torre entre los árboles.",
+      "whatYouFind": [
+        "El monasterio de la Murta (Wikipedia)",
+        "La Torre dels Coloms (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Consulta si el monasterio abre",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser corta y tener historia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/la-murta-1.jpg",
+          "author": "Rggjpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vall_de_La_Murta_Alzira.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/la-murta-2.jpg",
+          "author": "Vicenç Salvador Torres Guerola",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1._Nevera_del_Monestir_de_la_Murta_(Pa%C3%ADs_Valenci%C3%A0).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The valley of the monks.",
+          "zoneName": "Valencia",
+          "whyGo": "In the Murta valley lie the remains of a Hieronymite monastery from the 14th and 15th centuries (Wikipedia). You walk there along the historic path (OpenStreetMap).",
+          "best": "The tower among the trees.",
+          "whatYouFind": [
+            "The Murta monastery (Wikipedia)",
+            "The Torre dels Coloms (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Check whether the monastery is open",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being short and full of history.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:monduver",
+      "tagline": "Las antenas y el mar.",
+      "municipality": "Barx",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/monduver-1.jpg",
+      "whyGo": "El Mondúver alcanza 841 metros (Wikipedia). Se sube desde la Drova (OpenStreetMap).",
+      "best": "La Safor y la costa, todo junto.",
+      "whatYouFind": [
+        "La cima del Mondúver (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La cima tiene antenas",
+        "Poca sombra",
+        "Unas 2 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su vista de la costa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/monduver-1.jpg",
+          "author": "Vicenç Salvador Torres Guerola",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0.1._El_Mond%C3%BAber_des_del_pla_de_Marxuquera_(Safor,_Pa%C3%ADs_Valenci%C3%A0).jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/monduver-2.jpg",
+          "author": "Vicenç Salvador Torres Guerola",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1._Cim_del_Mond%C3%BAver_vist_des_de_Barx_(La_Safor,_Pa%C3%ADs_Valenci%C3%A0).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The antennas and the sea.",
+          "zoneName": "Valencia",
+          "whyGo": "Mondúver reaches 841 metres (Wikipedia). The climb starts at La Drova (OpenStreetMap).",
+          "best": "La Safor and the coast, all together.",
+          "whatYouFind": [
+            "The summit of Mondúver (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "The summit has antennas",
+            "Little shade",
+            "About 2 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its view of the coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:covetes-dels-moros",
+      "tagline": "Ventanas en la pared.",
+      "municipality": "Bocairent",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/covetes-dels-moros-1.jpg",
+      "whyGo": "Las Covetes dels Moros son cuevas excavadas en un acantilado frente a Bocairent (OpenStreetMap).",
+      "best": "Pasar de una cueva a otra.",
+      "whatYouFind": [
+        "Las cuevas (OpenStreetMap)",
+        "El casco de Bocairent (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La entrada se paga",
+        "Los pasos entre cuevas son estrechos",
+        "Unos 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el misterio de quién las hizo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/covetes-dels-moros-1.jpg",
+          "author": "Orniosviajero",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Covetes_dels_Moros.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/covetes-dels-moros-2.jpg",
+          "author": "Enrique Íñiguez Rodríguez (Qoan)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocairent._Covetes_dels_moros_2.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Windows in the rock face.",
+          "zoneName": "Valencia",
+          "whyGo": "The Covetes dels Moros are caves dug into a cliff opposite Bocairent (OpenStreetMap).",
+          "best": "Moving from one cave to the next.",
+          "whatYouFind": [
+            "The caves (OpenStreetMap)",
+            "The old town of Bocairent (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "There is an entry fee",
+            "The passages between caves are narrow",
+            "About 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the mystery of who made them.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:pou-clar",
+      "tagline": "Pozas en el río Clariano.",
+      "municipality": "Ontinyent",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/pou-clar-1.jpg",
+      "whyGo": "El Pou Clar es un lugar de baño muy querido en el río Clariano, en Ontinyent (Wikipedia). Se llega andando desde la ciudad (OpenStreetMap).",
+      "best": "El agua transparente sobre la roca.",
+      "whatYouFind": [
+        "Las pozas del Pou Clar (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "La roca mojada resbala",
+        "En verano hay mucha gente",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser agua fresca a un paseo.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/pou-clar-1.jpg",
+          "author": "David Martínez Martí",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Pou_Dels_Cavalls_Ii_(20932823).jpeg"
+        },
+        {
+          "asset": "pack:es-vc/photos/pou-clar-2.jpg",
+          "author": "David Martínez Martí",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Pou_Dels_Cavalls_(20932827).jpeg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Pools in the Clariano river.",
+          "zoneName": "Valencia",
+          "whyGo": "The Pou Clar is a much-loved swimming spot on the Clariano river, in Ontinyent (Wikipedia). You walk there from the town (OpenStreetMap).",
+          "best": "The clear water over the rock.",
+          "whatYouFind": [
+            "The Pou Clar pools (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Wet rock is slippery",
+            "It gets crowded in summer",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being cool water a stroll away.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:hoces-del-cabriel",
+      "tagline": "El río que hace frontera.",
+      "municipality": "Venta del Moro",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/hoces-del-cabriel-1.jpg",
+      "whyGo": "Las Hoces del Cabriel son parque natural en la parte valenciana (Wikipedia). La ruta llega al mirador de la Hoz del Purgatorio (OpenStreetMap).",
+      "best": "El meandro desde el mirador.",
+      "whatYouFind": [
+        "El mirador de la Hoz del Purgatorio (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra ni agua en el camino",
+        "La pista de acceso es de tierra",
+        "Unas 2 h de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por uno de los ríos más limpios.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/hoces-del-cabriel-1.jpg",
+          "author": "Malopez 21",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoces_del_Cabriel,_r%C3%ADo_Cabriel_en_Cuchilleras_de_Contreras.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/hoces-del-cabriel-2.jpg",
+          "author": "Malopez 21",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoces_del_Cabriel,_pasarela_en_r%C3%ADo_Cabriel_junto_a_Casa_del_Pino.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The river that forms a border.",
+          "zoneName": "Valencia",
+          "whyGo": "The Hoces del Cabriel are a natural park on the Valencian side (Wikipedia). The route reaches the Hoz del Purgatorio viewpoint (OpenStreetMap).",
+          "best": "The meander from the viewpoint.",
+          "whatYouFind": [
+            "The Hoz del Purgatorio viewpoint (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade or water on the way",
+            "The access track is dirt",
+            "About 2 h of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for one of the cleanest rivers.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:pico-caroche",
+      "tagline": "La meseta solitaria.",
+      "municipality": "Teresa de Cofrentes",
+      "zoneName": "Valencia",
+      "image": "assets/routes/intent-mountain.jpg",
+      "whyGo": "El Caroche es el punto más alto del macizo al que da nombre (Wikipedia). Un paseo corto lleva a la cima desde la pista (OpenStreetMap).",
+      "best": "No ver a nadie.",
+      "whatYouFind": [
+        "La cima del Caroche (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se llega por una pista forestal larga",
+        "Lleva agua y combustible",
+        "Unos 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por su soledad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [],
+      "translations": {
+        "en": {
+          "tagline": "The lonely plateau.",
+          "zoneName": "Valencia",
+          "whyGo": "Caroche is the highest point of the massif that bears its name (Wikipedia). A short walk leads to the summit from the track (OpenStreetMap).",
+          "best": "Not seeing anyone.",
+          "whatYouFind": [
+            "The summit of Caroche (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You get there along a long forest track",
+            "Bring water and fuel",
+            "About 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its solitude.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:cerro-calderon",
+      "tagline": "El techo valenciano.",
+      "municipality": "Puebla de San Miguel",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/cerro-calderon-1.jpg",
+      "whyGo": "El Alto de las Barracas, o Cerro Calderón, es la cumbre más alta de la Comunitat Valenciana. Se sube desde Puebla de San Miguel (OpenStreetMap).",
+      "best": "Las sabinas viejas del camino.",
+      "whatYouFind": [
+        "La cumbre (OpenStreetMap)",
+        "El parque natural de la Puebla de San Miguel (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Larga: calcula bien las horas de luz",
+        "Puede haber nieve",
+        "Unas 5 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser el punto más alto.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/cerro-calderon-1.jpg",
+          "author": "Falconaumanni",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alto_de_las_Barracas_desde_El_Gavil%C3%A1n.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/cerro-calderon-2.jpg",
+          "author": "Falconaumanni",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Puebla_de_San_Miguel.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The Valencian roof.",
+          "zoneName": "Valencia",
+          "whyGo": "The Alto de las Barracas, or Cerro Calderón, is the highest summit in the Valencian Community. The climb starts in Puebla de San Miguel (OpenStreetMap).",
+          "best": "The old junipers along the path.",
+          "whatYouFind": [
+            "The summit (OpenStreetMap)",
+            "The Puebla de San Miguel natural park (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Long: work out the daylight hours carefully",
+            "There may be snow",
+            "About 5 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the highest point.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:castillo-de-xativa",
+      "tagline": "Dos castillos en uno.",
+      "municipality": "Xàtiva",
+      "zoneName": "Valencia",
+      "image": "pack:es-vc/photos/castillo-de-xativa-1.jpg",
+      "whyGo": "El castillo de Xàtiva es una doble fortaleza sobre la ciudad (Wikipedia). Se sube andando desde el centro (OpenStreetMap).",
+      "best": "La línea de murallas sobre la cresta.",
+      "whatYouFind": [
+        "El Castell Major (OpenStreetMap)",
+        "Las murallas (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "La entrada se paga",
+        "Subida con sol",
+        "Unas 1 h 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la gran fortaleza valenciana.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/castillo-de-xativa-1.jpg",
+          "author": "Khan.gesta",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castell_de_X%C3%A0tiva.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/castillo-de-xativa-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castell_de_X%C3%A0tiva,_interior_del_castell_menor.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Two castles in one.",
+          "zoneName": "Valencia",
+          "whyGo": "Xàtiva castle is a double fortress above the city (Wikipedia). You walk up from the centre (OpenStreetMap).",
+          "best": "The line of walls along the ridge.",
+          "whatYouFind": [
+            "The Castell Major (OpenStreetMap)",
+            "The walls (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "There is an entry fee",
+            "A climb in the sun",
+            "About 1 h 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the great Valencian fortress.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:penon-de-ifach",
+      "tagline": "La roca sobre el mar.",
+      "municipality": "Calp",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/penon-de-ifach-1.jpg",
+      "whyGo": "El Peñón de Ifach es parque natural, en Calp (Wikipedia). Se sube a su cima por un túnel y un sendero en la roca (OpenStreetMap).",
+      "best": "El túnel que cambia de lado.",
+      "whatYouFind": [
+        "La cima del Peñón (OpenStreetMap)",
+        "El túnel (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Hay que reservar en la web del parque: hay un cupo diario",
+        "El tramo final es expuesto y resbala",
+        "Los niños no deben pasar del túnel",
+        "Unas 2 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la silueta de la Costa Blanca.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/penon-de-ifach-1.jpg",
+          "author": "Tamorlan",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1on_de_Ifach-2009.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/penon-de-ifach-2.jpg",
+          "author": "Donarreiskoffer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penyal_d%27Ifac_in_Calp_26.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The rock above the sea.",
+          "zoneName": "Alicante",
+          "whyGo": "The Peñón de Ifach is a natural park, in Calp (Wikipedia). You climb to its top through a tunnel and a path in the rock (OpenStreetMap).",
+          "best": "The tunnel that takes you to the other side.",
+          "whatYouFind": [
+            "The top of the Peñón (OpenStreetMap)",
+            "The tunnel (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You must book on the park website: there is a daily limit",
+            "The final stretch is exposed and slippery",
+            "Children should not go beyond the tunnel",
+            "About 2 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the silhouette of the Costa Blanca.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:puig-campana",
+      "tagline": "De cero a la cumbre.",
+      "municipality": "Finestrat",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/puig-campana-1.jpg",
+      "whyGo": "El Puig Campana mide 1.410 metros y está a menos de ocho kilómetros del mar (Wikipedia). Se sube por la senda del Carreró (OpenStreetMap).",
+      "best": "Benidorm en miniatura.",
+      "whatYouFind": [
+        "La cima del Puig Campana (Wikipedia)"
+      ],
+      "beforeYouGo": [
+        "Más de 1.000 metros de subida",
+        "Terreno de piedra suelta",
+        "Lleva mucha agua",
+        "Unas 5 h 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la montaña dura de la costa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/puig-campana-1.jpg",
+          "author": "Rodelar",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_del_Puig_Campana.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/puig-campana-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puig_Campana,_cimals.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "From zero to the summit.",
+          "zoneName": "Alicante",
+          "whyGo": "Puig Campana is 1,410 metres high and less than eight kilometres from the sea (Wikipedia). You climb by the Carreró path (OpenStreetMap).",
+          "best": "Benidorm in miniature.",
+          "whatYouFind": [
+            "The summit of Puig Campana (Wikipedia)"
+          ],
+          "beforeYouGo": [
+            "More than 1,000 metres of climbing",
+            "Loose stony ground",
+            "Bring plenty of water",
+            "About 5 h 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the hard mountain of the coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:cova-tallada",
+      "tagline": "La cueva que se abre al mar.",
+      "municipality": "Dénia",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/cova-tallada-1.jpg",
+      "whyGo": "Una cueva al borde del agua, al pie del Montgó, a la que se llega por la costa (OpenStreetMap).",
+      "best": "La luz dentro de la cueva.",
+      "whatYouFind": [
+        "La Cova Tallada (OpenStreetMap)",
+        "La Torre del Gerro, cerca de la salida (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En Semana Santa y verano hace falta autorización: es gratis y se pide por internet",
+        "No vayas con mala mar",
+        "Hay pasos con cuerda",
+        "Unos 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la entrada más bonita al mar.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/cova-tallada-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arcs_naturals_a_la_cova_Tallada_de_X%C3%A0bia.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/cova-tallada-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sender_de_la_cova_Tallada_per_D%C3%A9nia.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The cave that opens onto the sea.",
+          "zoneName": "Alicante",
+          "whyGo": "A cave at the water's edge, at the foot of the Montgó, reached along the coast (OpenStreetMap).",
+          "best": "The light inside the cave.",
+          "whatYouFind": [
+            "The Cova Tallada (OpenStreetMap)",
+            "The Torre del Gerro, near the start (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "At Easter and in summer you need a permit: it is free and requested online",
+            "Do not go in rough seas",
+            "There are sections with a rope",
+            "About 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the most beautiful way into the sea.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:el-montgo",
+      "tagline": "La montaña entre dos pueblos.",
+      "municipality": "Xàbia",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/el-montgo-1.jpg",
+      "whyGo": "El macizo del Montgó es parque natural y llega a 753 metros (Wikipedia). La ruta sube a la Creu (OpenStreetMap).",
+      "best": "Dénia a un lado y Xàbia al otro.",
+      "whatYouFind": [
+        "La Creu del Montgó (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "La piedra caliza corta: lleva buen calzado",
+        "Unas 3 h 15 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por la vista doble.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/el-montgo-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Montg%C3%B3_i_cam%C3%AD.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/el-montgo-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montg%C3%B3_cap_el_nord.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The mountain between two towns.",
+          "zoneName": "Alicante",
+          "whyGo": "The Montgó massif is a natural park and reaches 753 metres (Wikipedia). The route climbs to La Creu (OpenStreetMap).",
+          "best": "Dénia on one side and Xàbia on the other.",
+          "whatYouFind": [
+            "La Creu del Montgó (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "The limestone is sharp: wear good shoes",
+            "About 3 h 15 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the double view.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:serra-de-bernia",
+      "tagline": "Un túnel en la montaña.",
+      "municipality": "Xaló",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/serra-de-bernia-1.jpg",
+      "whyGo": "La ruta da la vuelta a la sierra de Bèrnia, pasa por el fuerte (OpenStreetMap) y cruza por el Forat, un paso natural en la roca (OpenStreetMap).",
+      "best": "Salir del Forat y ver el mar.",
+      "whatYouFind": [
+        "El fuerte de Bèrnia (Wikipedia)",
+        "El Forat de Bèrnia (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "En el Forat hay que agacharse",
+        "Hay canchales con piedra suelta",
+        "Unas 2 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por el paso del Forat.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/serra-de-bernia-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_de_B%C3%A8rnia,_el_vessant_nord.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/serra-de-bernia-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serra_de_B%C3%A8rnia,_cresteria.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A tunnel in the mountain.",
+          "zoneName": "Alicante",
+          "whyGo": "The route goes around the Sierra de Bèrnia, passes the fort (OpenStreetMap) and goes through the Forat, a natural passage in the rock (OpenStreetMap).",
+          "best": "Coming out of the Forat and seeing the sea.",
+          "whatYouFind": [
+            "The Bèrnia fort (Wikipedia)",
+            "The Forat de Bèrnia (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "In the Forat you have to crouch",
+            "There are scree slopes with loose stone",
+            "About 2 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for the passage through the Forat.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:faro-de-l-albir",
+      "tagline": "Un paseo para todos.",
+      "municipality": "L'Alfàs del Pi",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/faro-de-l-albir-1.jpg",
+      "whyGo": "Un camino asfaltado sin coches lleva al faro de l'Albir por la Serra Gelada (OpenStreetMap).",
+      "best": "La bahía de Altea desde el faro.",
+      "whatYouFind": [
+        "El faro de l'Albir (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Poca sombra",
+        "Apto para carritos",
+        "Unas 1 h 25 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser de las más fáciles de la costa.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/faro-de-l-albir-1.jpg",
+          "author": "Jesús Alenda",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_l%27Albir_(detail).jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/faro-de-l-albir-2.jpg",
+          "author": "m.prinke",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_de_l%27Albir_(27423450113).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A walk for everyone.",
+          "zoneName": "Alicante",
+          "whyGo": "A car-free tarmac path leads to the l'Albir lighthouse through the Serra Gelada (OpenStreetMap).",
+          "best": "The bay of Altea from the lighthouse.",
+          "whatYouFind": [
+            "The l'Albir lighthouse (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Little shade",
+            "Suitable for pushchairs",
+            "About 1 h 25 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being one of the easiest on the coast.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:barranc-de-l-infern",
+      "tagline": "La catedral del senderismo.",
+      "municipality": "La Vall de Laguar",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/barranc-de-l-infern-1.jpg",
+      "whyGo": "El PR-CV 147 se conoce como la catedral del senderismo (OpenStreetMap). Baja y sube los barrancos de la Vall de Laguar por miles de escalones de piedra.",
+      "best": "Mirar los escalones que faltan.",
+      "whatYouFind": [
+        "Los escalones de piedra (OpenStreetMap)",
+        "El Salt de Fleix (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Muchísimo desnivel acumulado",
+        "No entres al cauce del barranco sin equipo",
+        "Lleva mucha agua",
+        "Unas 4 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un reto famoso.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/barranc-de-l-infern-1.jpg",
+          "author": "Pacopac",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranc_de_l%27Infern_a_la_Vall_de_Laguar_13.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/barranc-de-l-infern-2.jpg",
+          "author": "Pacopac",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barranc_de_l%27Infern_a_la_Vall_de_Laguar_34.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The cathedral of hiking.",
+          "zoneName": "Alicante",
+          "whyGo": "The PR-CV 147 is known as the cathedral of hiking (OpenStreetMap). It goes down and up the ravines of the Vall de Laguar on thousands of stone steps.",
+          "best": "Looking at the steps still to go.",
+          "whatYouFind": [
+            "The stone steps (OpenStreetMap)",
+            "The Salt de Fleix (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A huge amount of accumulated climbing",
+            "Do not enter the ravine bed without equipment",
+            "Bring plenty of water",
+            "About 4 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a famous challenge.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:font-roja",
+      "tagline": "El carrascal de Alcoi.",
+      "municipality": "Alcoi",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/font-roja-1.jpg",
+      "whyGo": "La Font Roja es un parque natural (Wikipedia). Desde el santuario se sube al Menejador (OpenStreetMap).",
+      "best": "El bosque cuando cambia de color.",
+      "whatYouFind": [
+        "El Menejador (OpenStreetMap)",
+        "El santuario de la Font Roja (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Puede nevar en invierno",
+        "Unas 1 h 35 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser un bosque raro en esta tierra.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/font-roja-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_d%27Alcoi_des_del_costat_del_santuari_de_la_Font_Roja.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/font-roja-2.jpg",
+          "author": "LUIS ARACIL",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_en_Font_Roja_(_Alcoi-Alacant_)_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The holm-oak wood of Alcoi.",
+          "zoneName": "Alicante",
+          "whyGo": "The Font Roja is a natural park (Wikipedia). From the sanctuary you climb El Menejador (OpenStreetMap).",
+          "best": "The forest when it changes colour.",
+          "whatYouFind": [
+            "El Menejador (OpenStreetMap)",
+            "The Font Roja sanctuary (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It may snow in winter",
+            "About 1 h 35 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being a rare forest in this land.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:montcabrer",
+      "tagline": "Pozos de nieve y cima.",
+      "municipality": "Agres",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/montcabrer-1.jpg",
+      "whyGo": "El Montcabrer, con 1.390 metros, es la cima más alta de la sierra de Mariola (Wikipedia). Desde Agres se pasa por antiguos pozos de nieve (OpenStreetMap).",
+      "best": "La Cava Gran, con sus arcos.",
+      "whatYouFind": [
+        "La cima del Montcabrer (Wikipedia)",
+        "La Cava Gran (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Subida larga",
+        "Hace más frío de lo que parece",
+        "Unas 4 h 40 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sus pozos de nieve.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/montcabrer-1.jpg",
+          "author": "bladimiro",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senda_Montcabrer_-_panoramio_(1).jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/montcabrer-2.jpg",
+          "author": "bladimiro",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beniarr%C3%A9s_desde_Montcabrer_-_panoramio.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Snow wells and summit.",
+          "zoneName": "Alicante",
+          "whyGo": "Montcabrer, at 1,390 metres, is the highest summit of the Sierra de Mariola (Wikipedia). From Agres you pass old snow wells (OpenStreetMap).",
+          "best": "The Cava Gran, with its arches.",
+          "whatYouFind": [
+            "The summit of Montcabrer (Wikipedia)",
+            "The Cava Gran (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "A long climb",
+            "It is colder than it looks",
+            "About 4 h 40 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its snow wells.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:serra-d-aitana",
+      "tagline": "El techo de Alicante.",
+      "municipality": "Confrides",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/serra-d-aitana-1.jpg",
+      "whyGo": "La sierra de Aitana es la más alta de la provincia de Alicante. La ruta sube desde la zona de Partagat (OpenStreetMap).",
+      "best": "Los tajos de la cara norte.",
+      "whatYouFind": [
+        "La cumbre de Aitana (OpenStreetMap)",
+        "Los pozos de nieve (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Parte de la cumbre es zona militar: respeta las vallas",
+        "Hay grietas en la roca",
+        "Unas 3 h 10 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser la cumbre de la provincia.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/serra-d-aitana-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_la_serra_d%27Aitana_des_del_Puig_Campana.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/serra-d-aitana-2.jpg",
+          "author": "Ximonic (Simo Räsänen)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_Aitana_mountains_as_seen_from_the_hills_of_Relleu,_Alicante,_Spain,_2022_January.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "The roof of Alicante.",
+          "zoneName": "Alicante",
+          "whyGo": "The Sierra de Aitana is the highest in the province of Alicante. The route climbs from the Partagat area (OpenStreetMap).",
+          "best": "The cliffs of the north face.",
+          "whatYouFind": [
+            "The summit of Aitana (OpenStreetMap)",
+            "The snow wells (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "Part of the summit is a military zone: respect the fences",
+            "There are cracks in the rock",
+            "About 3 h 10 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being the province's summit.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:cala-moraig",
+      "tagline": "Por el barranco hasta la cala.",
+      "municipality": "Teulada",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/cala-moraig-1.jpg",
+      "whyGo": "El sendero baja por el barranco de la Viuda, pasa por la cala Llebeig y llega a la cala Moraig (OpenStreetMap).",
+      "best": "La cala Llebeig con sus casetas.",
+      "whatYouFind": [
+        "La cala Llebeig (OpenStreetMap)",
+        "La cala Moraig (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sube y baja bastante",
+        "En verano el aparcamiento de la cala es de pago y con reserva",
+        "Unas 2 h 45 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por llegar a pie a una cala de postal.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/cala-moraig-1.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_del_Moraig_des_dels_miradors.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/cala-moraig-2.jpg",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cala_del_Moraig,_ones.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Down the ravine to the cove.",
+          "zoneName": "Alicante",
+          "whyGo": "The trail goes down the Barranco de la Viuda, passes Cala Llebeig and reaches Cala Moraig (OpenStreetMap).",
+          "best": "Cala Llebeig with its huts.",
+          "whatYouFind": [
+            "Cala Llebeig (OpenStreetMap)",
+            "Cala Moraig (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "It goes up and down quite a lot",
+            "In summer parking at the cove is paid and booked ahead",
+            "About 2 h 45 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for reaching a postcard cove on foot.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:illa-de-tabarca",
+      "tagline": "Una isla en una mañana.",
+      "municipality": "Alicante",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/illa-de-tabarca-1.jpg",
+      "whyGo": "Tabarca está a unos 8 kilómetros del puerto de Santa Pola (Wikipedia). El paseo va del pueblo al faro (OpenStreetMap).",
+      "best": "El agua clara junto a las murallas.",
+      "whatYouFind": [
+        "El faro de Tabarca (OpenStreetMap)",
+        "El pueblo amurallado (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Se llega solo en barco",
+        "No hay sombra en el campo",
+        "Unos 30 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por ser una isla que cabe en una mañana.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/illa-de-tabarca-1.jpg",
+          "author": "Jorge Sanz from Aldaia, Spain",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabarca_desde_el_sur.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/illa-de-tabarca-2.jpg",
+          "author": "Jose A.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabarca_Island-Alicante_(Spain)_-_48502403002_(cropped).jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "An island in a morning.",
+          "zoneName": "Alicante",
+          "whyGo": "Tabarca is about 8 kilometres from the port of Santa Pola (Wikipedia). The walk goes from the village to the lighthouse (OpenStreetMap).",
+          "best": "The clear water next to the walls.",
+          "whatYouFind": [
+            "The Tabarca lighthouse (OpenStreetMap)",
+            "The walled village (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "You can only get there by boat",
+            "There is no shade in the countryside",
+            "About 30 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for being an island that fits in a morning.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:salines-de-santa-pola",
+      "tagline": "Flamencos junto a la carretera.",
+      "municipality": "Santa Pola",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/salines-de-santa-pola-1.jpg",
+      "whyGo": "Las salinas de Santa Pola son un parque natural de 2.470 hectáreas (Wikipedia). Se camina junto a la playa hasta los observatorios del Pinet (OpenStreetMap).",
+      "best": "Los flamencos a última hora.",
+      "whatYouFind": [
+        "Los observatorios de aves (OpenStreetMap)",
+        "La Torre del Pinet (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "Sin sombra",
+        "Lleva repelente de mosquitos",
+        "Unas 1 h 50 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por sus aves.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/salines-de-santa-pola-1.jpg",
+          "author": "Gorkaazk",
+          "license": "Public domain",
+          "licenseUrl": null,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saltmine_Sta_Pola_Alacant.jpg"
+        },
+        {
+          "asset": "pack:es-vc/photos/salines-de-santa-pola-2.jpg",
+          "author": "Enrique Íñiguez Rodríguez (Qoan)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Pola._Salinas._Puesta_de_Sol_1.JPG"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "Flamingos next to the road.",
+          "zoneName": "Alicante",
+          "whyGo": "The Santa Pola salt pans are a natural park of 2,470 hectares (Wikipedia). You walk beside the beach to the El Pinet hides (OpenStreetMap).",
+          "best": "The flamingos late in the day.",
+          "whatYouFind": [
+            "The bird hides (OpenStreetMap)",
+            "The Torre del Pinet (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "No shade",
+            "Bring mosquito repellent",
+            "About 1 h 50 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for its birds.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    },
+    {
+      "routeId": "route:es-vc:palmeral-de-elche",
+      "tagline": "Un bosque de palmeras en la ciudad.",
+      "municipality": "Elche",
+      "zoneName": "Alicante",
+      "image": "pack:es-vc/photos/palmeral-de-elche-1.jpg",
+      "whyGo": "Un paseo corto entre huertos de palmeras hasta el Hort del Cura (OpenStreetMap), dentro del Palmeral, Patrimonio de la Humanidad.",
+      "best": "La sombra de las palmeras.",
+      "whatYouFind": [
+        "El Hort del Cura (OpenStreetMap)",
+        "El Palmeral (OpenStreetMap)"
+      ],
+      "beforeYouGo": [
+        "El jardín del Hort del Cura se paga aparte",
+        "Unos 20 min de marcha sin paradas (horario MIDE)",
+        "El trazado sale de OpenStreetMap y no se ha recorrido aún para esta ficha"
+      ],
+      "curatorNote": "Elegida por lo raro que es tener un bosque así en una ciudad.",
+      "pendingData": "Aparcamiento, accesos y estado del camino pendientes de comprobar.",
+      "photos": [
+        {
+          "asset": "pack:es-vc/photos/palmeral-de-elche-1.jpg",
+          "author": "Superchilum",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmeral_de_Elche_15.JPG"
+        },
+        {
+          "asset": "pack:es-vc/photos/palmeral-de-elche-2.jpg",
+          "author": "José Carlos Díez",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arcoiris_en_el_Palmeral_de_Elche.jpg"
+        }
+      ],
+      "translations": {
+        "en": {
+          "tagline": "A palm forest in the city.",
+          "zoneName": "Alicante",
+          "whyGo": "A short walk among palm orchards to the Hort del Cura (OpenStreetMap), inside the Palmeral, a World Heritage Site.",
+          "best": "The shade of the palms.",
+          "whatYouFind": [
+            "The Hort del Cura (OpenStreetMap)",
+            "The Palmeral (OpenStreetMap)"
+          ],
+          "beforeYouGo": [
+            "The Hort del Cura garden is paid separately",
+            "About 20 min of walking without stops (MIDE timing)",
+            "The route comes from OpenStreetMap and has not yet been walked for this guide"
+          ],
+          "curatorNote": "Chosen for how rare it is to have a forest like this in a city.",
+          "pendingData": "Parking, access and path condition still to be checked."
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "col:es-vc:descubre",
+      "name": "Descubre Comunitat Valenciana",
+      "tagline": "Del Penyagolosa al Peñón de Ifach",
+      "icon": "🚩",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-VC"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 25,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [
+        {
+          "id": "ms:es-vc:primera",
+          "threshold": 1,
+          "title": "Primer sello",
+          "rewardType": "badge",
+          "rewardId": "rw:es-vc:primera"
+        },
+        {
+          "id": "ms:es-vc:todas",
+          "threshold": 25,
+          "title": "Comunitat Valenciana, de un extremo a otro",
+          "rewardType": "emblem",
+          "rewardId": "rw:es-vc:todas",
+          "rewardPayload": {
+            "emblem": "vc-oro"
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "name": "Discover the Valencian Community",
+          "tagline": "From Penyagolosa to the Peñón de Ifach",
+          "milestones": {
+            "ms:es-vc:primera": "First stamp",
+            "ms:es-vc:todas": "The Valencian Community, from end to end"
+          }
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:zonas",
+      "name": "Las zonas de Comunitat Valenciana",
+      "tagline": "Pisa cada rincón",
+      "icon": "🗺",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "territoryUnder": "ES-VC"
+          }
+        },
+        "measurement": {
+          "aggregate": "countDistinct",
+          "target": 3,
+          "dimension": "territory:zone",
+          "unit": "zones"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The zones of the Valencian Community",
+          "tagline": "Set foot in every corner",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:cims",
+      "name": "Cims valencianos",
+      "tagline": "Las cumbres que se ven desde lejos",
+      "icon": "⛰",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "mountain"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Valencian summits",
+          "tagline": "The summits you can see from afar",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:mar",
+      "name": "Mediterráneo a pie",
+      "tagline": "Calas, faros y peñones",
+      "icon": "🌊",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "coast"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "The Mediterranean on foot",
+          "tagline": "Coves, lighthouses and crags",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:aigua",
+      "name": "Agua entre montañas",
+      "tagline": "Pozas, hoces y cascadas",
+      "icon": "💧",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "nature"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Water between mountains",
+          "tagline": "Pools, gorges and waterfalls",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:castells",
+      "name": "Castillos y pueblos",
+      "tagline": "De Morella a Xàtiva",
+      "icon": "🏰",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "history"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 4,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Castles and villages",
+          "tagline": "From Morella to Xàtiva",
+          "milestones": {}
+        }
+      }
+    },
+    {
+      "id": "col:es-vc:miradors",
+      "name": "Miradores valencianos",
+      "tagline": "Balcones sobre el mar y el llano",
+      "icon": "🏞",
+      "scope": {
+        "territoryId": "ES-VC",
+        "isGlobal": false
+      },
+      "rule": {
+        "type": "simple",
+        "counting": "firstCompletionOnly",
+        "membership": {
+          "type": "predicate",
+          "predicate": {
+            "hasTag": "viewpoint"
+          }
+        },
+        "measurement": {
+          "aggregate": "count",
+          "target": 7,
+          "unit": "routes"
+        }
+      },
+      "ruleSchemaVersion": 1,
+      "status": "active",
+      "visibility": "always",
+      "sortOrder": 0,
+      "milestones": [],
+      "translations": {
+        "en": {
+          "name": "Valencian viewpoints",
+          "tagline": "Balconies over the sea and the plain",
+          "milestones": {}
+        }
+      }
+    }
+  ]
+}
